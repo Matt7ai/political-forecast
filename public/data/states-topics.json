@@ -1,55 +1,39 @@
 {
-  "timestamp": "2026-11-30T06:49:20.077Z",
+  "timestamp": "2026-11-30T20:57:40.796Z",
   "states": [
     {
       "name": "California",
       "code": "CA",
-      "topTopic": "pasaporte",
+      "topTopic": "social security benefits",
       "category": "Law and Government",
       "trendingScore": 100,
       "topics": [
+        {
+          "name": "social security benefits",
+          "relevanceScore": 100,
+          "category": "Law and Government",
+          "searchVolume": "2K+",
+          "started": "5h ago",
+          "percentageIncrease": "1000%"
+        },
         {
           "name": "pasaporte",
           "relevanceScore": 100,
           "category": "Law and Government",
           "searchVolume": "2K+",
-          "started": "6h ago",
-          "percentageIncrease": "800%"
-        },
-        {
-          "name": "iran news",
-          "relevanceScore": 100,
-          "category": "Law and Government",
-          "searchVolume": "500+",
-          "started": "1h ago",
-          "percentageIncrease": "600%"
-        },
-        {
-          "name": "immigration",
-          "relevanceScore": 100,
-          "category": "Law and Government",
-          "searchVolume": "2K+",
-          "started": "14h ago",
+          "started": "20h ago",
           "percentageIncrease": "500%"
         },
         {
-          "name": "uscis form",
+          "name": "car chase",
           "relevanceScore": 95,
           "category": "Law and Government",
           "searchVolume": "500+",
-          "started": "15h ago",
-          "percentageIncrease": "400%"
+          "started": "4h ago",
+          "percentageIncrease": "200%"
         },
         {
-          "name": "propina",
-          "relevanceScore": 95,
-          "category": "Law and Government",
-          "searchVolume": "500+",
-          "started": "11h ago",
-          "percentageIncrease": "300%"
-        },
-        {
-          "name": "trump accounts for kids",
+          "name": "russian ukraine war",
           "relevanceScore": 95,
           "category": "Law and Government",
           "searchVolume": "100+",
@@ -57,73 +41,15 @@
           "percentageIncrease": "200%"
         },
         {
-          "name": "social security retirement age",
+          "name": "weather in cleveland ohio",
           "relevanceScore": 95,
           "category": "Law and Government",
           "searchVolume": "100+",
-          "started": "16h ago",
+          "started": "19h ago",
           "percentageIncrease": "200%"
-        }
-      ]
-    },
-    {
-      "name": "Arizona",
-      "code": "AZ",
-      "topTopic": "retirement age",
-      "category": "Law and Government",
-      "trendingScore": 100,
-      "topics": [
-        {
-          "name": "retirement age",
-          "relevanceScore": 100,
-          "category": "Law and Government",
-          "searchVolume": "2K+",
-          "started": "22h ago",
-          "percentageIncrease": "1000%"
-        }
-      ]
-    },
-    {
-      "name": "Florida",
-      "code": "FL",
-      "topTopic": "pasaporte",
-      "category": "Law and Government",
-      "trendingScore": 100,
-      "topics": [
-        {
-          "name": "pasaporte",
-          "relevanceScore": 100,
-          "category": "Law and Government",
-          "searchVolume": "2K+",
-          "started": "6h ago",
-          "percentageIncrease": "1000%"
         },
         {
-          "name": "immigration",
-          "relevanceScore": 100,
-          "category": "Law and Government",
-          "searchVolume": "1K+",
-          "started": "15h ago",
-          "percentageIncrease": "700%"
-        },
-        {
-          "name": "uscis form",
-          "relevanceScore": 100,
-          "category": "Law and Government",
-          "searchVolume": "1K+",
-          "started": "17h ago",
-          "percentageIncrease": "1000%"
-        },
-        {
-          "name": "social security retirement age",
-          "relevanceScore": 100,
-          "category": "Law and Government",
-          "searchVolume": "100+",
-          "started": "15h ago",
-          "percentageIncrease": "500%"
-        },
-        {
-          "name": "winter haven shooting",
+          "name": "russia news",
           "relevanceScore": 95,
           "category": "Law and Government",
           "searchVolume": "100+",
@@ -131,11 +57,87 @@
           "percentageIncrease": "200%"
         },
         {
-          "name": "nypost",
+          "name": "delimitation bill",
+          "relevanceScore": 90,
+          "category": "Law and Government",
+          "searchVolume": "100+",
+          "started": "5h ago",
+          "percentageIncrease": "100%"
+        }
+      ]
+    },
+    {
+      "name": "Arizona",
+      "code": "AZ",
+      "topTopic": "social security benefits",
+      "category": "Law and Government",
+      "trendingScore": 100,
+      "topics": [
+        {
+          "name": "social security benefits",
+          "relevanceScore": 100,
+          "category": "Law and Government",
+          "searchVolume": "1K+",
+          "started": "4h ago",
+          "percentageIncrease": "1000%"
+        },
+        {
+          "name": "pasaporte",
+          "relevanceScore": 95,
+          "category": "Law and Government",
+          "searchVolume": "100+",
+          "started": "17h ago",
+          "percentageIncrease": "200%"
+        }
+      ]
+    },
+    {
+      "name": "Florida",
+      "code": "FL",
+      "topTopic": "social security benefits",
+      "category": "Law and Government",
+      "trendingScore": 100,
+      "topics": [
+        {
+          "name": "social security benefits",
+          "relevanceScore": 100,
+          "category": "Law and Government",
+          "searchVolume": "5K+",
+          "started": "5h ago",
+          "trendBreakdown": "trump",
+          "percentageIncrease": "1000%"
+        },
+        {
+          "name": "pasaporte",
+          "relevanceScore": 100,
+          "category": "Law and Government",
+          "searchVolume": "5K+",
+          "started": "20h ago",
+          "percentageIncrease": "1000%"
+        },
+        {
+          "name": "fort hood",
+          "relevanceScore": 95,
+          "category": "Law and Government",
+          "searchVolume": "500+",
+          "started": "7h ago",
+          "percentageIncrease": "300%"
+        },
+        {
+          "name": "trump",
+          "relevanceScore": 95,
+          "category": "Law and Government",
+          "searchVolume": "100+",
+          "started": "8h ago",
+          "percentageIncrease": "300%"
+        },
+        {
+          "name": "bay news",
           "relevanceScore": 85,
           "category": "Law and Government",
           "searchVolume": "100+",
-          "started": "18h ago",
+          "started": "10h ago",
+          "trendBreakdown": "klystron",
           "percentageIncrease": "75%"
         }
       ]
@@ -143,91 +145,67 @@
     {
       "name": "Georgia",
       "code": "GA",
-      "topTopic": "pasaporte",
+      "topTopic": "social security benefits",
       "category": "Law and Government",
-      "trendingScore": 95,
+      "trendingScore": 100,
       "topics": [
         {
-          "name": "pasaporte",
+          "name": "social security benefits",
+          "relevanceScore": 100,
+          "category": "Law and Government",
+          "searchVolume": "2K+",
+          "started": "5h ago",
+          "percentageIncrease": "1000%"
+        },
+        {
+          "name": "visa bulletin",
           "relevanceScore": 95,
           "category": "Law and Government",
           "searchVolume": "100+",
-          "started": "3h ago",
-          "percentageIncrease": "400%"
+          "started": "50 minutes ago",
+          "percentageIncrease": "300%"
         }
       ]
     },
     {
       "name": "Illinois",
       "code": "IL",
-      "topTopic": "pasaporte",
+      "topTopic": "social security benefits",
       "category": "Law and Government",
       "trendingScore": 100,
       "topics": [
         {
-          "name": "pasaporte",
+          "name": "social security benefits",
           "relevanceScore": 100,
           "category": "Law and Government",
-          "searchVolume": "500+",
+          "searchVolume": "2K+",
           "started": "5h ago",
-          "percentageIncrease": "500%"
+          "trendBreakdown": "trump",
+          "percentageIncrease": "1000%"
         },
         {
-          "name": "uscis form",
-          "relevanceScore": 100,
-          "category": "Law and Government",
-          "searchVolume": "100+",
-          "started": "15h ago",
-          "percentageIncrease": "700%"
-        },
-        {
-          "name": "hill",
-          "relevanceScore": 100,
-          "category": "Law and Government",
-          "searchVolume": "100+",
-          "started": "16h ago",
-          "percentageIncrease": "800%"
-        },
-        {
-          "name": "trump accounts for kids",
+          "name": "pasaporte",
           "relevanceScore": 95,
           "category": "Law and Government",
-          "searchVolume": "100+",
-          "started": "7h ago",
-          "percentageIncrease": "200%"
+          "searchVolume": "500+",
+          "started": "19h ago",
+          "percentageIncrease": "400%"
         }
       ]
     },
     {
       "name": "Indiana",
       "code": "IN",
-      "topTopic": "retirement age",
+      "topTopic": "social security benefits",
       "category": "Law and Government",
       "trendingScore": 100,
       "topics": [
         {
-          "name": "retirement age",
+          "name": "social security benefits",
           "relevanceScore": 100,
           "category": "Law and Government",
-          "searchVolume": "5K+",
-          "started": "22h ago",
-          "percentageIncrease": "1000%"
-        },
-        {
-          "name": "arrest",
-          "relevanceScore": 100,
-          "category": "Law and Government",
-          "searchVolume": "500+",
-          "started": "23h ago",
-          "percentageIncrease": "700%"
-        },
-        {
-          "name": "canada–united states",
-          "relevanceScore": 100,
-          "category": "Law and Government",
-          "searchVolume": "500+",
-          "started": "23h ago",
-          "trendBreakdown": "canada",
+          "searchVolume": "1K+",
+          "started": "5h ago",
           "percentageIncrease": "1000%"
         }
       ]
@@ -235,191 +213,184 @@
     {
       "name": "Maryland",
       "code": "MD",
-      "topTopic": "police",
+      "topTopic": "david potts dupre",
       "category": "Law and Government",
       "trendingScore": 100,
       "topics": [
         {
-          "name": "police",
+          "name": "david potts dupre",
           "relevanceScore": 100,
           "category": "Law and Government",
           "searchVolume": "5K+",
-          "started": "5h ago",
+          "started": "11h ago",
           "percentageIncrease": "1000%"
         },
         {
-          "name": "wes moore",
-          "relevanceScore": 95,
+          "name": "social security benefits",
+          "relevanceScore": 100,
           "category": "Law and Government",
           "searchVolume": "1K+",
-          "started": "14h ago",
+          "started": "4h ago",
+          "percentageIncrease": "1000%"
+        },
+        {
+          "name": "pasaporte",
+          "relevanceScore": 95,
+          "category": "Law and Government",
+          "searchVolume": "100+",
+          "started": "17h ago",
           "percentageIncrease": "300%"
+        },
+        {
+          "name": "government shutdown",
+          "relevanceScore": 90,
+          "category": "Law and Government",
+          "searchVolume": "500+",
+          "started": "9h ago",
+          "percentageIncrease": "100%"
         }
       ]
     },
     {
       "name": "Michigan",
       "code": "MI",
-      "topTopic": "hill",
+      "topTopic": "social security benefits",
       "category": "Law and Government",
       "trendingScore": 100,
       "topics": [
         {
-          "name": "hill",
+          "name": "social security benefits",
           "relevanceScore": 100,
           "category": "Law and Government",
-          "searchVolume": "100+",
-          "started": "9h ago",
-          "percentageIncrease": "800%"
+          "searchVolume": "2K+",
+          "started": "5h ago",
+          "trendBreakdown": "trump",
+          "percentageIncrease": "1000%"
         }
       ]
     },
     {
       "name": "Massachusetts",
       "code": "MA",
-      "topTopic": "immigration",
+      "topTopic": "maura healey",
       "category": "Law and Government",
       "trendingScore": 100,
       "topics": [
         {
-          "name": "immigration",
+          "name": "maura healey",
           "relevanceScore": 100,
           "category": "Law and Government",
-          "searchVolume": "100+",
-          "started": "13h ago",
-          "percentageIncrease": "500%"
+          "searchVolume": "5K+",
+          "started": "7h ago",
+          "trendBreakdown": "new",
+          "percentageIncrease": "1000%"
+        },
+        {
+          "name": "social security benefits",
+          "relevanceScore": 100,
+          "category": "Law and Government",
+          "searchVolume": "500+",
+          "started": "4h ago",
+          "percentageIncrease": "1000%"
         }
       ]
     },
     {
       "name": "Missouri",
       "code": "MO",
-      "topTopic": "trump accounts for kids",
+      "topTopic": "social security benefits",
       "category": "Law and Government",
-      "trendingScore": 95,
+      "trendingScore": 100,
       "topics": [
         {
-          "name": "trump accounts for kids",
-          "relevanceScore": 95,
+          "name": "social security benefits",
+          "relevanceScore": 100,
           "category": "Law and Government",
-          "searchVolume": "100+",
-          "started": "6h ago",
-          "percentageIncrease": "300%"
+          "searchVolume": "1K+",
+          "started": "4h ago",
+          "percentageIncrease": "1000%"
         }
       ]
     },
     {
       "name": "New Jersey",
       "code": "NJ",
-      "topTopic": "pasaporte",
+      "topTopic": "social security benefits",
       "category": "Law and Government",
       "trendingScore": 100,
       "topics": [
         {
-          "name": "pasaporte",
+          "name": "social security benefits",
           "relevanceScore": 100,
           "category": "Law and Government",
-          "searchVolume": "500+",
+          "searchVolume": "1K+",
           "started": "5h ago",
-          "percentageIncrease": "900%"
-        },
-        {
-          "name": "immigration",
-          "relevanceScore": 100,
-          "category": "Law and Government",
-          "searchVolume": "500+",
-          "started": "14h ago",
-          "percentageIncrease": "700%"
-        },
-        {
-          "name": "uscis form",
-          "relevanceScore": 100,
-          "category": "Law and Government",
-          "searchVolume": "500+",
-          "started": "16h ago",
           "percentageIncrease": "1000%"
         },
         {
-          "name": "unemployment",
-          "relevanceScore": 85,
+          "name": "pasaporte",
+          "relevanceScore": 100,
           "category": "Law and Government",
-          "searchVolume": "100+",
-          "started": "17h ago",
-          "percentageIncrease": "50%"
+          "searchVolume": "1K+",
+          "started": "19h ago",
+          "percentageIncrease": "600%"
         }
       ]
     },
     {
       "name": "North Carolina",
       "code": "NC",
-      "topTopic": "retirement age",
+      "topTopic": "social security benefits",
       "category": "Law and Government",
       "trendingScore": 100,
       "topics": [
         {
-          "name": "retirement age",
+          "name": "social security benefits",
           "relevanceScore": 100,
           "category": "Law and Government",
-          "searchVolume": "5K+",
-          "started": "23h ago",
+          "searchVolume": "2K+",
+          "started": "5h ago",
           "percentageIncrease": "1000%"
         },
         {
-          "name": "canada border crossing",
+          "name": "green card",
           "relevanceScore": 100,
           "category": "Law and Government",
-          "searchVolume": "500+",
-          "started": "18h ago",
-          "trendBreakdown": "canada",
-          "percentageIncrease": "500%"
+          "searchVolume": "100+",
+          "started": "4h ago",
+          "percentageIncrease": "700%"
+        },
+        {
+          "name": "fort hood",
+          "relevanceScore": 95,
+          "category": "Law and Government",
+          "searchVolume": "100+",
+          "started": "5h ago",
+          "percentageIncrease": "400%"
         }
       ]
     },
     {
       "name": "New York",
       "code": "NY",
-      "topTopic": "uscis form",
+      "topTopic": "social security benefits",
       "category": "Law and Government",
       "trendingScore": 100,
       "topics": [
         {
-          "name": "uscis form",
+          "name": "social security benefits",
           "relevanceScore": 100,
           "category": "Law and Government",
           "searchVolume": "2K+",
-          "started": "17h ago",
+          "started": "5h ago",
           "percentageIncrease": "1000%"
-        },
-        {
-          "name": "immigration",
-          "relevanceScore": 100,
-          "category": "Law and Government",
-          "searchVolume": "500+",
-          "started": "15h ago",
-          "percentageIncrease": "800%"
-        },
-        {
-          "name": "hill",
-          "relevanceScore": 100,
-          "category": "Law and Government",
-          "searchVolume": "500+",
-          "started": "18h ago",
-          "percentageIncrease": "600%"
-        },
-        {
-          "name": "social security retirement age",
-          "relevanceScore": 100,
-          "category": "Law and Government",
-          "searchVolume": "100+",
-          "started": "16h ago",
-          "percentageIncrease": "600%"
         },
         {
           "name": "pasaporte",
           "relevanceScore": 95,
           "category": "Law and Government",
-          "searchVolume": "500+",
-          "started": "6h ago",
+          "searchVolume": "2K+",
+          "started": "21h ago",
           "percentageIncrease": "400%"
         },
         {
@@ -427,115 +398,107 @@
           "relevanceScore": 95,
           "category": "Law and Government",
           "searchVolume": "100+",
-          "started": "1h ago",
+          "started": "15h ago",
           "percentageIncrease": "300%"
-        },
-        {
-          "name": "trump accounts for kids",
-          "relevanceScore": 95,
-          "category": "Law and Government",
-          "searchVolume": "100+",
-          "started": "7h ago",
-          "percentageIncrease": "200%"
         }
       ]
     },
     {
       "name": "Ohio",
       "code": "OH",
-      "topTopic": "elias owens",
+      "topTopic": "social security benefits",
       "category": "Law and Government",
       "trendingScore": 100,
       "topics": [
         {
-          "name": "elias owens",
+          "name": "social security benefits",
+          "relevanceScore": 100,
+          "category": "Law and Government",
+          "searchVolume": "2K+",
+          "started": "5h ago",
+          "percentageIncrease": "1000%"
+        },
+        {
+          "name": "fort hood",
           "relevanceScore": 100,
           "category": "Law and Government",
           "searchVolume": "100+",
-          "started": "15h ago",
-          "percentageIncrease": "500%"
-        },
-        {
-          "name": "trump accounts for kids",
-          "relevanceScore": 95,
-          "category": "Law and Government",
-          "searchVolume": "100+",
-          "started": "6h ago",
-          "percentageIncrease": "300%"
-        },
-        {
-          "name": "whio",
-          "relevanceScore": 95,
-          "category": "Law and Government",
-          "searchVolume": "100+",
-          "started": "7h ago",
-          "percentageIncrease": "200%"
+          "started": "5h ago",
+          "percentageIncrease": "600%"
         }
       ]
     },
     {
       "name": "Oregon",
       "code": "OR",
-      "topTopic": "retirement age",
+      "topTopic": "social security benefits",
       "category": "Law and Government",
       "trendingScore": 100,
       "topics": [
         {
-          "name": "retirement age",
-          "relevanceScore": 100,
-          "category": "Law and Government",
-          "searchVolume": "1K+",
-          "started": "20h ago",
-          "percentageIncrease": "600%"
-        },
-        {
-          "name": "universal health care",
+          "name": "social security benefits",
           "relevanceScore": 100,
           "category": "Law and Government",
           "searchVolume": "500+",
-          "started": "22h ago",
-          "percentageIncrease": "900%"
+          "started": "3h ago",
+          "percentageIncrease": "1000%"
         }
       ]
     },
     {
       "name": "Pennsylvania",
       "code": "PA",
-      "topTopic": "uscis form",
+      "topTopic": "social security benefits",
       "category": "Law and Government",
       "trendingScore": 100,
       "topics": [
         {
-          "name": "uscis form",
+          "name": "social security benefits",
           "relevanceScore": 100,
           "category": "Law and Government",
-          "searchVolume": "100+",
-          "started": "16h ago",
-          "percentageIncrease": "500%"
+          "searchVolume": "2K+",
+          "started": "5h ago",
+          "percentageIncrease": "1000%"
         },
         {
-          "name": "social security retirement age",
+          "name": "david potts dupre",
+          "relevanceScore": 100,
+          "category": "Law and Government",
+          "searchVolume": "1K+",
+          "started": "7h ago",
+          "percentageIncrease": "1000%"
+        },
+        {
+          "name": "fort hood",
           "relevanceScore": 100,
           "category": "Law and Government",
           "searchVolume": "100+",
-          "started": "16h ago",
-          "percentageIncrease": "800%"
+          "started": "5h ago",
+          "percentageIncrease": "600%"
+        },
+        {
+          "name": "pasaporte",
+          "relevanceScore": 95,
+          "category": "Law and Government",
+          "searchVolume": "100+",
+          "started": "8h ago",
+          "percentageIncrease": "300%"
         }
       ]
     },
     {
       "name": "South Carolina",
       "code": "SC",
-      "topTopic": "retirement age",
+      "topTopic": "social security benefits",
       "category": "Law and Government",
       "trendingScore": 100,
       "topics": [
         {
-          "name": "retirement age",
+          "name": "social security benefits",
           "relevanceScore": 100,
           "category": "Law and Government",
-          "searchVolume": "2K+",
-          "started": "22h ago",
+          "searchVolume": "1K+",
+          "started": "5h ago",
           "percentageIncrease": "1000%"
         }
       ]
@@ -543,16 +506,16 @@
     {
       "name": "Tennessee",
       "code": "TN",
-      "topTopic": "retirement age",
+      "topTopic": "social security benefits",
       "category": "Law and Government",
       "trendingScore": 100,
       "topics": [
         {
-          "name": "retirement age",
+          "name": "social security benefits",
           "relevanceScore": 100,
           "category": "Law and Government",
-          "searchVolume": "2K+",
-          "started": "22h ago",
+          "searchVolume": "1K+",
+          "started": "5h ago",
           "percentageIncrease": "1000%"
         }
       ]
@@ -560,123 +523,148 @@
     {
       "name": "Texas",
       "code": "TX",
-      "topTopic": "pasaporte",
+      "topTopic": "social security benefits",
       "category": "Law and Government",
       "trendingScore": 100,
       "topics": [
         {
-          "name": "pasaporte",
+          "name": "social security benefits",
           "relevanceScore": 100,
           "category": "Law and Government",
-          "searchVolume": "1K+",
+          "searchVolume": "5K+",
           "started": "5h ago",
-          "percentageIncrease": "500%"
+          "percentageIncrease": "1000%"
         },
         {
-          "name": "immigration",
+          "name": "fort hood",
           "relevanceScore": 100,
           "category": "Law and Government",
-          "searchVolume": "1K+",
-          "started": "14h ago",
-          "percentageIncrease": "500%"
+          "searchVolume": "2K+",
+          "started": "7h ago",
+          "trendBreakdown": "nidal",
+          "percentageIncrease": "600%"
         },
         {
-          "name": "uscis form",
-          "relevanceScore": 100,
-          "category": "Law and Government",
-          "searchVolume": "1K+",
-          "started": "16h ago",
-          "percentageIncrease": "700%"
-        },
-        {
-          "name": "iran news",
+          "name": "pasaporte",
           "relevanceScore": 95,
           "category": "Law and Government",
-          "searchVolume": "100+",
-          "started": "40 minutes ago",
-          "percentageIncrease": "200%"
-        },
-        {
-          "name": "social security retirement age",
-          "relevanceScore": 95,
-          "category": "Law and Government",
-          "searchVolume": "100+",
-          "started": "15h ago",
+          "searchVolume": "2K+",
+          "started": "19h ago",
           "percentageIncrease": "400%"
         },
         {
-          "name": "wes moore",
+          "name": "prisoner",
           "relevanceScore": 95,
           "category": "Law and Government",
           "searchVolume": "100+",
-          "started": "13h ago",
+          "started": "10 minutes ago",
           "percentageIncrease": "200%"
         },
         {
-          "name": "propina",
-          "relevanceScore": 90,
+          "name": "servicio de control de inmigración y",
+          "relevanceScore": 95,
           "category": "Law and Government",
-          "searchVolume": "100+",
-          "started": "14h ago",
-          "percentageIncrease": "100%"
-        },
-        {
-          "name": "trump accounts for kids",
-          "relevanceScore": 90,
-          "category": "Law and Government",
-          "searchVolume": "100+",
-          "started": "6h ago",
-          "percentageIncrease": "100%"
+          "searchVolume": "500+",
+          "started": "22h ago",
+          "percentageIncrease": "200%"
         }
       ]
     },
     {
       "name": "Virginia",
       "code": "VA",
-      "topTopic": "hill",
+      "topTopic": "social security benefits",
       "category": "Law and Government",
       "trendingScore": 100,
       "topics": [
         {
-          "name": "hill",
+          "name": "social security benefits",
           "relevanceScore": 100,
           "category": "Law and Government",
+          "searchVolume": "1K+",
+          "started": "5h ago",
+          "percentageIncrease": "1000%"
+        },
+        {
+          "name": "david potts dupre",
+          "relevanceScore": 95,
+          "category": "Law and Government",
+          "searchVolume": "500+",
+          "started": "6h ago",
+          "percentageIncrease": "400%"
+        },
+        {
+          "name": "fort hood",
+          "relevanceScore": 95,
+          "category": "Law and Government",
           "searchVolume": "100+",
-          "started": "17h ago",
-          "percentageIncrease": "900%"
+          "started": "5h ago",
+          "percentageIncrease": "400%"
+        },
+        {
+          "name": "green card",
+          "relevanceScore": 95,
+          "category": "Law and Government",
+          "searchVolume": "100+",
+          "started": "4h ago",
+          "percentageIncrease": "400%"
+        },
+        {
+          "name": "pasaporte",
+          "relevanceScore": 90,
+          "category": "Law and Government",
+          "searchVolume": "100+",
+          "started": "10h ago",
+          "percentageIncrease": "100%"
         }
       ]
     },
     {
       "name": "District of Columbia",
       "code": "DC",
-      "topTopic": "police",
+      "topTopic": "david potts dupre",
       "category": "Law and Government",
       "trendingScore": 100,
       "topics": [
         {
-          "name": "police",
+          "name": "david potts dupre",
           "relevanceScore": 100,
           "category": "Law and Government",
           "searchVolume": "2K+",
-          "started": "5h ago",
+          "started": "11h ago",
           "percentageIncrease": "1000%"
+        },
+        {
+          "name": "social security benefits",
+          "relevanceScore": 100,
+          "category": "Law and Government",
+          "searchVolume": "500+",
+          "started": "4h ago",
+          "percentageIncrease": "1000%"
+        },
+        {
+          "name": "government shutdown",
+          "relevanceScore": 95,
+          "category": "Law and Government",
+          "searchVolume": "500+",
+          "started": "9h ago",
+          "percentageIncrease": "200%"
         }
       ]
     },
     {
       "name": "Oklahoma",
       "code": "OK",
-      "topTopic": "retirement age",
+      "topTopic": "social security benefits",
       "category": "Law and Government",
       "trendingScore": 100,
       "topics": [
         {
-          "name": "retirement age",
+          "name": "social security benefits",
           "relevanceScore": 100,
           "category": "Law and Government",
-          "searchVolume": "2K+",
-          "started": "21h ago",
+          "searchVolume": "1K+",
+          "started": "4h ago",
           "percentageIncrease": "1000%"
         }
       ]
@@ -709,16 +697,16 @@
     {
       "name": "Washington",
       "code": "WA",
-      "topTopic": "iran news",
+      "topTopic": "social security benefits",
       "category": "Law and Government",
       "trendingScore": 100,
       "topics": [
         {
-          "name": "iran news",
+          "name": "social security benefits",
           "relevanceScore": 100,
           "category": "Law and Government",
-          "searchVolume": "100+",
-          "started": "1h ago",
+          "searchVolume": "500+",
+          "started": "4h ago",
           "percentageIncrease": "1000%"
         }
       ]
@@ -726,16 +714,16 @@
     {
       "name": "Alabama",
       "code": "AL",
-      "topTopic": "retirement age",
+      "topTopic": "social security benefits",
       "category": "Law and Government",
       "trendingScore": 100,
       "topics": [
         {
-          "name": "retirement age",
+          "name": "social security benefits",
           "relevanceScore": 100,
           "category": "Law and Government",
-          "searchVolume": "2K+",
-          "started": "22h ago",
+          "searchVolume": "1K+",
+          "started": "4h ago",
           "percentageIncrease": "1000%"
         }
       ]
@@ -743,16 +731,16 @@
     {
       "name": "Kansas",
       "code": "KS",
-      "topTopic": "retirement age",
+      "topTopic": "social security benefits",
       "category": "Law and Government",
       "trendingScore": 100,
       "topics": [
         {
-          "name": "retirement age",
+          "name": "social security benefits",
           "relevanceScore": 100,
           "category": "Law and Government",
-          "searchVolume": "1K+",
-          "started": "20h ago",
+          "searchVolume": "500+",
+          "started": "3h ago",
           "percentageIncrease": "900%"
         }
       ]
@@ -760,68 +748,84 @@
     {
       "name": "New Mexico",
       "code": "NM",
-      "topTopic": "retirement age",
+      "topTopic": "prisoner",
       "category": "Law and Government",
       "trendingScore": 100,
       "topics": [
         {
-          "name": "retirement age",
+          "name": "prisoner",
           "relevanceScore": 100,
           "category": "Law and Government",
-          "searchVolume": "500+",
-          "started": "19h ago",
-          "percentageIncrease": "500%"
+          "searchVolume": "2K+",
+          "started": "7h ago",
+          "percentageIncrease": "1000%"
         }
       ]
     },
     {
       "name": "Colorado",
       "code": "CO",
-      "topTopic": "cortez colorado",
+      "topTopic": "social security benefits",
       "category": "Law and Government",
       "trendingScore": 100,
       "topics": [
         {
-          "name": "cortez colorado",
+          "name": "social security benefits",
           "relevanceScore": 100,
           "category": "Law and Government",
-          "searchVolume": "100+",
-          "started": "40 minutes ago",
-          "percentageIncrease": "500%"
+          "searchVolume": "500+",
+          "started": "4h ago",
+          "percentageIncrease": "1000%"
+        },
+        {
+          "name": "cortez colorado",
+          "relevanceScore": 95,
+          "category": "Law and Government",
+          "searchVolume": "500+",
+          "started": "21h ago",
+          "percentageIncrease": "400%"
         }
       ]
     },
     {
       "name": "Minnesota",
       "code": "MN",
-      "topTopic": "trump accounts for kids",
+      "topTopic": "social security benefits",
       "category": "Law and Government",
-      "trendingScore": 95,
+      "trendingScore": 100,
       "topics": [
         {
-          "name": "trump accounts for kids",
-          "relevanceScore": 95,
+          "name": "social security benefits",
+          "relevanceScore": 100,
           "category": "Law and Government",
-          "searchVolume": "100+",
-          "started": "5h ago",
-          "percentageIncrease": "200%"
+          "searchVolume": "500+",
+          "started": "4h ago",
+          "percentageIncrease": "1000%"
         }
       ]
     },
     {
       "name": "Mississippi",
       "code": "MS",
-      "topTopic": "retirement age",
+      "topTopic": "social security benefits",
       "category": "Law and Government",
       "trendingScore": 100,
       "topics": [
         {
-          "name": "retirement age",
+          "name": "social security benefits",
           "relevanceScore": 100,
           "category": "Law and Government",
-          "searchVolume": "1K+",
-          "started": "21h ago",
-          "percentageIncrease": "800%"
+          "searchVolume": "500+",
+          "started": "4h ago",
+          "percentageIncrease": "1000%"
+        },
+        {
+          "name": "foreclosure",
+          "relevanceScore": 95,
+          "category": "Law and Government",
+          "searchVolume": "100+",
+          "started": "9h ago",
+          "percentageIncrease": "200%"
         }
       ]
     },
@@ -845,33 +849,17 @@
     {
       "name": "Puerto Rico",
       "code": "PR",
-      "topTopic": "fuego",
+      "topTopic": "medicaid",
       "category": "Law and Government",
       "trendingScore": 100,
       "topics": [
         {
-          "name": "fuego",
+          "name": "medicaid",
           "relevanceScore": 100,
-          "category": "Law and Government",
-          "searchVolume": "10K+",
-          "started": "19h ago",
-          "percentageIncrease": "1000%"
-        },
-        {
-          "name": "arresto",
-          "relevanceScore": 100,
-          "category": "Law and Government",
-          "searchVolume": "1K+",
-          "started": "10h ago",
-          "percentageIncrease": "1000%"
-        },
-        {
-          "name": "seguridad social",
-          "relevanceScore": 95,
           "category": "Law and Government",
           "searchVolume": "500+",
-          "started": "18h ago",
-          "percentageIncrease": "200%"
+          "started": "3h ago",
+          "percentageIncrease": "1000%"
         }
       ]
     },
@@ -999,16 +987,16 @@
     {
       "name": "Wisconsin",
       "code": "WI",
-      "topTopic": "retirement age",
+      "topTopic": "social security benefits",
       "category": "Law and Government",
       "trendingScore": 100,
       "topics": [
         {
-          "name": "retirement age",
+          "name": "social security benefits",
           "relevanceScore": 100,
           "category": "Law and Government",
-          "searchVolume": "2K+",
-          "started": "21h ago",
+          "searchVolume": "500+",
+          "started": "4h ago",
           "percentageIncrease": "1000%"
         }
       ]
@@ -1016,42 +1004,43 @@
     {
       "name": "Iowa",
       "code": "IA",
-      "topTopic": "retirement age",
+      "topTopic": "social security benefits",
       "category": "Law and Government",
       "trendingScore": 100,
       "topics": [
         {
-          "name": "retirement age",
-          "relevanceScore": 100,
-          "category": "Law and Government",
-          "searchVolume": "1K+",
-          "started": "20h ago",
-          "percentageIncrease": "800%"
-        },
-        {
-          "name": "judge",
+          "name": "social security benefits",
           "relevanceScore": 100,
           "category": "Law and Government",
           "searchVolume": "500+",
-          "started": "20h ago",
-          "percentageIncrease": "1000%"
+          "started": "3h ago",
+          "percentageIncrease": "900%"
         }
       ]
     },
     {
       "name": "Nevada",
       "code": "NV",
-      "topTopic": "retirement age",
+      "topTopic": "social security benefits",
       "category": "Law and Government",
       "trendingScore": 100,
       "topics": [
         {
-          "name": "retirement age",
+          "name": "social security benefits",
           "relevanceScore": 100,
           "category": "Law and Government",
-          "searchVolume": "1K+",
-          "started": "20h ago",
-          "percentageIncrease": "600%"
+          "searchVolume": "500+",
+          "started": "3h ago",
+          "percentageIncrease": "900%"
+        },
+        {
+          "name": "allison saul boulder city",
+          "relevanceScore": 95,
+          "category": "Law and Government",
+          "searchVolume": "500+",
+          "started": "13h ago",
+          "trendBreakdown": "allison",
+          "percentageIncrease": "300%"
         }
       ]
     },
@@ -1075,33 +1064,33 @@
     {
       "name": "Connecticut",
       "code": "CT",
-      "topTopic": "retirement age",
+      "topTopic": "connecticut",
       "category": "Law and Government",
       "trendingScore": 100,
       "topics": [
         {
-          "name": "retirement age",
+          "name": "connecticut",
           "relevanceScore": 100,
           "category": "Law and Government",
-          "searchVolume": "1K+",
-          "started": "20h ago",
-          "percentageIncrease": "800%"
+          "searchVolume": "2K+",
+          "started": "23h ago",
+          "percentageIncrease": "1000%"
         }
       ]
     },
     {
       "name": "Kentucky",
       "code": "KY",
-      "topTopic": "retirement age",
+      "topTopic": "social security benefits",
       "category": "Law and Government",
       "trendingScore": 100,
       "topics": [
         {
-          "name": "retirement age",
+          "name": "social security benefits",
           "relevanceScore": 100,
           "category": "Law and Government",
-          "searchVolume": "2K+",
-          "started": "21h ago",
+          "searchVolume": "1K+",
+          "started": "4h ago",
           "percentageIncrease": "1000%"
         }
       ]
@@ -1109,16 +1098,16 @@
     {
       "name": "Arkansas",
       "code": "AR",
-      "topTopic": "retirement age",
+      "topTopic": "social security benefits",
       "category": "Law and Government",
       "trendingScore": 100,
       "topics": [
         {
-          "name": "retirement age",
+          "name": "social security benefits",
           "relevanceScore": 100,
           "category": "Law and Government",
-          "searchVolume": "1K+",
-          "started": "21h ago",
+          "searchVolume": "500+",
+          "started": "4h ago",
           "percentageIncrease": "1000%"
         }
       ]
@@ -1126,24 +1115,16 @@
     {
       "name": "Louisiana",
       "code": "LA",
-      "topTopic": "retirement age",
+      "topTopic": "social security benefits",
       "category": "Law and Government",
       "trendingScore": 100,
       "topics": [
         {
-          "name": "retirement age",
+          "name": "social security benefits",
           "relevanceScore": 100,
           "category": "Law and Government",
-          "searchVolume": "2K+",
-          "started": "21h ago",
-          "percentageIncrease": "1000%"
-        },
-        {
-          "name": "canada–united states",
-          "relevanceScore": 100,
-          "category": "Law and Government",
-          "searchVolume": "100+",
-          "started": "23h ago",
+          "searchVolume": "1K+",
+          "started": "4h ago",
           "percentageIncrease": "1000%"
         }
       ]

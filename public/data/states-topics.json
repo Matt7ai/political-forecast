@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-06T21:42:06.826Z",
+  "timestamp": "2026-12-07T03:06:13.420Z",
   "states": [
     {
       "name": "California",
@@ -13,25 +13,48 @@
           "relevanceScore": 100,
           "category": "Law and Government",
           "searchVolume": "2K+",
-          "started": "4h ago",
-          "trendBreakdown": "john",
-          "percentageIncrease": "700%"
+          "started": "9h ago",
+          "percentageIncrease": "1000%"
         },
         {
-          "name": "netanyahu",
+          "name": "court",
           "relevanceScore": 100,
           "category": "Law and Government",
           "searchVolume": "1K+",
-          "started": "2h ago",
+          "started": "3h ago",
+          "percentageIncrease": "1000%"
+        },
+        {
+          "name": "netanyahu",
+          "relevanceScore": 95,
+          "category": "Law and Government",
+          "searchVolume": "2K+",
+          "started": "7h ago",
           "trendBreakdown": "gadi",
-          "percentageIncrease": "500%"
+          "percentageIncrease": "300%"
         },
         {
           "name": "joaquín guzmán",
           "relevanceScore": 95,
           "category": "Law and Government",
+          "searchVolume": "1K+",
+          "started": "12h ago",
+          "percentageIncrease": "300%"
+        },
+        {
+          "name": "telemundo",
+          "relevanceScore": 95,
+          "category": "Law and Government",
+          "searchVolume": "100+",
+          "started": "40 minutes ago",
+          "percentageIncrease": "300%"
+        },
+        {
+          "name": "us mortgage rates housing freeze",
+          "relevanceScore": 95,
+          "category": "Law and Government",
           "searchVolume": "500+",
-          "started": "6h ago",
+          "started": "9h ago",
           "percentageIncrease": "300%"
         },
         {
@@ -39,7 +62,7 @@
           "relevanceScore": 90,
           "category": "Law and Government",
           "searchVolume": "100+",
-          "started": "6h ago",
+          "started": "11h ago",
           "percentageIncrease": "100%"
         }
       ]
@@ -56,7 +79,7 @@
           "relevanceScore": 95,
           "category": "Law and Government",
           "searchVolume": "100+",
-          "started": "6h ago",
+          "started": "11h ago",
           "percentageIncrease": "300%"
         }
       ]
@@ -64,16 +87,24 @@
     {
       "name": "Florida",
       "code": "FL",
-      "topTopic": "agencia central de inteligencia",
+      "topTopic": "court",
       "category": "Law and Government",
       "trendingScore": 100,
       "topics": [
+        {
+          "name": "court",
+          "relevanceScore": 100,
+          "category": "Law and Government",
+          "searchVolume": "500+",
+          "started": "2h ago",
+          "percentageIncrease": "1000%"
+        },
         {
           "name": "agencia central de inteligencia",
           "relevanceScore": 100,
           "category": "Law and Government",
           "searchVolume": "1K+",
-          "started": "8h ago",
+          "started": "13h ago",
           "percentageIncrease": "1000%"
         },
         {
@@ -81,7 +112,7 @@
           "relevanceScore": 100,
           "category": "Law and Government",
           "searchVolume": "500+",
-          "started": "9h ago",
+          "started": "14h ago",
           "percentageIncrease": "1000%"
         },
         {
@@ -89,23 +120,32 @@
           "relevanceScore": 100,
           "category": "Law and Government",
           "searchVolume": "100+",
-          "started": "18h ago",
+          "started": "23h ago",
           "percentageIncrease": "500%"
         },
         {
-          "name": "netanyahu",
+          "name": "gadi eisenkot",
           "relevanceScore": 95,
           "category": "Law and Government",
-          "searchVolume": "100+",
-          "started": "30 minutes ago",
-          "percentageIncrease": "400%"
+          "searchVolume": "500+",
+          "started": "3h ago",
+          "trendBreakdown": "gadi",
+          "percentageIncrease": "200%"
+        },
+        {
+          "name": "us mortgage rates housing freeze",
+          "relevanceScore": 95,
+          "category": "Law and Government",
+          "searchVolume": "500+",
+          "started": "11h ago",
+          "percentageIncrease": "300%"
         },
         {
           "name": "jackie liang",
           "relevanceScore": 95,
           "category": "Law and Government",
           "searchVolume": "500+",
-          "started": "12h ago",
+          "started": "17h ago",
           "trendBreakdown": "liang",
           "percentageIncrease": "200%"
         },
@@ -114,24 +154,7 @@
           "relevanceScore": 95,
           "category": "Law and Government",
           "searchVolume": "100+",
-          "started": "3h ago",
-          "percentageIncrease": "200%"
-        },
-        {
-          "name": "haiti",
-          "relevanceScore": 95,
-          "category": "Law and Government",
-          "searchVolume": "100+",
-          "started": "23h ago",
-          "percentageIncrease": "400%"
-        },
-        {
-          "name": "king charles",
-          "relevanceScore": 95,
-          "category": "Law and Government",
-          "searchVolume": "100+",
-          "started": "11h ago",
-          "trendBreakdown": "prince",
+          "started": "8h ago",
           "percentageIncrease": "200%"
         }
       ]
@@ -139,27 +162,17 @@
     {
       "name": "Georgia",
       "code": "GA",
-      "topTopic": "fawn weaver",
+      "topTopic": "servicio de control de inmigración y",
       "category": "Law and Government",
       "trendingScore": 100,
       "topics": [
         {
-          "name": "fawn weaver",
+          "name": "servicio de control de inmigración y",
           "relevanceScore": 100,
           "category": "Law and Government",
-          "searchVolume": "1K+",
-          "started": "22h ago",
-          "trendBreakdown": "fawn",
-          "percentageIncrease": "600%"
-        },
-        {
-          "name": "jacky jie cai liang",
-          "relevanceScore": 95,
-          "category": "Law and Government",
-          "searchVolume": "1K+",
-          "started": "20h ago",
-          "trendBreakdown": "jacky",
-          "percentageIncrease": "200%"
+          "searchVolume": "100+",
+          "started": "10 minutes ago",
+          "percentageIncrease": "500%"
         }
       ]
     },
@@ -322,27 +335,33 @@
     {
       "name": "New Jersey",
       "code": "NJ",
-      "topTopic": "netanyahu",
+      "topTopic": "new jersey",
       "category": "Law and Government",
-      "trendingScore": 95,
+      "trendingScore": 100,
       "topics": [
         {
-          "name": "netanyahu",
+          "name": "new jersey",
+          "relevanceScore": 100,
+          "category": "Law and Government",
+          "searchVolume": "1K+",
+          "started": "10h ago",
+          "percentageIncrease": "800%"
+        },
+        {
+          "name": "court",
+          "relevanceScore": 100,
+          "category": "Law and Government",
+          "searchVolume": "100+",
+          "started": "1h ago",
+          "percentageIncrease": "700%"
+        },
+        {
+          "name": "fox",
           "relevanceScore": 95,
           "category": "Law and Government",
           "searchVolume": "100+",
-          "started": "50 minutes ago",
-          "trendBreakdown": "gadi",
+          "started": "9h ago",
           "percentageIncrease": "300%"
-        },
-        {
-          "name": "jacky liang",
-          "relevanceScore": 95,
-          "category": "Law and Government",
-          "searchVolume": "500+",
-          "started": "20h ago",
-          "trendBreakdown": "jie",
-          "percentageIncrease": "200%"
         }
       ]
     },
@@ -358,7 +377,7 @@
           "relevanceScore": 95,
           "category": "Law and Government",
           "searchVolume": "100+",
-          "started": "18h ago",
+          "started": "23h ago",
           "percentageIncrease": "300%"
         }
       ]
@@ -374,61 +393,52 @@
           "name": "gadi eisenkot",
           "relevanceScore": 100,
           "category": "Law and Government",
-          "searchVolume": "1K+",
-          "started": "2h ago",
-          "trendBreakdown": "itbenjamin",
-          "percentageIncrease": "1000%"
+          "searchVolume": "2K+",
+          "started": "7h ago",
+          "trendBreakdown": "itgadi",
+          "percentageIncrease": "600%"
         },
         {
-          "name": "jacky jie cai liang suspects",
-          "relevanceScore": 95,
+          "name": "court",
+          "relevanceScore": 100,
           "category": "Law and Government",
-          "searchVolume": "500+",
-          "started": "9h ago",
-          "trendBreakdown": "susan",
-          "percentageIncrease": "200%"
+          "searchVolume": "1K+",
+          "started": "3h ago",
+          "percentageIncrease": "800%"
         },
         {
           "name": "fawn weaver",
           "relevanceScore": 95,
           "category": "Law and Government",
           "searchVolume": "100+",
-          "started": "10h ago",
+          "started": "15h ago",
           "percentageIncrease": "200%"
+        },
+        {
+          "name": "nytimes",
+          "relevanceScore": 85,
+          "category": "Law and Government",
+          "searchVolume": "100+",
+          "started": "14h ago",
+          "trendBreakdown": "timesny",
+          "percentageIncrease": "75%"
         }
       ]
     },
     {
       "name": "Ohio",
       "code": "OH",
-      "topTopic": "meghan markle",
+      "topTopic": "police",
       "category": "Law and Government",
       "trendingScore": 100,
       "topics": [
         {
-          "name": "meghan markle",
+          "name": "police",
           "relevanceScore": 100,
           "category": "Law and Government",
-          "searchVolume": "500+",
-          "started": "22h ago",
-          "percentageIncrease": "500%"
-        },
-        {
-          "name": "fort hood shooting",
-          "relevanceScore": 95,
-          "category": "Law and Government",
-          "searchVolume": "5K+",
-          "started": "17h ago",
-          "trendBreakdown": "nidal",
-          "percentageIncrease": "300%"
-        },
-        {
-          "name": "jacky liang",
-          "relevanceScore": 90,
-          "category": "Law and Government",
           "searchVolume": "100+",
-          "started": "10h ago",
-          "percentageIncrease": "100%"
+          "started": "1h ago",
+          "percentageIncrease": "800%"
         }
       ]
     },
@@ -453,41 +463,33 @@
     {
       "name": "Pennsylvania",
       "code": "PA",
-      "topTopic": "philadelphia",
+      "topTopic": "jacky liang",
       "category": "Law and Government",
-      "trendingScore": 100,
+      "trendingScore": 95,
       "topics": [
-        {
-          "name": "philadelphia",
-          "relevanceScore": 100,
-          "category": "Law and Government",
-          "searchVolume": "1K+",
-          "started": "16h ago",
-          "percentageIncrease": "700%"
-        },
-        {
-          "name": "lw automotive",
-          "relevanceScore": 95,
-          "category": "Law and Government",
-          "searchVolume": "500+",
-          "started": "19h ago",
-          "percentageIncrease": "400%"
-        },
         {
           "name": "jacky liang",
           "relevanceScore": 95,
           "category": "Law and Government",
           "searchVolume": "500+",
-          "started": "17h ago",
+          "started": "22h ago",
           "trendBreakdown": "jackie",
           "percentageIncrease": "200%"
+        },
+        {
+          "name": "fox",
+          "relevanceScore": 95,
+          "category": "Law and Government",
+          "searchVolume": "100+",
+          "started": "5h ago",
+          "percentageIncrease": "300%"
         },
         {
           "name": "license",
           "relevanceScore": 95,
           "category": "Law and Government",
           "searchVolume": "100+",
-          "started": "9h ago",
+          "started": "15h ago",
           "percentageIncrease": "200%"
         }
       ]
@@ -540,17 +542,16 @@
     {
       "name": "Texas",
       "code": "TX",
-      "topTopic": "deerbrook mall",
+      "topTopic": "court",
       "category": "Law and Government",
       "trendingScore": 100,
       "topics": [
         {
-          "name": "deerbrook mall",
+          "name": "court",
           "relevanceScore": 100,
           "category": "Law and Government",
-          "searchVolume": "5K+",
-          "started": "20h ago",
-          "trendBreakdown": "deerbrook",
+          "searchVolume": "500+",
+          "started": "2h ago",
           "percentageIncrease": "700%"
         },
         {
@@ -558,7 +559,7 @@
           "relevanceScore": 100,
           "category": "Law and Government",
           "searchVolume": "500+",
-          "started": "5h ago",
+          "started": "10h ago",
           "trendBreakdown": "car",
           "percentageIncrease": "1000%"
         },
@@ -567,57 +568,49 @@
           "relevanceScore": 100,
           "category": "Law and Government",
           "searchVolume": "500+",
-          "started": "5h ago",
+          "started": "10h ago",
           "percentageIncrease": "1000%"
-        },
-        {
-          "name": "jacky liang",
-          "relevanceScore": 95,
-          "category": "Law and Government",
-          "searchVolume": "2K+",
-          "started": "21h ago",
-          "trendBreakdown": "jackie",
-          "percentageIncrease": "200%"
         },
         {
           "name": "joaquín guzmán",
           "relevanceScore": 95,
           "category": "Law and Government",
           "searchVolume": "500+",
-          "started": "6h ago",
+          "started": "11h ago",
           "percentageIncrease": "300%"
         },
         {
-          "name": "fawn weaver",
+          "name": "us mortgage rates housing freeze",
           "relevanceScore": 95,
           "category": "Law and Government",
-          "searchVolume": "1K+",
-          "started": "22h ago",
-          "percentageIncrease": "200%"
+          "searchVolume": "500+",
+          "started": "10h ago",
+          "percentageIncrease": "300%"
+        },
+        {
+          "name": "gadi eisenkot netanyahu",
+          "relevanceScore": 95,
+          "category": "Law and Government",
+          "searchVolume": "500+",
+          "started": "3h ago",
+          "trendBreakdown": "itgadi",
+          "percentageIncrease": "400%"
         },
         {
           "name": "us state department haiti warning",
           "relevanceScore": 95,
           "category": "Law and Government",
           "searchVolume": "500+",
-          "started": "10h ago",
+          "started": "15h ago",
           "percentageIncrease": "200%"
         },
         {
-          "name": "hasan nidal execution",
-          "relevanceScore": 95,
-          "category": "Law and Government",
-          "searchVolume": "500+",
-          "started": "20h ago",
-          "percentageIncrease": "300%"
-        },
-        {
-          "name": "pete hegseth simi valley speech",
+          "name": "avery ranch shooting",
           "relevanceScore": 95,
           "category": "Law and Government",
           "searchVolume": "100+",
-          "started": "19h ago",
-          "percentageIncrease": "400%"
+          "started": "2h ago",
+          "percentageIncrease": "200%"
         }
       ]
     },
@@ -642,24 +635,16 @@
     {
       "name": "District of Columbia",
       "code": "DC",
-      "topTopic": "fawn weaver",
+      "topTopic": "jackie liang",
       "category": "Law and Government",
       "trendingScore": 95,
       "topics": [
-        {
-          "name": "fawn weaver",
-          "relevanceScore": 95,
-          "category": "Law and Government",
-          "searchVolume": "500+",
-          "started": "21h ago",
-          "percentageIncrease": "300%"
-        },
         {
           "name": "jackie liang",
           "relevanceScore": 95,
           "category": "Law and Government",
           "searchVolume": "100+",
-          "started": "10h ago",
+          "started": "15h ago",
           "trendBreakdown": "liang",
           "percentageIncrease": "200%"
         }
@@ -710,27 +695,17 @@
     {
       "name": "Washington",
       "code": "WA",
-      "topTopic": "nidal hasan execution",
+      "topTopic": "clarence thomas",
       "category": "Law and Government",
       "trendingScore": 100,
       "topics": [
         {
-          "name": "nidal hasan execution",
+          "name": "clarence thomas",
           "relevanceScore": 100,
           "category": "Law and Government",
-          "searchVolume": "5K+",
-          "started": "18h ago",
-          "trendBreakdown": "fort",
-          "percentageIncrease": "800%"
-        },
-        {
-          "name": "jacky liang",
-          "relevanceScore": 95,
-          "category": "Law and Government",
-          "searchVolume": "1K+",
-          "started": "22h ago",
-          "trendBreakdown": "jacky",
-          "percentageIncrease": "300%"
+          "searchVolume": "100+",
+          "started": "4h ago",
+          "percentageIncrease": "1000%"
         }
       ]
     },
@@ -764,7 +739,7 @@
           "relevanceScore": 90,
           "category": "Law and Government",
           "searchVolume": "100+",
-          "started": "7h ago",
+          "started": "12h ago",
           "percentageIncrease": "100%"
         }
       ]
@@ -798,24 +773,16 @@
     {
       "name": "Colorado",
       "code": "CO",
-      "topTopic": "texas",
+      "topTopic": "jacky liang",
       "category": "Law and Government",
-      "trendingScore": 100,
+      "trendingScore": 95,
       "topics": [
-        {
-          "name": "texas",
-          "relevanceScore": 100,
-          "category": "Law and Government",
-          "searchVolume": "500+",
-          "started": "22h ago",
-          "percentageIncrease": "500%"
-        },
         {
           "name": "jacky liang",
           "relevanceScore": 95,
           "category": "Law and Government",
           "searchVolume": "100+",
-          "started": "6h ago",
+          "started": "11h ago",
           "trendBreakdown": "jacky",
           "percentageIncrease": "200%"
         }
@@ -833,7 +800,7 @@
           "relevanceScore": 100,
           "category": "Law and Government",
           "searchVolume": "100+",
-          "started": "5h ago",
+          "started": "10h ago",
           "percentageIncrease": "600%"
         }
       ]
@@ -877,25 +844,26 @@
     {
       "name": "Puerto Rico",
       "code": "PR",
-      "topTopic": "estados unidos",
+      "topTopic": "hanzel la h",
       "category": "Law and Government",
       "trendingScore": 100,
       "topics": [
         {
-          "name": "estados unidos",
+          "name": "hanzel la h",
           "relevanceScore": 100,
           "category": "Law and Government",
-          "searchVolume": "2K+",
-          "started": "22h ago",
+          "searchVolume": "500+",
+          "started": "5h ago",
+          "trendBreakdown": "cabo",
           "percentageIncrease": "600%"
         },
         {
-          "name": "jenniffer",
+          "name": "aeronave",
           "relevanceScore": 100,
           "category": "Law and Government",
-          "searchVolume": "2K+",
-          "started": "22h ago",
-          "percentageIncrease": "800%"
+          "searchVolume": "1K+",
+          "started": "12h ago",
+          "percentageIncrease": "900%"
         }
       ]
     },
@@ -1107,7 +1075,7 @@
           "relevanceScore": 100,
           "category": "Law and Government",
           "searchVolume": "1K+",
-          "started": "8h ago",
+          "started": "14h ago",
           "trendBreakdown": "stamford",
           "percentageIncrease": "900%"
         }

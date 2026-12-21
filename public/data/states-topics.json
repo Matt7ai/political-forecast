@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-21T04:31:42.194Z",
+  "timestamp": "2026-12-21T14:32:46.880Z",
   "states": [
     {
       "name": "California",
@@ -13,24 +13,24 @@
           "relevanceScore": 100,
           "category": "Law and Government",
           "searchVolume": "5K+",
-          "started": "8h ago",
+          "started": "18h ago",
           "trendBreakdown": "chp",
-          "percentageIncrease": "800%"
+          "percentageIncrease": "500%"
+        },
+        {
+          "name": "pike",
+          "relevanceScore": 95,
+          "category": "Law and Government",
+          "searchVolume": "500+",
+          "started": "5h ago",
+          "percentageIncrease": "300%"
         },
         {
           "name": "bipartisan healthcare bill",
           "relevanceScore": 95,
           "category": "Law and Government",
-          "searchVolume": "500+",
-          "started": "6h ago",
-          "percentageIncrease": "400%"
-        },
-        {
-          "name": "claudia sheinbaum",
-          "relevanceScore": 95,
-          "category": "Law and Government",
-          "searchVolume": "500+",
-          "started": "3h ago",
+          "searchVolume": "1K+",
+          "started": "16h ago",
           "percentageIncrease": "300%"
         },
         {
@@ -38,7 +38,7 @@
           "relevanceScore": 95,
           "category": "Law and Government",
           "searchVolume": "1K+",
-          "started": "12h ago",
+          "started": "22h ago",
           "percentageIncrease": "300%"
         },
         {
@@ -46,93 +46,126 @@
           "relevanceScore": 95,
           "category": "Law and Government",
           "searchVolume": "500+",
-          "started": "12h ago",
+          "started": "22h ago",
           "trendBreakdown": "kate",
           "percentageIncrease": "400%"
+        },
+        {
+          "name": "tito sotto",
+          "relevanceScore": 90,
+          "category": "Law and Government",
+          "searchVolume": "100+",
+          "started": "9h ago",
+          "percentageIncrease": "100%"
         }
       ]
     },
     {
       "name": "Arizona",
       "code": "AZ",
-      "topTopic": "brandon gill",
+      "topTopic": "pike",
       "category": "Law and Government",
       "trendingScore": 100,
       "topics": [
         {
-          "name": "brandon gill",
+          "name": "pike",
           "relevanceScore": 100,
           "category": "Law and Government",
           "searchVolume": "100+",
-          "started": "19h ago",
-          "percentageIncrease": "600%"
-        },
-        {
-          "name": "news today",
-          "relevanceScore": 85,
-          "category": "Law and Government",
-          "searchVolume": "100+",
           "started": "1h ago",
-          "percentageIncrease": "50%"
+          "percentageIncrease": "1000%"
         }
       ]
     },
     {
       "name": "Florida",
       "code": "FL",
-      "topTopic": "kate middleton prince william christmas card",
+      "topTopic": "fbi rush document production congress",
       "category": "Law and Government",
       "trendingScore": 100,
       "topics": [
+        {
+          "name": "fbi rush document production congress",
+          "relevanceScore": 100,
+          "category": "Law and Government",
+          "searchVolume": "500+",
+          "started": "1h ago",
+          "percentageIncrease": "1000%"
+        },
+        {
+          "name": "pike",
+          "relevanceScore": 100,
+          "category": "Law and Government",
+          "searchVolume": "500+",
+          "started": "7h ago",
+          "percentageIncrease": "900%"
+        },
         {
           "name": "kate middleton prince william christmas card",
           "relevanceScore": 100,
           "category": "Law and Government",
           "searchVolume": "500+",
-          "started": "13h ago",
+          "started": "23h ago",
           "trendBreakdown": "kate",
           "percentageIncrease": "700%"
         },
         {
-          "name": "nicole saphier",
+          "name": "congreso",
           "relevanceScore": 95,
           "category": "Law and Government",
-          "searchVolume": "100+",
-          "started": "5h ago",
-          "percentageIncrease": "200%"
+          "searchVolume": "500+",
+          "started": "13h ago",
+          "percentageIncrease": "300%"
         },
         {
           "name": "kate middleton prince william marriage",
           "relevanceScore": 95,
           "category": "Law and Government",
           "searchVolume": "100+",
-          "started": "12h ago",
+          "started": "22h ago",
           "percentageIncrease": "300%"
         },
         {
-          "name": "meghan, duchess of",
-          "relevanceScore": 95,
+          "name": "breaking news",
+          "relevanceScore": 90,
           "category": "Law and Government",
           "searchVolume": "100+",
-          "started": "16h ago",
-          "percentageIncrease": "200%"
+          "started": "2h ago",
+          "trendBreakdown": "abc",
+          "percentageIncrease": "100%"
+        },
+        {
+          "name": "nicole saphier",
+          "relevanceScore": 90,
+          "category": "Law and Government",
+          "searchVolume": "100+",
+          "started": "15h ago",
+          "percentageIncrease": "100%"
+        },
+        {
+          "name": "news today",
+          "relevanceScore": 85,
+          "category": "Law and Government",
+          "searchVolume": "100+",
+          "started": "4h ago",
+          "percentageIncrease": "75%"
         }
       ]
     },
     {
       "name": "Georgia",
       "code": "GA",
-      "topTopic": "boat",
+      "topTopic": "fbi rush document production congress",
       "category": "Law and Government",
-      "trendingScore": 95,
+      "trendingScore": 100,
       "topics": [
         {
-          "name": "boat",
-          "relevanceScore": 95,
+          "name": "fbi rush document production congress",
+          "relevanceScore": 100,
           "category": "Law and Government",
           "searchVolume": "100+",
-          "started": "16h ago",
-          "percentageIncrease": "300%"
+          "started": "30 minutes ago",
+          "percentageIncrease": "800%"
         }
       ]
     },
@@ -156,171 +189,186 @@
     {
       "name": "Indiana",
       "code": "IN",
-      "topTopic": "fox news",
+      "topTopic": "pike",
       "category": "Law and Government",
-      "trendingScore": 85,
+      "trendingScore": 95,
       "topics": [
         {
-          "name": "fox news",
-          "relevanceScore": 85,
+          "name": "pike",
+          "relevanceScore": 95,
           "category": "Law and Government",
           "searchVolume": "100+",
-          "started": "8h ago",
-          "percentageIncrease": "50%"
+          "started": "1h ago",
+          "percentageIncrease": "400%"
         }
       ]
     },
     {
       "name": "Maryland",
       "code": "MD",
-      "topTopic": "news today",
+      "topTopic": "fbi rush document production congress",
       "category": "Law and Government",
-      "trendingScore": 90,
+      "trendingScore": 100,
       "topics": [
         {
-          "name": "news today",
-          "relevanceScore": 90,
+          "name": "fbi rush document production congress",
+          "relevanceScore": 100,
           "category": "Law and Government",
           "searchVolume": "100+",
-          "started": "15h ago",
-          "trendBreakdown": "luigi",
-          "percentageIncrease": "100%"
+          "started": "50 minutes ago",
+          "percentageIncrease": "600%"
         }
       ]
     },
     {
       "name": "Michigan",
       "code": "MI",
-      "topTopic": "jameson williams",
+      "topTopic": "bipartisan healthcare bill",
       "category": "Law and Government",
-      "trendingScore": 100,
+      "trendingScore": 95,
       "topics": [
         {
-          "name": "jameson williams",
-          "relevanceScore": 100,
-          "category": "Law and Government",
-          "searchVolume": "5K+",
-          "started": "22h ago",
-          "percentageIncrease": "1000%"
-        },
-        {
-          "name": "boat",
+          "name": "bipartisan healthcare bill",
           "relevanceScore": 95,
           "category": "Law and Government",
           "searchVolume": "100+",
           "started": "10h ago",
-          "percentageIncrease": "400%"
+          "percentageIncrease": "200%"
         }
       ]
     },
     {
       "name": "Massachusetts",
       "code": "MA",
-      "topTopic": "servicio de ciudadanía e inmigración de",
+      "topTopic": "bribery",
       "category": "Law and Government",
       "trendingScore": 100,
       "topics": [
         {
-          "name": "servicio de ciudadanía e inmigración de",
+          "name": "bribery",
           "relevanceScore": 100,
           "category": "Law and Government",
           "searchVolume": "100+",
-          "started": "22h ago",
-          "percentageIncrease": "500%"
+          "started": "1h ago",
+          "percentageIncrease": "1000%"
+        },
+        {
+          "name": "fbi rush document production congress",
+          "relevanceScore": 100,
+          "category": "Law and Government",
+          "searchVolume": "100+",
+          "started": "40 minutes ago",
+          "percentageIncrease": "1000%"
         }
       ]
     },
     {
       "name": "Missouri",
       "code": "MO",
-      "topTopic": "justice department comey indictment failure",
+      "topTopic": "pike",
       "category": "Law and Government",
-      "trendingScore": 95,
+      "trendingScore": 100,
       "topics": [
         {
-          "name": "justice department comey indictment failure",
-          "relevanceScore": 95,
+          "name": "pike",
+          "relevanceScore": 100,
           "category": "Law and Government",
           "searchVolume": "100+",
-          "started": "19h ago",
-          "percentageIncrease": "400%"
+          "started": "30 minutes ago",
+          "percentageIncrease": "600%"
         }
       ]
     },
     {
       "name": "New Jersey",
       "code": "NJ",
-      "topTopic": "eric rosado",
+      "topTopic": "pike",
       "category": "Law and Government",
       "trendingScore": 100,
       "topics": [
         {
-          "name": "eric rosado",
+          "name": "pike",
           "relevanceScore": 100,
           "category": "Law and Government",
-          "searchVolume": "2K+",
-          "started": "9h ago",
-          "trendBreakdown": "eric",
+          "searchVolume": "500+",
+          "started": "2h ago",
           "percentageIncrease": "1000%"
         },
         {
-          "name": "tom homan",
-          "relevanceScore": 95,
+          "name": "fbi rush document production congress",
+          "relevanceScore": 100,
           "category": "Law and Government",
           "searchVolume": "100+",
-          "started": "15h ago",
-          "percentageIncrease": "300%"
+          "started": "1h ago",
+          "percentageIncrease": "1000%"
+        },
+        {
+          "name": "eric rosado",
+          "relevanceScore": 100,
+          "category": "Law and Government",
+          "searchVolume": "5K+",
+          "started": "19h ago",
+          "trendBreakdown": "eric",
+          "percentageIncrease": "800%"
         }
       ]
     },
     {
       "name": "North Carolina",
       "code": "NC",
-      "topTopic": "traffic stop",
+      "topTopic": "pike",
       "category": "Law and Government",
-      "trendingScore": 95,
+      "trendingScore": 100,
       "topics": [
         {
-          "name": "traffic stop",
-          "relevanceScore": 95,
+          "name": "pike",
+          "relevanceScore": 100,
           "category": "Law and Government",
-          "searchVolume": "100+",
-          "started": "22h ago",
-          "percentageIncrease": "400%"
+          "searchVolume": "500+",
+          "started": "3h ago",
+          "percentageIncrease": "1000%"
         }
       ]
     },
     {
       "name": "New York",
       "code": "NY",
-      "topTopic": "kate middleton christmas card",
+      "topTopic": "pike",
       "category": "Law and Government",
       "trendingScore": 100,
       "topics": [
+        {
+          "name": "pike",
+          "relevanceScore": 100,
+          "category": "Law and Government",
+          "searchVolume": "1K+",
+          "started": "7h ago",
+          "percentageIncrease": "1000%"
+        },
+        {
+          "name": "fbi rush document production congress",
+          "relevanceScore": 100,
+          "category": "Law and Government",
+          "searchVolume": "500+",
+          "started": "1h ago",
+          "percentageIncrease": "1000%"
+        },
         {
           "name": "kate middleton christmas card",
           "relevanceScore": 100,
           "category": "Law and Government",
           "searchVolume": "500+",
-          "started": "12h ago",
+          "started": "22h ago",
           "trendBreakdown": "kate",
           "percentageIncrease": "700%"
         },
         {
-          "name": "new york state police",
+          "name": "bipartisan healthcare bill",
           "relevanceScore": 95,
           "category": "Law and Government",
-          "searchVolume": "1K+",
-          "started": "19h ago",
-          "percentageIncrease": "400%"
-        },
-        {
-          "name": "guyana",
-          "relevanceScore": 90,
-          "category": "Law and Government",
-          "searchVolume": "100+",
-          "started": "23h ago",
-          "percentageIncrease": "100%"
+          "searchVolume": "500+",
+          "started": "15h ago",
+          "percentageIncrease": "300%"
         }
       ]
     },
@@ -336,15 +384,15 @@
           "relevanceScore": 100,
           "category": "Law and Government",
           "searchVolume": "100+",
-          "started": "12h ago",
+          "started": "22h ago",
           "percentageIncrease": "1000%"
         },
         {
-          "name": "boat",
+          "name": "bipartisan healthcare bill",
           "relevanceScore": 95,
           "category": "Law and Government",
           "searchVolume": "100+",
-          "started": "18h ago",
+          "started": "11h ago",
           "percentageIncrease": "300%"
         }
       ]
@@ -369,24 +417,24 @@
     {
       "name": "Pennsylvania",
       "code": "PA",
-      "topTopic": "boat",
+      "topTopic": "pike",
       "category": "Law and Government",
-      "trendingScore": 95,
+      "trendingScore": 100,
       "topics": [
         {
-          "name": "boat",
-          "relevanceScore": 95,
+          "name": "pike",
+          "relevanceScore": 100,
           "category": "Law and Government",
-          "searchVolume": "100+",
-          "started": "15h ago",
-          "percentageIncrease": "400%"
+          "searchVolume": "500+",
+          "started": "3h ago",
+          "percentageIncrease": "1000%"
         },
         {
           "name": "new york state police",
           "relevanceScore": 95,
           "category": "Law and Government",
           "searchVolume": "100+",
-          "started": "13h ago",
+          "started": "23h ago",
           "percentageIncrease": "300%"
         }
       ]
@@ -394,17 +442,17 @@
     {
       "name": "South Carolina",
       "code": "SC",
-      "topTopic": "grant",
+      "topTopic": "pike",
       "category": "Law and Government",
       "trendingScore": 100,
       "topics": [
         {
-          "name": "grant",
+          "name": "pike",
           "relevanceScore": 100,
           "category": "Law and Government",
-          "searchVolume": "500+",
-          "started": "23h ago",
-          "percentageIncrease": "500%"
+          "searchVolume": "100+",
+          "started": "2h ago",
+          "percentageIncrease": "600%"
         }
       ]
     },
@@ -436,40 +484,48 @@
     {
       "name": "Texas",
       "code": "TX",
-      "topTopic": "bipartisan healthcare bill",
+      "topTopic": "fbi rush document production congress",
       "category": "Law and Government",
-      "trendingScore": 95,
+      "trendingScore": 100,
       "topics": [
+        {
+          "name": "fbi rush document production congress",
+          "relevanceScore": 100,
+          "category": "Law and Government",
+          "searchVolume": "500+",
+          "started": "1h ago",
+          "percentageIncrease": "1000%"
+        },
+        {
+          "name": "pike",
+          "relevanceScore": 95,
+          "category": "Law and Government",
+          "searchVolume": "500+",
+          "started": "7h ago",
+          "percentageIncrease": "200%"
+        },
         {
           "name": "bipartisan healthcare bill",
           "relevanceScore": 95,
           "category": "Law and Government",
           "searchVolume": "500+",
-          "started": "5h ago",
+          "started": "15h ago",
           "percentageIncrease": "300%"
         },
         {
-          "name": "ari telch",
-          "relevanceScore": 95,
-          "category": "Law and Government",
-          "searchVolume": "2K+",
-          "started": "23h ago",
-          "percentageIncrease": "400%"
-        },
-        {
-          "name": "claudia sheinbaum",
+          "name": "qatar boeing",
           "relevanceScore": 95,
           "category": "Law and Government",
           "searchVolume": "100+",
-          "started": "1h ago",
-          "percentageIncrease": "200%"
+          "started": "12h ago",
+          "percentageIncrease": "300%"
         },
         {
           "name": "senate ndaa",
           "relevanceScore": 95,
           "category": "Law and Government",
           "searchVolume": "100+",
-          "started": "12h ago",
+          "started": "22h ago",
           "percentageIncrease": "400%"
         }
       ]
@@ -477,17 +533,25 @@
     {
       "name": "Virginia",
       "code": "VA",
-      "topTopic": "boat",
+      "topTopic": "fbi rush document production congress",
       "category": "Law and Government",
-      "trendingScore": 95,
+      "trendingScore": 100,
       "topics": [
         {
-          "name": "boat",
-          "relevanceScore": 95,
+          "name": "fbi rush document production congress",
+          "relevanceScore": 100,
           "category": "Law and Government",
           "searchVolume": "100+",
-          "started": "15h ago",
-          "percentageIncrease": "300%"
+          "started": "1h ago",
+          "percentageIncrease": "1000%"
+        },
+        {
+          "name": "bipartisan healthcare bill",
+          "relevanceScore": 100,
+          "category": "Law and Government",
+          "searchVolume": "100+",
+          "started": "11h ago",
+          "percentageIncrease": "500%"
         }
       ]
     },
@@ -503,7 +567,7 @@
           "relevanceScore": 95,
           "category": "Law and Government",
           "searchVolume": "500+",
-          "started": "4h ago",
+          "started": "14h ago",
           "percentageIncrease": "300%"
         },
         {
@@ -511,33 +575,25 @@
           "relevanceScore": 95,
           "category": "Law and Government",
           "searchVolume": "100+",
-          "started": "1h ago",
-          "percentageIncrease": "300%"
+          "started": "11h ago",
+          "percentageIncrease": "200%"
         }
       ]
     },
     {
       "name": "Oklahoma",
       "code": "OK",
-      "topTopic": "grant",
+      "topTopic": "weather okc",
       "category": "Law and Government",
-      "trendingScore": 100,
+      "trendingScore": 90,
       "topics": [
         {
-          "name": "grant",
-          "relevanceScore": 100,
+          "name": "weather okc",
+          "relevanceScore": 90,
           "category": "Law and Government",
-          "searchVolume": "1K+",
-          "started": "20h ago",
-          "percentageIncrease": "700%"
-        },
-        {
-          "name": "luigi mangione",
-          "relevanceScore": 100,
-          "category": "Law and Government",
-          "searchVolume": "500+",
-          "started": "23h ago",
-          "percentageIncrease": "800%"
+          "searchVolume": "100+",
+          "started": "3h ago",
+          "percentageIncrease": "100%"
         }
       ]
     },
@@ -587,7 +643,7 @@
           "relevanceScore": 100,
           "category": "Law and Government",
           "searchVolume": "2K+",
-          "started": "13h ago",
+          "started": "23h ago",
           "percentageIncrease": "1000%"
         }
       ]
@@ -705,16 +761,32 @@
     {
       "name": "Puerto Rico",
       "code": "PR",
-      "topTopic": "embajador",
+      "topTopic": "servicio de control de inmigración y",
       "category": "Law and Government",
       "trendingScore": 100,
       "topics": [
+        {
+          "name": "servicio de control de inmigración y",
+          "relevanceScore": 100,
+          "category": "Law and Government",
+          "searchVolume": "1K+",
+          "started": "13h ago",
+          "percentageIncrease": "500%"
+        },
+        {
+          "name": "acuerdo",
+          "relevanceScore": 100,
+          "category": "Law and Government",
+          "searchVolume": "100+",
+          "started": "1h ago",
+          "percentageIncrease": "1000%"
+        },
         {
           "name": "embajador",
           "relevanceScore": 100,
           "category": "Law and Government",
           "searchVolume": "2K+",
-          "started": "12h ago",
+          "started": "22h ago",
           "percentageIncrease": "1000%"
         },
         {
@@ -722,15 +794,15 @@
           "relevanceScore": 100,
           "category": "Law and Government",
           "searchVolume": "2K+",
-          "started": "13h ago",
+          "started": "23h ago",
           "percentageIncrease": "1000%"
         },
         {
-          "name": "servicio de control de inmigración y",
+          "name": "jenniffer",
           "relevanceScore": 95,
           "category": "Law and Government",
           "searchVolume": "100+",
-          "started": "3h ago",
+          "started": "6h ago",
           "percentageIncrease": "200%"
         },
         {
@@ -738,16 +810,8 @@
           "relevanceScore": 95,
           "category": "Law and Government",
           "searchVolume": "100+",
-          "started": "13h ago",
+          "started": "23h ago",
           "percentageIncrease": "300%"
-        },
-        {
-          "name": "tsa",
-          "relevanceScore": 95,
-          "category": "Law and Government",
-          "searchVolume": "100+",
-          "started": "15h ago",
-          "percentageIncrease": "400%"
         }
       ]
     },
@@ -882,7 +946,7 @@
           "relevanceScore": 100,
           "category": "Law and Government",
           "searchVolume": "100+",
-          "started": "2h ago",
+          "started": "12h ago",
           "percentageIncrease": "700%"
         }
       ]
@@ -941,17 +1005,17 @@
     {
       "name": "Connecticut",
       "code": "CT",
-      "topTopic": "ct unemployment",
+      "topTopic": "pike",
       "category": "Law and Government",
-      "trendingScore": 95,
+      "trendingScore": 100,
       "topics": [
         {
-          "name": "ct unemployment",
-          "relevanceScore": 95,
+          "name": "pike",
+          "relevanceScore": 100,
           "category": "Law and Government",
           "searchVolume": "100+",
-          "started": "20h ago",
-          "percentageIncrease": "200%"
+          "started": "1h ago",
+          "percentageIncrease": "600%"
         }
       ]
     },

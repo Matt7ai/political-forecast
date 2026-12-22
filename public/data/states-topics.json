@@ -1,43 +1,28 @@
 {
-  "timestamp": "2026-12-22T05:54:31.001Z",
+  "timestamp": "2026-12-22T13:41:29.384Z",
   "states": [
     {
       "name": "California",
       "code": "CA",
-      "topTopic": "pike",
+      "topTopic": "cuba news",
       "category": "Law and Government",
       "trendingScore": 100,
       "topics": [
-        {
-          "name": "pike",
-          "relevanceScore": 100,
-          "category": "Law and Government",
-          "searchVolume": "5K+",
-          "started": "21h ago",
-          "percentageIncrease": "600%"
-        },
         {
           "name": "cuba news",
           "relevanceScore": 100,
           "category": "Law and Government",
           "searchVolume": "2K+",
-          "started": "8h ago",
-          "percentageIncrease": "600%"
+          "started": "16h ago",
+          "percentageIncrease": "500%"
         },
         {
           "name": "samuel alito",
           "relevanceScore": 100,
           "category": "Law and Government",
-          "searchVolume": "1K+",
-          "started": "4h ago",
-          "percentageIncrease": "1000%"
-        },
-        {
-          "name": "pentagon scraps barracks emergency rule",
-          "relevanceScore": 100,
-          "category": "Law and Government",
-          "searchVolume": "1K+",
-          "started": "6h ago",
+          "searchVolume": "2K+",
+          "started": "11h ago",
+          "trendBreakdown": "supreme",
           "percentageIncrease": "700%"
         },
         {
@@ -45,122 +30,7 @@
           "relevanceScore": 100,
           "category": "Law and Government",
           "searchVolume": "2K+",
-          "started": "8h ago",
-          "percentageIncrease": "600%"
-        },
-        {
-          "name": "penn wharton social security forecast",
-          "relevanceScore": 100,
-          "category": "Law and Government",
-          "searchVolume": "1K+",
-          "started": "7h ago",
-          "percentageIncrease": "500%"
-        },
-        {
-          "name": "military academy cancels kagan visit",
-          "relevanceScore": 100,
-          "category": "Law and Government",
-          "searchVolume": "2K+",
-          "started": "13h ago",
-          "percentageIncrease": "500%"
-        },
-        {
-          "name": "payton gendron",
-          "relevanceScore": 95,
-          "category": "Law and Government",
-          "searchVolume": "500+",
-          "started": "8h ago",
-          "percentageIncrease": "300%"
-        },
-        {
-          "name": "servicio de control de inmigración y",
-          "relevanceScore": 95,
-          "category": "Law and Government",
-          "searchVolume": "2K+",
-          "started": "4h ago",
-          "percentageIncrease": "300%"
-        },
-        {
-          "name": "fbi rush document production congress",
-          "relevanceScore": 95,
-          "category": "Law and Government",
-          "searchVolume": "1K+",
           "started": "15h ago",
-          "percentageIncrease": "400%"
-        },
-        {
-          "name": "joanne young",
-          "relevanceScore": 95,
-          "category": "Law and Government",
-          "searchVolume": "500+",
-          "started": "13h ago",
-          "trendBreakdown": "philip",
-          "percentageIncrease": "200%"
-        },
-        {
-          "name": "red cross headquarters",
-          "relevanceScore": 95,
-          "category": "Law and Government",
-          "searchVolume": "100+",
-          "started": "1h ago",
-          "percentageIncrease": "200%"
-        }
-      ]
-    },
-    {
-      "name": "Arizona",
-      "code": "AZ",
-      "topTopic": "military academy cancels kagan visit",
-      "category": "Law and Government",
-      "trendingScore": 100,
-      "topics": [
-        {
-          "name": "military academy cancels kagan visit",
-          "relevanceScore": 100,
-          "category": "Law and Government",
-          "searchVolume": "500+",
-          "started": "10h ago",
-          "percentageIncrease": "500%"
-        },
-        {
-          "name": "servicio de control de inmigración y",
-          "relevanceScore": 95,
-          "category": "Law and Government",
-          "searchVolume": "100+",
-          "started": "5h ago",
-          "percentageIncrease": "300%"
-        },
-        {
-          "name": "news",
-          "relevanceScore": 85,
-          "category": "Law and Government",
-          "searchVolume": "100+",
-          "started": "17h ago",
-          "percentageIncrease": "50%"
-        }
-      ]
-    },
-    {
-      "name": "Florida",
-      "code": "FL",
-      "topTopic": "samuel alito",
-      "category": "Law and Government",
-      "trendingScore": 100,
-      "topics": [
-        {
-          "name": "samuel alito",
-          "relevanceScore": 100,
-          "category": "Law and Government",
-          "searchVolume": "500+",
-          "started": "3h ago",
-          "percentageIncrease": "900%"
-        },
-        {
-          "name": "pike",
-          "relevanceScore": 100,
-          "category": "Law and Government",
-          "searchVolume": "2K+",
-          "started": "22h ago",
           "percentageIncrease": "600%"
         },
         {
@@ -168,20 +38,145 @@
           "relevanceScore": 100,
           "category": "Law and Government",
           "searchVolume": "1K+",
-          "started": "6h ago",
-          "percentageIncrease": "1000%"
+          "started": "13h ago",
+          "percentageIncrease": "700%"
+        },
+        {
+          "name": "military academy cancels kagan visit",
+          "relevanceScore": 100,
+          "category": "Law and Government",
+          "searchVolume": "2K+",
+          "started": "20h ago",
+          "percentageIncrease": "500%"
+        },
+        {
+          "name": "court",
+          "relevanceScore": 100,
+          "category": "Law and Government",
+          "searchVolume": "1K+",
+          "started": "14h ago",
+          "percentageIncrease": "500%"
+        },
+        {
+          "name": "penn wharton social security forecast",
+          "relevanceScore": 95,
+          "category": "Law and Government",
+          "searchVolume": "1K+",
+          "started": "14h ago",
+          "percentageIncrease": "400%"
+        },
+        {
+          "name": "servicio de control de inmigración y",
+          "relevanceScore": 95,
+          "category": "Law and Government",
+          "searchVolume": "2K+",
+          "started": "12h ago",
+          "percentageIncrease": "300%"
+        },
+        {
+          "name": "payton gendron",
+          "relevanceScore": 95,
+          "category": "Law and Government",
+          "searchVolume": "500+",
+          "started": "16h ago",
+          "percentageIncrease": "300%"
+        },
+        {
+          "name": "aeropuerto",
+          "relevanceScore": 95,
+          "category": "Law and Government",
+          "searchVolume": "500+",
+          "started": "12h ago",
+          "percentageIncrease": "200%"
+        },
+        {
+          "name": "fbi rush document production congress",
+          "relevanceScore": 95,
+          "category": "Law and Government",
+          "searchVolume": "1K+",
+          "started": "23h ago",
+          "percentageIncrease": "400%"
+        },
+        {
+          "name": "joanne young",
+          "relevanceScore": 95,
+          "category": "Law and Government",
+          "searchVolume": "500+",
+          "started": "21h ago",
+          "trendBreakdown": "philip",
+          "percentageIncrease": "200%"
+        },
+        {
+          "name": "white",
+          "relevanceScore": 85,
+          "category": "Law and Government",
+          "searchVolume": "100+",
+          "started": "3h ago",
+          "trendBreakdown": "red",
+          "percentageIncrease": "50%"
+        }
+      ]
+    },
+    {
+      "name": "Arizona",
+      "code": "AZ",
+      "topTopic": "servicio de control de inmigración y",
+      "category": "Law and Government",
+      "trendingScore": 95,
+      "topics": [
+        {
+          "name": "servicio de control de inmigración y",
+          "relevanceScore": 95,
+          "category": "Law and Government",
+          "searchVolume": "100+",
+          "started": "12h ago",
+          "percentageIncrease": "200%"
+        }
+      ]
+    },
+    {
+      "name": "Florida",
+      "code": "FL",
+      "topTopic": "penn wharton social security forecast",
+      "category": "Law and Government",
+      "trendingScore": 100,
+      "topics": [
+        {
+          "name": "penn wharton social security forecast",
+          "relevanceScore": 100,
+          "category": "Law and Government",
+          "searchVolume": "1K+",
+          "started": "14h ago",
+          "percentageIncrease": "500%"
+        },
+        {
+          "name": "samuel alito",
+          "relevanceScore": 100,
+          "category": "Law and Government",
+          "searchVolume": "1K+",
+          "started": "11h ago",
+          "trendBreakdown": "supreme",
+          "percentageIncrease": "600%"
+        },
+        {
+          "name": "military academy cancels kagan visit",
+          "relevanceScore": 100,
+          "category": "Law and Government",
+          "searchVolume": "2K+",
+          "started": "21h ago",
+          "percentageIncrease": "600%"
         },
         {
           "name": "monique worrell",
           "relevanceScore": 100,
           "category": "Law and Government",
           "searchVolume": "2K+",
-          "started": "15h ago",
+          "started": "23h ago",
           "trendBreakdown": "lauryn",
-          "percentageIncrease": "800%"
+          "percentageIncrease": "700%"
         },
         {
-          "name": "military academy cancels kagan visit",
+          "name": "servicio de control de inmigración y",
           "relevanceScore": 100,
           "category": "Law and Government",
           "searchVolume": "2K+",
@@ -189,27 +184,35 @@
           "percentageIncrease": "600%"
         },
         {
-          "name": "servicio de control de inmigración y",
+          "name": "pentagon scraps barracks emergency rule",
           "relevanceScore": 100,
           "category": "Law and Government",
           "searchVolume": "1K+",
-          "started": "5h ago",
-          "percentageIncrease": "500%"
-        },
-        {
-          "name": "fbi rush document production congress",
-          "relevanceScore": 100,
-          "category": "Law and Government",
-          "searchVolume": "2K+",
-          "started": "17h ago",
-          "percentageIncrease": "1000%"
+          "started": "13h ago",
+          "percentageIncrease": "900%"
         },
         {
           "name": "court",
           "relevanceScore": 100,
           "category": "Law and Government",
           "searchVolume": "500+",
-          "started": "7h ago",
+          "started": "15h ago",
+          "percentageIncrease": "1000%"
+        },
+        {
+          "name": "fbi",
+          "relevanceScore": 100,
+          "category": "Law and Government",
+          "searchVolume": "500+",
+          "started": "23h ago",
+          "percentageIncrease": "600%"
+        },
+        {
+          "name": "ukraine news",
+          "relevanceScore": 100,
+          "category": "Law and Government",
+          "searchVolume": "500+",
+          "started": "23h ago",
           "percentageIncrease": "1000%"
         },
         {
@@ -217,64 +220,88 @@
           "relevanceScore": 100,
           "category": "Law and Government",
           "searchVolume": "100+",
-          "started": "9h ago",
+          "started": "16h ago",
           "percentageIncrease": "500%"
         },
         {
           "name": "cuba news",
           "relevanceScore": 95,
           "category": "Law and Government",
-          "searchVolume": "1K+",
-          "started": "8h ago",
+          "searchVolume": "2K+",
+          "started": "15h ago",
           "percentageIncrease": "300%"
+        },
+        {
+          "name": "aeropuerto",
+          "relevanceScore": 95,
+          "category": "Law and Government",
+          "searchVolume": "500+",
+          "started": "12h ago",
+          "percentageIncrease": "400%"
+        },
+        {
+          "name": "madison brooks",
+          "relevanceScore": 95,
+          "category": "Law and Government",
+          "searchVolume": "100+",
+          "started": "2h ago",
+          "percentageIncrease": "400%"
         },
         {
           "name": "clavicular",
           "relevanceScore": 95,
           "category": "Law and Government",
           "searchVolume": "100+",
-          "started": "6h ago",
+          "started": "13h ago",
           "percentageIncrease": "300%"
         },
         {
-          "name": "react",
+          "name": "payton gendron",
           "relevanceScore": 90,
           "category": "Law and Government",
           "searchVolume": "100+",
-          "started": "20h ago",
+          "started": "13h ago",
           "percentageIncrease": "100%"
-        },
-        {
-          "name": "good morning",
-          "relevanceScore": 85,
-          "category": "Law and Government",
-          "searchVolume": "100+",
-          "started": "16h ago",
-          "percentageIncrease": "75%"
         }
       ]
     },
     {
       "name": "Georgia",
       "code": "GA",
-      "topTopic": "pike",
+      "topTopic": "penn wharton social security forecast",
       "category": "Law and Government",
       "trendingScore": 100,
       "topics": [
         {
-          "name": "pike",
+          "name": "penn wharton social security forecast",
           "relevanceScore": 100,
           "category": "Law and Government",
           "searchVolume": "500+",
-          "started": "18h ago",
+          "started": "14h ago",
           "percentageIncrease": "700%"
+        },
+        {
+          "name": "pentagon scraps barracks emergency rule",
+          "relevanceScore": 100,
+          "category": "Law and Government",
+          "searchVolume": "500+",
+          "started": "12h ago",
+          "percentageIncrease": "500%"
+        },
+        {
+          "name": "servicio de control de inmigración y",
+          "relevanceScore": 95,
+          "category": "Law and Government",
+          "searchVolume": "100+",
+          "started": "1h ago",
+          "percentageIncrease": "200%"
         },
         {
           "name": "military academy cancels kagan visit",
           "relevanceScore": 95,
           "category": "Law and Government",
           "searchVolume": "500+",
-          "started": "11h ago",
+          "started": "18h ago",
           "percentageIncrease": "400%"
         },
         {
@@ -282,7 +309,7 @@
           "relevanceScore": 95,
           "category": "Law and Government",
           "searchVolume": "100+",
-          "started": "5h ago",
+          "started": "13h ago",
           "percentageIncrease": "300%"
         }
       ]
@@ -299,31 +326,32 @@
           "relevanceScore": 100,
           "category": "Law and Government",
           "searchVolume": "500+",
-          "started": "3h ago",
-          "percentageIncrease": "1000%"
+          "started": "11h ago",
+          "trendBreakdown": "supreme",
+          "percentageIncrease": "600%"
         },
         {
-          "name": "pike",
+          "name": "penn wharton social security forecast",
           "relevanceScore": 100,
           "category": "Law and Government",
-          "searchVolume": "1K+",
-          "started": "17h ago",
-          "percentageIncrease": "700%"
+          "searchVolume": "500+",
+          "started": "14h ago",
+          "percentageIncrease": "600%"
         },
         {
           "name": "cuba news",
           "relevanceScore": 100,
           "category": "Law and Government",
           "searchVolume": "500+",
-          "started": "5h ago",
-          "percentageIncrease": "700%"
+          "started": "13h ago",
+          "percentageIncrease": "600%"
         },
         {
           "name": "military academy cancels kagan visit",
           "relevanceScore": 100,
           "category": "Law and Government",
           "searchVolume": "500+",
-          "started": "12h ago",
+          "started": "20h ago",
           "percentageIncrease": "500%"
         },
         {
@@ -331,24 +359,49 @@
           "relevanceScore": 100,
           "category": "Law and Government",
           "searchVolume": "500+",
-          "started": "16h ago",
+          "started": "23h ago",
           "percentageIncrease": "800%"
+        },
+        {
+          "name": "servicio de control de inmigración y",
+          "relevanceScore": 90,
+          "category": "Law and Government",
+          "searchVolume": "100+",
+          "started": "2h ago",
+          "percentageIncrease": "100%"
         }
       ]
     },
     {
       "name": "Indiana",
       "code": "IN",
-      "topTopic": "pentagon scraps barracks emergency rule",
+      "topTopic": "supreme court bill",
       "category": "Law and Government",
       "trendingScore": 100,
       "topics": [
+        {
+          "name": "supreme court bill",
+          "relevanceScore": 100,
+          "category": "Law and Government",
+          "searchVolume": "100+",
+          "started": "20 minutes ago",
+          "trendBreakdown": "samuel",
+          "percentageIncrease": "700%"
+        },
+        {
+          "name": "court",
+          "relevanceScore": 100,
+          "category": "Law and Government",
+          "searchVolume": "100+",
+          "started": "14h ago",
+          "percentageIncrease": "600%"
+        },
         {
           "name": "pentagon scraps barracks emergency rule",
           "relevanceScore": 100,
           "category": "Law and Government",
           "searchVolume": "100+",
-          "started": "4h ago",
+          "started": "11h ago",
           "percentageIncrease": "900%"
         },
         {
@@ -356,7 +409,7 @@
           "relevanceScore": 100,
           "category": "Law and Government",
           "searchVolume": "100+",
-          "started": "15h ago",
+          "started": "23h ago",
           "percentageIncrease": "700%"
         }
       ]
@@ -373,7 +426,7 @@
           "relevanceScore": 100,
           "category": "Law and Government",
           "searchVolume": "2K+",
-          "started": "8h ago",
+          "started": "15h ago",
           "trendBreakdown": "rashod",
           "percentageIncrease": "1000%"
         },
@@ -382,65 +435,48 @@
           "relevanceScore": 100,
           "category": "Law and Government",
           "searchVolume": "2K+",
-          "started": "8h ago",
+          "started": "16h ago",
           "percentageIncrease": "1000%"
-        },
-        {
-          "name": "judge",
-          "relevanceScore": 100,
-          "category": "Law and Government",
-          "searchVolume": "500+",
-          "started": "8h ago",
-          "percentageIncrease": "800%"
         },
         {
           "name": "military academy cancels kagan visit",
           "relevanceScore": 100,
           "category": "Law and Government",
           "searchVolume": "500+",
-          "started": "12h ago",
+          "started": "20h ago",
           "percentageIncrease": "700%"
         },
         {
-          "name": "samuel alito",
+          "name": "judge",
+          "relevanceScore": 100,
+          "category": "Law and Government",
+          "searchVolume": "500+",
+          "started": "15h ago",
+          "percentageIncrease": "800%"
+        },
+        {
+          "name": "servicio de control de inmigración y",
           "relevanceScore": 95,
           "category": "Law and Government",
           "searchVolume": "100+",
-          "started": "2h ago",
-          "percentageIncrease": "300%"
+          "started": "3h ago",
+          "percentageIncrease": "200%"
         }
       ]
     },
     {
       "name": "Michigan",
       "code": "MI",
-      "topTopic": "court",
+      "topTopic": "penn wharton social security forecast",
       "category": "Law and Government",
       "trendingScore": 100,
       "topics": [
         {
-          "name": "court",
+          "name": "penn wharton social security forecast",
           "relevanceScore": 100,
           "category": "Law and Government",
           "searchVolume": "500+",
-          "started": "6h ago",
-          "trendBreakdown": "military",
-          "percentageIncrease": "800%"
-        },
-        {
-          "name": "fbi rush document production congress",
-          "relevanceScore": 100,
-          "category": "Law and Government",
-          "searchVolume": "500+",
-          "started": "16h ago",
-          "percentageIncrease": "1000%"
-        },
-        {
-          "name": "pike",
-          "relevanceScore": 100,
-          "category": "Law and Government",
-          "searchVolume": "500+",
-          "started": "18h ago",
+          "started": "13h ago",
           "percentageIncrease": "600%"
         },
         {
@@ -448,8 +484,8 @@
           "relevanceScore": 95,
           "category": "Law and Government",
           "searchVolume": "100+",
-          "started": "5h ago",
-          "percentageIncrease": "400%"
+          "started": "12h ago",
+          "percentageIncrease": "300%"
         }
       ]
     },
@@ -465,24 +501,16 @@
           "relevanceScore": 100,
           "category": "Law and Government",
           "searchVolume": "1K+",
-          "started": "9h ago",
+          "started": "17h ago",
           "trendBreakdown": "rodman",
           "percentageIncrease": "1000%"
-        },
-        {
-          "name": "pike",
-          "relevanceScore": 100,
-          "category": "Law and Government",
-          "searchVolume": "500+",
-          "started": "18h ago",
-          "percentageIncrease": "800%"
         },
         {
           "name": "fbi rush document production congress",
           "relevanceScore": 100,
           "category": "Law and Government",
           "searchVolume": "100+",
-          "started": "16h ago",
+          "started": "23h ago",
           "percentageIncrease": "1000%"
         }
       ]
@@ -490,16 +518,25 @@
     {
       "name": "Missouri",
       "code": "MO",
-      "topTopic": "court",
+      "topTopic": "supreme court bill",
       "category": "Law and Government",
       "trendingScore": 100,
       "topics": [
+        {
+          "name": "supreme court bill",
+          "relevanceScore": 100,
+          "category": "Law and Government",
+          "searchVolume": "500+",
+          "started": "10 minutes ago",
+          "trendBreakdown": "samuel",
+          "percentageIncrease": "700%"
+        },
         {
           "name": "court",
           "relevanceScore": 100,
           "category": "Law and Government",
           "searchVolume": "100+",
-          "started": "6h ago",
+          "started": "13h ago",
           "percentageIncrease": "700%"
         },
         {
@@ -507,7 +544,7 @@
           "relevanceScore": 100,
           "category": "Law and Government",
           "searchVolume": "100+",
-          "started": "15h ago",
+          "started": "22h ago",
           "percentageIncrease": "500%"
         }
       ]
@@ -515,123 +552,182 @@
     {
       "name": "New Jersey",
       "code": "NJ",
-      "topTopic": "pike",
+      "topTopic": "nancy mace",
       "category": "Law and Government",
       "trendingScore": 100,
       "topics": [
         {
-          "name": "pike",
+          "name": "nancy mace",
           "relevanceScore": 100,
           "category": "Law and Government",
-          "searchVolume": "1K+",
-          "started": "18h ago",
+          "searchVolume": "100+",
+          "started": "10 minutes ago",
           "percentageIncrease": "1000%"
-        }
-      ]
-    },
-    {
-      "name": "North Carolina",
-      "code": "NC",
-      "topTopic": "pentagon scraps barracks emergency rule",
-      "category": "Law and Government",
-      "trendingScore": 100,
-      "topics": [
-        {
-          "name": "pentagon scraps barracks emergency rule",
-          "relevanceScore": 100,
-          "category": "Law and Government",
-          "searchVolume": "500+",
-          "started": "5h ago",
-          "percentageIncrease": "800%"
         },
         {
-          "name": "military academy cancels kagan visit",
+          "name": "supreme court bill",
           "relevanceScore": 100,
           "category": "Law and Government",
-          "searchVolume": "1K+",
-          "started": "12h ago",
-          "percentageIncrease": "500%"
-        },
-        {
-          "name": "pike",
-          "relevanceScore": 100,
-          "category": "Law and Government",
-          "searchVolume": "1K+",
-          "started": "19h ago",
-          "percentageIncrease": "800%"
-        },
-        {
-          "name": "fbi rush document production congress",
-          "relevanceScore": 100,
-          "category": "Law and Government",
-          "searchVolume": "500+",
-          "started": "16h ago",
-          "percentageIncrease": "1000%"
-        }
-      ]
-    },
-    {
-      "name": "New York",
-      "code": "NY",
-      "topTopic": "pike",
-      "category": "Law and Government",
-      "trendingScore": 100,
-      "topics": [
-        {
-          "name": "pike",
-          "relevanceScore": 100,
-          "category": "Law and Government",
-          "searchVolume": "2K+",
-          "started": "23h ago",
-          "percentageIncrease": "900%"
-        },
-        {
-          "name": "payton gendron",
-          "relevanceScore": 100,
-          "category": "Law and Government",
-          "searchVolume": "1K+",
-          "started": "9h ago",
+          "searchVolume": "100+",
+          "started": "40 minutes ago",
+          "trendBreakdown": "samuel",
           "percentageIncrease": "700%"
         },
         {
           "name": "military academy cancels kagan visit",
           "relevanceScore": 100,
           "category": "Law and Government",
-          "searchVolume": "1K+",
-          "started": "13h ago",
-          "percentageIncrease": "500%"
-        },
-        {
-          "name": "fbi rush document production congress",
-          "relevanceScore": 100,
-          "category": "Law and Government",
-          "searchVolume": "1K+",
-          "started": "16h ago",
+          "searchVolume": "100+",
+          "started": "19h ago",
           "percentageIncrease": "800%"
-        },
-        {
-          "name": "cuba news",
-          "relevanceScore": 95,
-          "category": "Law and Government",
-          "searchVolume": "500+",
-          "started": "7h ago",
-          "percentageIncrease": "400%"
         },
         {
           "name": "servicio de control de inmigración y",
           "relevanceScore": 95,
           "category": "Law and Government",
           "searchVolume": "500+",
-          "started": "5h ago",
+          "started": "12h ago",
           "percentageIncrease": "400%"
+        },
+        {
+          "name": "madison brooks",
+          "relevanceScore": 95,
+          "category": "Law and Government",
+          "searchVolume": "100+",
+          "started": "1h ago",
+          "percentageIncrease": "200%"
+        }
+      ]
+    },
+    {
+      "name": "North Carolina",
+      "code": "NC",
+      "topTopic": "penn wharton social security forecast",
+      "category": "Law and Government",
+      "trendingScore": 100,
+      "topics": [
+        {
+          "name": "penn wharton social security forecast",
+          "relevanceScore": 100,
+          "category": "Law and Government",
+          "searchVolume": "500+",
+          "started": "14h ago",
+          "percentageIncrease": "800%"
+        },
+        {
+          "name": "supreme court bill",
+          "relevanceScore": 100,
+          "category": "Law and Government",
+          "searchVolume": "500+",
+          "started": "1h ago",
+          "trendBreakdown": "samuel",
+          "percentageIncrease": "1000%"
+        },
+        {
+          "name": "pentagon scraps barracks emergency rule",
+          "relevanceScore": 100,
+          "category": "Law and Government",
+          "searchVolume": "500+",
+          "started": "13h ago",
+          "percentageIncrease": "500%"
+        },
+        {
+          "name": "military academy cancels kagan visit",
+          "relevanceScore": 100,
+          "category": "Law and Government",
+          "searchVolume": "500+",
+          "started": "20h ago",
+          "percentageIncrease": "500%"
+        },
+        {
+          "name": "ukraine news",
+          "relevanceScore": 100,
+          "category": "Law and Government",
+          "searchVolume": "100+",
+          "started": "21h ago",
+          "percentageIncrease": "700%"
+        },
+        {
+          "name": "servicio de control de inmigración y",
+          "relevanceScore": 95,
+          "category": "Law and Government",
+          "searchVolume": "100+",
+          "started": "3h ago",
+          "percentageIncrease": "200%"
+        }
+      ]
+    },
+    {
+      "name": "New York",
+      "code": "NY",
+      "topTopic": "supreme court bill",
+      "category": "Law and Government",
+      "trendingScore": 100,
+      "topics": [
+        {
+          "name": "supreme court bill",
+          "relevanceScore": 100,
+          "category": "Law and Government",
+          "searchVolume": "1K+",
+          "started": "2h ago",
+          "trendBreakdown": "samuel",
+          "percentageIncrease": "1000%"
+        },
+        {
+          "name": "penn wharton social security forecast",
+          "relevanceScore": 100,
+          "category": "Law and Government",
+          "searchVolume": "1K+",
+          "started": "14h ago",
+          "percentageIncrease": "600%"
+        },
+        {
+          "name": "military academy cancels kagan visit",
+          "relevanceScore": 100,
+          "category": "Law and Government",
+          "searchVolume": "1K+",
+          "started": "21h ago",
+          "percentageIncrease": "500%"
+        },
+        {
+          "name": "payton gendron",
+          "relevanceScore": 100,
+          "category": "Law and Government",
+          "searchVolume": "1K+",
+          "started": "17h ago",
+          "percentageIncrease": "500%"
         },
         {
           "name": "joanne young",
           "relevanceScore": 95,
           "category": "Law and Government",
           "searchVolume": "500+",
-          "started": "14h ago",
+          "started": "22h ago",
           "trendBreakdown": "philip",
+          "percentageIncrease": "300%"
+        },
+        {
+          "name": "servicio de control de inmigración y",
+          "relevanceScore": 95,
+          "category": "Law and Government",
+          "searchVolume": "500+",
+          "started": "13h ago",
+          "percentageIncrease": "400%"
+        },
+        {
+          "name": "cuba news",
+          "relevanceScore": 95,
+          "category": "Law and Government",
+          "searchVolume": "500+",
+          "started": "15h ago",
+          "percentageIncrease": "300%"
+        },
+        {
+          "name": "madison brooks",
+          "relevanceScore": 95,
+          "category": "Law and Government",
+          "searchVolume": "100+",
+          "started": "3h ago",
           "percentageIncrease": "300%"
         },
         {
@@ -639,65 +735,49 @@
           "relevanceScore": 95,
           "category": "Law and Government",
           "searchVolume": "100+",
-          "started": "6h ago",
+          "started": "14h ago",
           "percentageIncrease": "200%"
-        },
-        {
-          "name": "wnyt",
-          "relevanceScore": 90,
-          "category": "Law and Government",
-          "searchVolume": "100+",
-          "started": "18h ago",
-          "percentageIncrease": "100%"
         }
       ]
     },
     {
       "name": "Ohio",
       "code": "OH",
-      "topTopic": "pentagon scraps barracks emergency rule",
+      "topTopic": "penn wharton social security forecast",
       "category": "Law and Government",
       "trendingScore": 100,
       "topics": [
         {
-          "name": "pentagon scraps barracks emergency rule",
+          "name": "penn wharton social security forecast",
           "relevanceScore": 100,
           "category": "Law and Government",
           "searchVolume": "500+",
-          "started": "5h ago",
-          "percentageIncrease": "800%"
+          "started": "14h ago",
+          "percentageIncrease": "600%"
         },
         {
           "name": "military academy cancels kagan visit",
           "relevanceScore": 100,
           "category": "Law and Government",
-          "searchVolume": "1K+",
-          "started": "11h ago",
+          "searchVolume": "500+",
+          "started": "19h ago",
           "percentageIncrease": "500%"
         },
         {
-          "name": "fbi rush document production congress",
+          "name": "pentagon scraps barracks emergency rule",
           "relevanceScore": 100,
           "category": "Law and Government",
           "searchVolume": "500+",
-          "started": "16h ago",
-          "percentageIncrease": "900%"
-        },
-        {
-          "name": "pike",
-          "relevanceScore": 100,
-          "category": "Law and Government",
-          "searchVolume": "500+",
-          "started": "18h ago",
-          "percentageIncrease": "800%"
+          "started": "12h ago",
+          "percentageIncrease": "700%"
         },
         {
           "name": "cuba news",
           "relevanceScore": 100,
           "category": "Law and Government",
           "searchVolume": "100+",
-          "started": "5h ago",
-          "percentageIncrease": "600%"
+          "started": "12h ago",
+          "percentageIncrease": "500%"
         }
       ]
     },
@@ -713,7 +793,7 @@
           "relevanceScore": 100,
           "category": "Law and Government",
           "searchVolume": "100+",
-          "started": "3h ago",
+          "started": "11h ago",
           "percentageIncrease": "500%"
         }
       ]
@@ -721,75 +801,66 @@
     {
       "name": "Pennsylvania",
       "code": "PA",
-      "topTopic": "court",
+      "topTopic": "penn wharton social security forecast",
       "category": "Law and Government",
       "trendingScore": 100,
       "topics": [
         {
-          "name": "court",
+          "name": "penn wharton social security forecast",
           "relevanceScore": 100,
           "category": "Law and Government",
-          "searchVolume": "1K+",
-          "started": "7h ago",
-          "trendBreakdown": "military",
-          "percentageIncrease": "1000%"
+          "searchVolume": "500+",
+          "started": "14h ago",
+          "percentageIncrease": "700%"
+        },
+        {
+          "name": "samuel alito",
+          "relevanceScore": 100,
+          "category": "Law and Government",
+          "searchVolume": "500+",
+          "started": "11h ago",
+          "percentageIncrease": "500%"
+        },
+        {
+          "name": "military academy cancels kagan visit",
+          "relevanceScore": 100,
+          "category": "Law and Government",
+          "searchVolume": "500+",
+          "started": "20h ago",
+          "percentageIncrease": "700%"
         },
         {
           "name": "pentagon scraps barracks emergency rule",
           "relevanceScore": 100,
           "category": "Law and Government",
           "searchVolume": "500+",
-          "started": "5h ago",
-          "percentageIncrease": "1000%"
-        },
-        {
-          "name": "pike",
-          "relevanceScore": 100,
-          "category": "Law and Government",
-          "searchVolume": "1K+",
-          "started": "18h ago",
-          "percentageIncrease": "900%"
-        },
-        {
-          "name": "fbi rush document production congress",
-          "relevanceScore": 100,
-          "category": "Law and Government",
-          "searchVolume": "500+",
-          "started": "16h ago",
-          "percentageIncrease": "1000%"
-        },
-        {
-          "name": "fraud",
-          "relevanceScore": 100,
-          "category": "Law and Government",
-          "searchVolume": "100+",
-          "started": "5h ago",
+          "started": "13h ago",
           "percentageIncrease": "800%"
         },
         {
-          "name": "iran news",
-          "relevanceScore": 90,
+          "name": "court",
+          "relevanceScore": 100,
           "category": "Law and Government",
-          "searchVolume": "100+",
-          "started": "19h ago",
-          "percentageIncrease": "100%"
+          "searchVolume": "500+",
+          "started": "14h ago",
+          "percentageIncrease": "1000%"
         }
       ]
     },
     {
       "name": "South Carolina",
       "code": "SC",
-      "topTopic": "pike",
+      "topTopic": "penn wharton social security forecast",
       "category": "Law and Government",
-      "trendingScore": 100,
+      "trendingScore": 95,
       "topics": [
         {
-          "name": "pike",
-          "relevanceScore": 100,
+          "name": "penn wharton social security forecast",
+          "relevanceScore": 95,
           "category": "Law and Government",
           "searchVolume": "100+",
-          "started": "2h ago",
-          "percentageIncrease": "600%"
+          "started": "13h ago",
+          "percentageIncrease": "400%"
         }
       ]
     },
@@ -805,7 +876,7 @@
           "relevanceScore": 100,
           "category": "Law and Government",
           "searchVolume": "100+",
-          "started": "4h ago",
+          "started": "12h ago",
           "percentageIncrease": "1000%"
         },
         {
@@ -813,7 +884,7 @@
           "relevanceScore": 100,
           "category": "Law and Government",
           "searchVolume": "100+",
-          "started": "15h ago",
+          "started": "22h ago",
           "percentageIncrease": "500%"
         }
       ]
@@ -821,64 +892,89 @@
     {
       "name": "Texas",
       "code": "TX",
-      "topTopic": "pentagon scraps barracks emergency rule",
+      "topTopic": "penn wharton social security forecast",
       "category": "Law and Government",
       "trendingScore": 100,
       "topics": [
+        {
+          "name": "penn wharton social security forecast",
+          "relevanceScore": 100,
+          "category": "Law and Government",
+          "searchVolume": "2K+",
+          "started": "15h ago",
+          "percentageIncrease": "600%"
+        },
         {
           "name": "pentagon scraps barracks emergency rule",
           "relevanceScore": 100,
           "category": "Law and Government",
           "searchVolume": "1K+",
-          "started": "6h ago",
-          "percentageIncrease": "700%"
+          "started": "14h ago",
+          "percentageIncrease": "600%"
         },
         {
-          "name": "fbi rush document production congress",
+          "name": "court",
           "relevanceScore": 100,
           "category": "Law and Government",
-          "searchVolume": "1K+",
-          "started": "16h ago",
-          "percentageIncrease": "600%"
+          "searchVolume": "500+",
+          "started": "15h ago",
+          "percentageIncrease": "500%"
         },
         {
           "name": "impuesto",
           "relevanceScore": 100,
           "category": "Law and Government",
           "searchVolume": "500+",
-          "started": "7h ago",
+          "started": "15h ago",
           "percentageIncrease": "500%"
         },
         {
-          "name": "pike",
+          "name": "supreme court bill",
           "relevanceScore": 95,
           "category": "Law and Government",
-          "searchVolume": "2K+",
-          "started": "22h ago",
+          "searchVolume": "1K+",
+          "started": "2h ago",
+          "trendBreakdown": "samuel",
           "percentageIncrease": "400%"
         },
         {
-          "name": "samuel alito",
+          "name": "servicio de control de inmigración y",
           "relevanceScore": 95,
           "category": "Law and Government",
           "searchVolume": "500+",
-          "started": "4h ago",
-          "percentageIncrease": "400%"
+          "started": "2h ago",
+          "percentageIncrease": "200%"
+        },
+        {
+          "name": "madison brooks",
+          "relevanceScore": 95,
+          "category": "Law and Government",
+          "searchVolume": "100+",
+          "started": "1h ago",
+          "percentageIncrease": "200%"
         },
         {
           "name": "cuba news",
           "relevanceScore": 95,
           "category": "Law and Government",
           "searchVolume": "2K+",
-          "started": "7h ago",
+          "started": "15h ago",
           "percentageIncrease": "300%"
         },
         {
           "name": "military academy cancels kagan visit",
           "relevanceScore": 95,
           "category": "Law and Government",
-          "searchVolume": "2K+",
-          "started": "13h ago",
+          "searchVolume": "1K+",
+          "started": "21h ago",
+          "percentageIncrease": "400%"
+        },
+        {
+          "name": "ukraine news",
+          "relevanceScore": 95,
+          "category": "Law and Government",
+          "searchVolume": "500+",
+          "started": "22h ago",
           "percentageIncrease": "400%"
         },
         {
@@ -886,7 +982,7 @@
           "relevanceScore": 95,
           "category": "Law and Government",
           "searchVolume": "100+",
-          "started": "8h ago",
+          "started": "16h ago",
           "percentageIncrease": "400%"
         },
         {
@@ -894,7 +990,7 @@
           "relevanceScore": 95,
           "category": "Law and Government",
           "searchVolume": "100+",
-          "started": "7h ago",
+          "started": "15h ago",
           "percentageIncrease": "200%"
         },
         {
@@ -902,7 +998,7 @@
           "relevanceScore": 90,
           "category": "Law and Government",
           "searchVolume": "100+",
-          "started": "5h ago",
+          "started": "13h ago",
           "percentageIncrease": "100%"
         }
       ]
@@ -910,66 +1006,74 @@
     {
       "name": "Virginia",
       "code": "VA",
-      "topTopic": "pentagon scraps barracks emergency rule",
+      "topTopic": "military academy cancels kagan visit",
       "category": "Law and Government",
       "trendingScore": 100,
       "topics": [
-        {
-          "name": "pentagon scraps barracks emergency rule",
-          "relevanceScore": 100,
-          "category": "Law and Government",
-          "searchVolume": "500+",
-          "started": "5h ago",
-          "percentageIncrease": "1000%"
-        },
         {
           "name": "military academy cancels kagan visit",
           "relevanceScore": 100,
           "category": "Law and Government",
           "searchVolume": "1K+",
-          "started": "12h ago",
-          "percentageIncrease": "800%"
-        },
-        {
-          "name": "pike",
-          "relevanceScore": 100,
-          "category": "Law and Government",
-          "searchVolume": "500+",
-          "started": "18h ago",
-          "percentageIncrease": "500%"
-        },
-        {
-          "name": "fbi rush document production congress",
-          "relevanceScore": 100,
-          "category": "Law and Government",
-          "searchVolume": "500+",
-          "started": "16h ago",
+          "started": "20h ago",
           "percentageIncrease": "700%"
         },
         {
-          "name": "samuel alito",
+          "name": "pentagon scraps barracks emergency rule",
+          "relevanceScore": 100,
+          "category": "Law and Government",
+          "searchVolume": "1K+",
+          "started": "13h ago",
+          "percentageIncrease": "700%"
+        },
+        {
+          "name": "court",
+          "relevanceScore": 100,
+          "category": "Law and Government",
+          "searchVolume": "500+",
+          "started": "15h ago",
+          "percentageIncrease": "800%"
+        },
+        {
+          "name": "red cross headquarters",
           "relevanceScore": 95,
           "category": "Law and Government",
           "searchVolume": "100+",
-          "started": "1h ago",
-          "percentageIncrease": "300%"
+          "started": "40 minutes ago",
+          "trendBreakdown": "washington",
+          "percentageIncrease": "200%"
+        },
+        {
+          "name": "servicio de control de inmigración y",
+          "relevanceScore": 95,
+          "category": "Law and Government",
+          "searchVolume": "100+",
+          "started": "3h ago",
+          "percentageIncrease": "200%"
         }
       ]
     },
     {
       "name": "District of Columbia",
       "code": "DC",
-      "topTopic": "court",
+      "topTopic": "military academy cancels kagan visit",
       "category": "Law and Government",
       "trendingScore": 100,
       "topics": [
         {
+          "name": "military academy cancels kagan visit",
+          "relevanceScore": 100,
+          "category": "Law and Government",
+          "searchVolume": "1K+",
+          "started": "21h ago",
+          "percentageIncrease": "900%"
+        },
+        {
           "name": "court",
           "relevanceScore": 100,
           "category": "Law and Government",
-          "searchVolume": "2K+",
-          "started": "7h ago",
-          "trendBreakdown": "military",
+          "searchVolume": "1K+",
+          "started": "15h ago",
           "percentageIncrease": "1000%"
         },
         {
@@ -977,7 +1081,7 @@
           "relevanceScore": 100,
           "category": "Law and Government",
           "searchVolume": "500+",
-          "started": "5h ago",
+          "started": "13h ago",
           "percentageIncrease": "1000%"
         },
         {
@@ -985,40 +1089,17 @@
           "relevanceScore": 100,
           "category": "Law and Government",
           "searchVolume": "500+",
-          "started": "7h ago",
+          "started": "15h ago",
           "percentageIncrease": "1000%"
         },
         {
-          "name": "pike",
-          "relevanceScore": 100,
-          "category": "Law and Government",
-          "searchVolume": "500+",
-          "started": "17h ago",
-          "percentageIncrease": "600%"
-        },
-        {
-          "name": "fbi rush document production congress",
-          "relevanceScore": 100,
-          "category": "Law and Government",
-          "searchVolume": "500+",
-          "started": "16h ago",
-          "percentageIncrease": "1000%"
-        },
-        {
-          "name": "samuel alito",
+          "name": "red cross headquarters",
           "relevanceScore": 95,
           "category": "Law and Government",
           "searchVolume": "100+",
-          "started": "1h ago",
-          "percentageIncrease": "400%"
-        },
-        {
-          "name": "servicio de control de inmigración y",
-          "relevanceScore": 95,
-          "category": "Law and Government",
-          "searchVolume": "100+",
-          "started": "5h ago",
-          "percentageIncrease": "300%"
+          "started": "30 minutes ago",
+          "trendBreakdown": "washington",
+          "percentageIncrease": "200%"
         }
       ]
     },
@@ -1068,15 +1149,15 @@
           "relevanceScore": 100,
           "category": "Law and Government",
           "searchVolume": "500+",
-          "started": "3h ago",
-          "percentageIncrease": "1000%"
+          "started": "11h ago",
+          "percentageIncrease": "700%"
         },
         {
           "name": "pentagon scraps barracks emergency rule",
           "relevanceScore": 100,
           "category": "Law and Government",
           "searchVolume": "500+",
-          "started": "5h ago",
+          "started": "13h ago",
           "percentageIncrease": "1000%"
         },
         {
@@ -1084,7 +1165,7 @@
           "relevanceScore": 100,
           "category": "Law and Government",
           "searchVolume": "500+",
-          "started": "15h ago",
+          "started": "23h ago",
           "percentageIncrease": "700%"
         },
         {
@@ -1092,7 +1173,23 @@
           "relevanceScore": 95,
           "category": "Law and Government",
           "searchVolume": "500+",
+          "started": "19h ago",
+          "percentageIncrease": "400%"
+        },
+        {
+          "name": "penn wharton social security forecast",
+          "relevanceScore": 95,
+          "category": "Law and Government",
+          "searchVolume": "100+",
           "started": "11h ago",
+          "percentageIncrease": "400%"
+        },
+        {
+          "name": "court",
+          "relevanceScore": 95,
+          "category": "Law and Government",
+          "searchVolume": "100+",
+          "started": "13h ago",
           "percentageIncrease": "400%"
         }
       ]
@@ -1100,17 +1197,17 @@
     {
       "name": "Alabama",
       "code": "AL",
-      "topTopic": "law",
+      "topTopic": "penn wharton social security forecast",
       "category": "Law and Government",
-      "trendingScore": 100,
+      "trendingScore": 95,
       "topics": [
         {
-          "name": "law",
-          "relevanceScore": 100,
+          "name": "penn wharton social security forecast",
+          "relevanceScore": 95,
           "category": "Law and Government",
-          "searchVolume": "2K+",
-          "started": "23h ago",
-          "percentageIncrease": "1000%"
+          "searchVolume": "100+",
+          "started": "12h ago",
+          "percentageIncrease": "300%"
         }
       ]
     },
@@ -1126,7 +1223,7 @@
           "relevanceScore": 100,
           "category": "Law and Government",
           "searchVolume": "500+",
-          "started": "8h ago",
+          "started": "16h ago",
           "percentageIncrease": "1000%"
         }
       ]
@@ -1160,8 +1257,8 @@
           "relevanceScore": 95,
           "category": "Law and Government",
           "searchVolume": "100+",
-          "started": "2h ago",
-          "percentageIncrease": "400%"
+          "started": "9h ago",
+          "percentageIncrease": "300%"
         }
       ]
     },
@@ -1177,17 +1274,9 @@
           "relevanceScore": 100,
           "category": "Law and Government",
           "searchVolume": "5K+",
-          "started": "15h ago",
+          "started": "23h ago",
           "trendBreakdown": "kelly",
           "percentageIncrease": "1000%"
-        },
-        {
-          "name": "samuel alito",
-          "relevanceScore": 95,
-          "category": "Law and Government",
-          "searchVolume": "100+",
-          "started": "1h ago",
-          "percentageIncrease": "400%"
         }
       ]
     },
@@ -1236,17 +1325,25 @@
     {
       "name": "Puerto Rico",
       "code": "PR",
-      "topTopic": "jenniffer",
+      "topTopic": "el nuevo",
       "category": "Law and Government",
-      "trendingScore": 95,
+      "trendingScore": 100,
       "topics": [
         {
-          "name": "jenniffer",
+          "name": "el nuevo",
+          "relevanceScore": 100,
+          "category": "Law and Government",
+          "searchVolume": "2K+",
+          "started": "12h ago",
+          "percentageIncrease": "500%"
+        },
+        {
+          "name": "jetblue airways",
           "relevanceScore": 95,
           "category": "Law and Government",
           "searchVolume": "100+",
-          "started": "21h ago",
-          "percentageIncrease": "200%"
+          "started": "3h ago",
+          "percentageIncrease": "300%"
         }
       ]
     },
@@ -1466,7 +1563,7 @@
           "relevanceScore": 100,
           "category": "Law and Government",
           "searchVolume": "100+",
-          "started": "2h ago",
+          "started": "10h ago",
           "percentageIncrease": "1000%"
         }
       ]
@@ -1474,34 +1571,34 @@
     {
       "name": "Arkansas",
       "code": "AR",
-      "topTopic": "building",
+      "topTopic": "social security",
       "category": "Law and Government",
-      "trendingScore": 100,
+      "trendingScore": 95,
       "topics": [
         {
-          "name": "building",
-          "relevanceScore": 100,
+          "name": "social security",
+          "relevanceScore": 95,
           "category": "Law and Government",
-          "searchVolume": "100+",
-          "started": "15h ago",
-          "percentageIncrease": "500%"
+          "searchVolume": "500+",
+          "started": "13h ago",
+          "percentageIncrease": "300%"
         }
       ]
     },
     {
       "name": "Louisiana",
       "code": "LA",
-      "topTopic": "grant",
+      "topTopic": "penn wharton social security forecast",
       "category": "Law and Government",
-      "trendingScore": 100,
+      "trendingScore": 95,
       "topics": [
         {
-          "name": "grant",
-          "relevanceScore": 100,
+          "name": "penn wharton social security forecast",
+          "relevanceScore": 95,
           "category": "Law and Government",
-          "searchVolume": "500+",
-          "started": "23h ago",
-          "percentageIncrease": "1000%"
+          "searchVolume": "100+",
+          "started": "12h ago",
+          "percentageIncrease": "400%"
         }
       ]
     },

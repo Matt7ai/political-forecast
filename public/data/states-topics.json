@@ -1,44 +1,53 @@
 {
-  "timestamp": "2026-12-23T22:42:20.803Z",
+  "timestamp": "2026-12-24T05:17:09.335Z",
   "states": [
     {
       "name": "California",
       "code": "CA",
-      "topTopic": "sheng thao",
+      "topTopic": "donald trump",
       "category": "Law and Government",
       "trendingScore": 100,
       "topics": [
         {
-          "name": "sheng thao",
+          "name": "donald trump",
+          "relevanceScore": 100,
+          "category": "Law and Government",
+          "searchVolume": "2K+",
+          "started": "2h ago",
+          "percentageIncrease": "500%"
+        },
+        {
+          "name": "jade chan blind one eye",
           "relevanceScore": 100,
           "category": "Law and Government",
           "searchVolume": "5K+",
-          "started": "21h ago",
-          "trendBreakdown": "sheng",
-          "percentageIncrease": "800%"
+          "started": "5h ago",
+          "trendBreakdown": "jade",
+          "percentageIncrease": "1000%"
+        },
+        {
+          "name": "finnish air force",
+          "relevanceScore": 100,
+          "category": "Law and Government",
+          "searchVolume": "2K+",
+          "started": "3h ago",
+          "trendBreakdown": "mcdonnell",
+          "percentageIncrease": "900%"
         },
         {
           "name": "supreme court of the united states",
           "relevanceScore": 100,
           "category": "Law and Government",
           "searchVolume": "2K+",
-          "started": "6h ago",
+          "started": "13h ago",
           "percentageIncrease": "1000%"
         },
         {
-          "name": "irs refundable tax credit regulations",
+          "name": "servicio de control de inmigración y",
           "relevanceScore": 95,
           "category": "Law and Government",
-          "searchVolume": "1K+",
-          "started": "18h ago",
-          "percentageIncrease": "200%"
-        },
-        {
-          "name": "festivus",
-          "relevanceScore": 95,
-          "category": "Law and Government",
-          "searchVolume": "1K+",
-          "started": "7h ago",
+          "searchVolume": "5K+",
+          "started": "6h ago",
           "percentageIncrease": "400%"
         },
         {
@@ -46,7 +55,7 @@
           "relevanceScore": 95,
           "category": "Law and Government",
           "searchVolume": "1K+",
-          "started": "17h ago",
+          "started": "23h ago",
           "percentageIncrease": "200%"
         },
         {
@@ -54,40 +63,15 @@
           "relevanceScore": 95,
           "category": "Law and Government",
           "searchVolume": "500+",
-          "started": "6h ago",
+          "started": "13h ago",
           "percentageIncrease": "400%"
-        },
-        {
-          "name": "fraud",
-          "relevanceScore": 95,
-          "category": "Law and Government",
-          "searchVolume": "500+",
-          "started": "23h ago",
-          "percentageIncrease": "300%"
-        },
-        {
-          "name": "nolan wells",
-          "relevanceScore": 95,
-          "category": "Law and Government",
-          "searchVolume": "100+",
-          "started": "19h ago",
-          "percentageIncrease": "200%"
-        },
-        {
-          "name": "uscis visa bulletin january",
-          "relevanceScore": 90,
-          "category": "Law and Government",
-          "searchVolume": "1K+",
-          "started": "18h ago",
-          "trendBreakdown": "january",
-          "percentageIncrease": "100%"
         },
         {
           "name": "portos",
           "relevanceScore": 85,
           "category": "Law and Government",
-          "searchVolume": "2K+",
-          "started": "7h ago",
+          "searchVolume": "5K+",
+          "started": "14h ago",
           "percentageIncrease": "50%"
         }
       ]
@@ -95,16 +79,24 @@
     {
       "name": "Arizona",
       "code": "AZ",
-      "topTopic": "supreme court of the united states",
+      "topTopic": "servicio de control de inmigración y",
       "category": "Law and Government",
       "trendingScore": 100,
       "topics": [
+        {
+          "name": "servicio de control de inmigración y",
+          "relevanceScore": 100,
+          "category": "Law and Government",
+          "searchVolume": "500+",
+          "started": "6h ago",
+          "percentageIncrease": "500%"
+        },
         {
           "name": "supreme court of the united states",
           "relevanceScore": 100,
           "category": "Law and Government",
           "searchVolume": "500+",
-          "started": "6h ago",
+          "started": "12h ago",
           "percentageIncrease": "1000%"
         }
       ]
@@ -112,48 +104,74 @@
     {
       "name": "Florida",
       "code": "FL",
-      "topTopic": "festivus",
+      "topTopic": "finnish air force",
       "category": "Law and Government",
       "trendingScore": 100,
       "topics": [
         {
-          "name": "festivus",
-          "relevanceScore": 100,
-          "category": "Law and Government",
-          "searchVolume": "2K+",
-          "started": "11h ago",
-          "percentageIncrease": "700%"
-        },
-        {
-          "name": "securities fraud",
+          "name": "finnish air force",
           "relevanceScore": 100,
           "category": "Law and Government",
           "searchVolume": "1K+",
-          "started": "9h ago",
-          "percentageIncrease": "700%"
+          "started": "3h ago",
+          "trendBreakdown": "finnish",
+          "percentageIncrease": "1000%"
+        },
+        {
+          "name": "servicio de control de inmigración y",
+          "relevanceScore": 100,
+          "category": "Law and Government",
+          "searchVolume": "2K+",
+          "started": "6h ago",
+          "percentageIncrease": "500%"
+        },
+        {
+          "name": "fbi",
+          "relevanceScore": 100,
+          "category": "Law and Government",
+          "searchVolume": "500+",
+          "started": "5h ago",
+          "percentageIncrease": "600%"
         },
         {
           "name": "supreme court of the united states",
           "relevanceScore": 100,
           "category": "Law and Government",
           "searchVolume": "2K+",
-          "started": "7h ago",
+          "started": "13h ago",
           "percentageIncrease": "1000%"
+        },
+        {
+          "name": "securities fraud",
+          "relevanceScore": 100,
+          "category": "Law and Government",
+          "searchVolume": "1K+",
+          "started": "16h ago",
+          "percentageIncrease": "600%"
         },
         {
           "name": "irs refundable tax credit regulations",
           "relevanceScore": 95,
           "category": "Law and Government",
-          "searchVolume": "1K+",
-          "started": "11h ago",
+          "searchVolume": "2K+",
+          "started": "18h ago",
           "percentageIncrease": "400%"
         },
         {
-          "name": "shilo sanders",
+          "name": "donald trump",
+          "relevanceScore": 95,
+          "category": "Law and Government",
+          "searchVolume": "2K+",
+          "started": "18h ago",
+          "percentageIncrease": "300%"
+        },
+        {
+          "name": "jade chan",
           "relevanceScore": 95,
           "category": "Law and Government",
           "searchVolume": "500+",
-          "started": "23h ago",
+          "started": "5h ago",
+          "trendBreakdown": "jade",
           "percentageIncrease": "300%"
         }
       ]
@@ -161,36 +179,36 @@
     {
       "name": "Georgia",
       "code": "GA",
-      "topTopic": "irs refundable tax credit regulations",
+      "topTopic": "donald trump",
       "category": "Law and Government",
       "trendingScore": 100,
       "topics": [
         {
-          "name": "irs refundable tax credit regulations",
+          "name": "donald trump",
           "relevanceScore": 100,
           "category": "Law and Government",
-          "searchVolume": "2K+",
-          "started": "19h ago",
-          "percentageIncrease": "800%"
+          "searchVolume": "1K+",
+          "started": "2h ago",
+          "percentageIncrease": "1000%"
+        },
+        {
+          "name": "legalization",
+          "relevanceScore": 100,
+          "category": "Law and Government",
+          "searchVolume": "100+",
+          "started": "10 minutes ago",
+          "percentageIncrease": "500%"
         },
         {
           "name": "supreme court of the united states",
           "relevanceScore": 100,
           "category": "Law and Government",
           "searchVolume": "500+",
-          "started": "6h ago",
+          "started": "13h ago",
           "percentageIncrease": "1000%"
         },
         {
-          "name": "shilo sanders",
-          "relevanceScore": 100,
-          "category": "Law and Government",
-          "searchVolume": "500+",
-          "started": "23h ago",
-          "percentageIncrease": "800%"
-        },
-        {
-          "name": "walb",
+          "name": "servicio de control de inmigración y",
           "relevanceScore": 95,
           "category": "Law and Government",
           "searchVolume": "500+",
@@ -198,11 +216,11 @@
           "percentageIncrease": "400%"
         },
         {
-          "name": "law",
+          "name": "walb",
           "relevanceScore": 95,
           "category": "Law and Government",
-          "searchVolume": "100+",
-          "started": "10h ago",
+          "searchVolume": "500+",
+          "started": "13h ago",
           "percentageIncrease": "300%"
         }
       ]
@@ -210,58 +228,74 @@
     {
       "name": "Illinois",
       "code": "IL",
-      "topTopic": "festivus",
+      "topTopic": "jade chan",
       "category": "Law and Government",
       "trendingScore": 100,
       "topics": [
         {
-          "name": "festivus",
+          "name": "jade chan",
           "relevanceScore": 100,
           "category": "Law and Government",
-          "searchVolume": "1K+",
-          "started": "9h ago",
-          "percentageIncrease": "900%"
-        },
-        {
-          "name": "supreme court of the united states",
-          "relevanceScore": 100,
-          "category": "Law and Government",
-          "searchVolume": "1K+",
-          "started": "6h ago",
+          "searchVolume": "2K+",
+          "started": "7h ago",
           "percentageIncrease": "1000%"
-        }
-      ]
-    },
-    {
-      "name": "Indiana",
-      "code": "IN",
-      "topTopic": "festivus",
-      "category": "Law and Government",
-      "trendingScore": 100,
-      "topics": [
+        },
         {
-          "name": "festivus",
+          "name": "donald trump",
           "relevanceScore": 100,
           "category": "Law and Government",
           "searchVolume": "500+",
-          "started": "9h ago",
-          "percentageIncrease": "700%"
+          "started": "2h ago",
+          "percentageIncrease": "500%"
         },
         {
           "name": "supreme court of the united states",
           "relevanceScore": 100,
           "category": "Law and Government",
-          "searchVolume": "500+",
-          "started": "6h ago",
+          "searchVolume": "1K+",
+          "started": "13h ago",
           "percentageIncrease": "1000%"
         },
         {
           "name": "irs refundable tax credit regulations",
           "relevanceScore": 95,
           "category": "Law and Government",
-          "searchVolume": "100+",
-          "started": "9h ago",
+          "searchVolume": "500+",
+          "started": "15h ago",
           "percentageIncrease": "400%"
+        },
+        {
+          "name": "servicio de control de inmigración y",
+          "relevanceScore": 95,
+          "category": "Law and Government",
+          "searchVolume": "500+",
+          "started": "6h ago",
+          "percentageIncrease": "300%"
+        }
+      ]
+    },
+    {
+      "name": "Indiana",
+      "code": "IN",
+      "topTopic": "legalization",
+      "category": "Law and Government",
+      "trendingScore": 100,
+      "topics": [
+        {
+          "name": "legalization",
+          "relevanceScore": 100,
+          "category": "Law and Government",
+          "searchVolume": "500+",
+          "started": "4h ago",
+          "percentageIncrease": "1000%"
+        },
+        {
+          "name": "supreme court of the united states",
+          "relevanceScore": 100,
+          "category": "Law and Government",
+          "searchVolume": "500+",
+          "started": "13h ago",
+          "percentageIncrease": "1000%"
         }
       ]
     },
@@ -277,23 +311,31 @@
           "relevanceScore": 100,
           "category": "Law and Government",
           "searchVolume": "500+",
-          "started": "6h ago",
+          "started": "13h ago",
           "percentageIncrease": "1000%"
         },
         {
-          "name": "festivus",
+          "name": "finnish air force",
           "relevanceScore": 100,
           "category": "Law and Government",
           "searchVolume": "100+",
-          "started": "8h ago",
-          "percentageIncrease": "600%"
+          "started": "2h ago",
+          "percentageIncrease": "800%"
+        },
+        {
+          "name": "servicio de control de inmigración y",
+          "relevanceScore": 95,
+          "category": "Law and Government",
+          "searchVolume": "500+",
+          "started": "6h ago",
+          "percentageIncrease": "400%"
         },
         {
           "name": "insurance",
           "relevanceScore": 95,
           "category": "Law and Government",
           "searchVolume": "100+",
-          "started": "16h ago",
+          "started": "23h ago",
           "percentageIncrease": "200%"
         }
       ]
@@ -301,6 +343,47 @@
     {
       "name": "Michigan",
       "code": "MI",
+      "topTopic": "donald trump",
+      "category": "Law and Government",
+      "trendingScore": 100,
+      "topics": [
+        {
+          "name": "donald trump",
+          "relevanceScore": 100,
+          "category": "Law and Government",
+          "searchVolume": "500+",
+          "started": "2h ago",
+          "percentageIncrease": "900%"
+        },
+        {
+          "name": "supreme court of the united states",
+          "relevanceScore": 100,
+          "category": "Law and Government",
+          "searchVolume": "1K+",
+          "started": "13h ago",
+          "percentageIncrease": "1000%"
+        },
+        {
+          "name": "irs refundable tax credit regulations",
+          "relevanceScore": 95,
+          "category": "Law and Government",
+          "searchVolume": "500+",
+          "started": "17h ago",
+          "percentageIncrease": "300%"
+        },
+        {
+          "name": "pentagon scraps barracks emergency rule",
+          "relevanceScore": 95,
+          "category": "Law and Government",
+          "searchVolume": "100+",
+          "started": "17h ago",
+          "percentageIncrease": "300%"
+        }
+      ]
+    },
+    {
+      "name": "Massachusetts",
+      "code": "MA",
       "topTopic": "supreme court of the united states",
       "category": "Law and Government",
       "trendingScore": 100,
@@ -309,58 +392,9 @@
           "name": "supreme court of the united states",
           "relevanceScore": 100,
           "category": "Law and Government",
-          "searchVolume": "1K+",
-          "started": "6h ago",
-          "percentageIncrease": "1000%"
-        },
-        {
-          "name": "festivus",
-          "relevanceScore": 95,
-          "category": "Law and Government",
           "searchVolume": "500+",
-          "started": "10h ago",
-          "percentageIncrease": "400%"
-        },
-        {
-          "name": "pentagon scraps barracks emergency rule",
-          "relevanceScore": 95,
-          "category": "Law and Government",
-          "searchVolume": "100+",
-          "started": "11h ago",
-          "percentageIncrease": "300%"
-        }
-      ]
-    },
-    {
-      "name": "Massachusetts",
-      "code": "MA",
-      "topTopic": "festivus",
-      "category": "Law and Government",
-      "trendingScore": 100,
-      "topics": [
-        {
-          "name": "festivus",
-          "relevanceScore": 100,
-          "category": "Law and Government",
-          "searchVolume": "1K+",
-          "started": "11h ago",
-          "percentageIncrease": "500%"
-        },
-        {
-          "name": "supreme court of the united states",
-          "relevanceScore": 100,
-          "category": "Law and Government",
-          "searchVolume": "500+",
-          "started": "6h ago",
+          "started": "13h ago",
           "percentageIncrease": "1000%"
-        },
-        {
-          "name": "isla walsh",
-          "relevanceScore": 100,
-          "category": "Law and Government",
-          "searchVolume": "1K+",
-          "started": "21h ago",
-          "percentageIncrease": "500%"
         }
       ]
     },
@@ -376,7 +410,7 @@
           "relevanceScore": 100,
           "category": "Law and Government",
           "searchVolume": "500+",
-          "started": "6h ago",
+          "started": "13h ago",
           "percentageIncrease": "1000%"
         }
       ]
@@ -384,49 +418,90 @@
     {
       "name": "New Jersey",
       "code": "NJ",
-      "topTopic": "festivus",
+      "topTopic": "donald trump",
       "category": "Law and Government",
       "trendingScore": 100,
       "topics": [
         {
-          "name": "festivus",
-          "relevanceScore": 100,
-          "category": "Law and Government",
-          "searchVolume": "1K+",
-          "started": "11h ago",
-          "percentageIncrease": "600%"
-        },
-        {
-          "name": "supreme court of the united states",
+          "name": "donald trump",
           "relevanceScore": 100,
           "category": "Law and Government",
           "searchVolume": "500+",
-          "started": "6h ago",
-          "percentageIncrease": "1000%"
+          "started": "2h ago",
+          "percentageIncrease": "500%"
+        },
+        {
+          "name": "servicio de control de inmigración y",
+          "relevanceScore": 100,
+          "category": "Law and Government",
+          "searchVolume": "1K+",
+          "started": "18h ago",
+          "percentageIncrease": "500%"
         },
         {
           "name": "overseas citizenship of india",
           "relevanceScore": 100,
           "category": "Law and Government",
           "searchVolume": "1K+",
-          "started": "8h ago",
+          "started": "15h ago",
           "percentageIncrease": "1000%"
+        },
+        {
+          "name": "supreme court of the united states",
+          "relevanceScore": 100,
+          "category": "Law and Government",
+          "searchVolume": "500+",
+          "started": "13h ago",
+          "percentageIncrease": "1000%"
+        },
+        {
+          "name": "finnish air force",
+          "relevanceScore": 100,
+          "category": "Law and Government",
+          "searchVolume": "100+",
+          "started": "2h ago",
+          "percentageIncrease": "1000%"
+        },
+        {
+          "name": "grinch",
+          "relevanceScore": 90,
+          "category": "Law and Government",
+          "searchVolume": "100+",
+          "started": "14h ago",
+          "percentageIncrease": "100%"
         }
       ]
     },
     {
       "name": "North Carolina",
       "code": "NC",
-      "topTopic": "supreme court of the united states",
+      "topTopic": "donald trump",
       "category": "Law and Government",
       "trendingScore": 100,
       "topics": [
         {
-          "name": "supreme court of the united states",
+          "name": "donald trump",
+          "relevanceScore": 100,
+          "category": "Law and Government",
+          "searchVolume": "500+",
+          "started": "2h ago",
+          "percentageIncrease": "800%"
+        },
+        {
+          "name": "legalization",
           "relevanceScore": 100,
           "category": "Law and Government",
           "searchVolume": "1K+",
-          "started": "6h ago",
+          "started": "4h ago",
+          "percentageIncrease": "1000%"
+        },
+        {
+          "name": "finnish air force",
+          "relevanceScore": 100,
+          "category": "Law and Government",
+          "searchVolume": "500+",
+          "started": "2h ago",
+          "trendBreakdown": "mcdonnell",
           "percentageIncrease": "1000%"
         },
         {
@@ -434,64 +509,89 @@
           "relevanceScore": 100,
           "category": "Law and Government",
           "searchVolume": "1K+",
-          "started": "13h ago",
-          "percentageIncrease": "800%"
+          "started": "19h ago",
+          "percentageIncrease": "700%"
         },
         {
-          "name": "festivus",
-          "relevanceScore": 95,
+          "name": "servicio de control de inmigración y",
+          "relevanceScore": 100,
+          "category": "Law and Government",
+          "searchVolume": "500+",
+          "started": "6h ago",
+          "percentageIncrease": "500%"
+        },
+        {
+          "name": "supreme court of the united states",
+          "relevanceScore": 100,
           "category": "Law and Government",
           "searchVolume": "1K+",
-          "started": "10h ago",
-          "percentageIncrease": "400%"
-        },
-        {
-          "name": "shilo sanders",
-          "relevanceScore": 95,
-          "category": "Law and Government",
-          "searchVolume": "100+",
-          "started": "22h ago",
-          "percentageIncrease": "300%"
+          "started": "13h ago",
+          "percentageIncrease": "1000%"
         }
       ]
     },
     {
       "name": "New York",
       "code": "NY",
-      "topTopic": "supreme court of the united states",
+      "topTopic": "donald trump",
       "category": "Law and Government",
       "trendingScore": 100,
       "topics": [
+        {
+          "name": "donald trump",
+          "relevanceScore": 100,
+          "category": "Law and Government",
+          "searchVolume": "1K+",
+          "started": "2h ago",
+          "percentageIncrease": "600%"
+        },
+        {
+          "name": "finnish air force",
+          "relevanceScore": 100,
+          "category": "Law and Government",
+          "searchVolume": "500+",
+          "started": "3h ago",
+          "trendBreakdown": "mcdonnell",
+          "percentageIncrease": "900%"
+        },
         {
           "name": "supreme court of the united states",
           "relevanceScore": 100,
           "category": "Law and Government",
           "searchVolume": "1K+",
-          "started": "7h ago",
+          "started": "13h ago",
           "percentageIncrease": "1000%"
+        },
+        {
+          "name": "servicio de control de inmigración y",
+          "relevanceScore": 95,
+          "category": "Law and Government",
+          "searchVolume": "1K+",
+          "started": "6h ago",
+          "percentageIncrease": "300%"
         },
         {
           "name": "irs refundable tax credit regulations",
           "relevanceScore": 95,
           "category": "Law and Government",
           "searchVolume": "1K+",
-          "started": "13h ago",
+          "started": "19h ago",
           "percentageIncrease": "300%"
-        },
-        {
-          "name": "deportees stranded central african republic",
-          "relevanceScore": 95,
-          "category": "Law and Government",
-          "searchVolume": "100+",
-          "started": "8h ago",
-          "percentageIncrease": "200%"
         },
         {
           "name": "sheng thao",
           "relevanceScore": 95,
           "category": "Law and Government",
           "searchVolume": "100+",
-          "started": "9h ago",
+          "started": "16h ago",
+          "percentageIncrease": "200%"
+        },
+        {
+          "name": "deportees stranded central african republic",
+          "relevanceScore": 95,
+          "category": "Law and Government",
+          "searchVolume": "100+",
+          "started": "15h ago",
           "percentageIncrease": "200%"
         },
         {
@@ -499,7 +599,7 @@
           "relevanceScore": 90,
           "category": "Law and Government",
           "searchVolume": "100+",
-          "started": "8h ago",
+          "started": "15h ago",
           "percentageIncrease": "100%"
         }
       ]
@@ -507,40 +607,57 @@
     {
       "name": "Ohio",
       "code": "OH",
-      "topTopic": "festivus",
+      "topTopic": "donald trump",
       "category": "Law and Government",
       "trendingScore": 100,
       "topics": [
         {
-          "name": "festivus",
+          "name": "donald trump",
           "relevanceScore": 100,
           "category": "Law and Government",
-          "searchVolume": "1K+",
-          "started": "11h ago",
-          "percentageIncrease": "800%"
+          "searchVolume": "500+",
+          "started": "2h ago",
+          "percentageIncrease": "1000%"
+        },
+        {
+          "name": "finnish air force",
+          "relevanceScore": 100,
+          "category": "Law and Government",
+          "searchVolume": "500+",
+          "started": "2h ago",
+          "trendBreakdown": "mcdonnell",
+          "percentageIncrease": "600%"
         },
         {
           "name": "supreme court of the united states",
           "relevanceScore": 100,
           "category": "Law and Government",
           "searchVolume": "1K+",
-          "started": "7h ago",
+          "started": "13h ago",
           "percentageIncrease": "1000%"
+        },
+        {
+          "name": "servicio de control de inmigración y",
+          "relevanceScore": 100,
+          "category": "Law and Government",
+          "searchVolume": "100+",
+          "started": "5h ago",
+          "percentageIncrease": "600%"
         },
         {
           "name": "irs refundable tax credit regulations",
           "relevanceScore": 95,
           "category": "Law and Government",
-          "searchVolume": "500+",
-          "started": "11h ago",
-          "percentageIncrease": "400%"
+          "searchVolume": "1K+",
+          "started": "18h ago",
+          "percentageIncrease": "300%"
         },
         {
           "name": "pentagon scraps barracks emergency rule",
           "relevanceScore": 95,
           "category": "Law and Government",
           "searchVolume": "100+",
-          "started": "11h ago",
+          "started": "17h ago",
           "percentageIncrease": "300%"
         }
       ]
@@ -548,74 +665,83 @@
     {
       "name": "Oregon",
       "code": "OR",
-      "topTopic": "pentagon scraps barracks emergency rule",
+      "topTopic": "donald trump",
       "category": "Law and Government",
       "trendingScore": 100,
       "topics": [
         {
-          "name": "pentagon scraps barracks emergency rule",
+          "name": "donald trump",
           "relevanceScore": 100,
           "category": "Law and Government",
           "searchVolume": "100+",
-          "started": "23h ago",
-          "percentageIncrease": "500%"
+          "started": "50 minutes ago",
+          "percentageIncrease": "700%"
         }
       ]
     },
     {
       "name": "Pennsylvania",
       "code": "PA",
-      "topTopic": "festivus",
+      "topTopic": "donald trump",
       "category": "Law and Government",
       "trendingScore": 100,
       "topics": [
         {
-          "name": "festivus",
+          "name": "donald trump",
           "relevanceScore": 100,
           "category": "Law and Government",
-          "searchVolume": "2K+",
-          "started": "12h ago",
-          "percentageIncrease": "500%"
+          "searchVolume": "500+",
+          "started": "2h ago",
+          "percentageIncrease": "700%"
+        },
+        {
+          "name": "legalization",
+          "relevanceScore": 100,
+          "category": "Law and Government",
+          "searchVolume": "500+",
+          "started": "3h ago",
+          "percentageIncrease": "1000%"
+        },
+        {
+          "name": "finnish air force",
+          "relevanceScore": 100,
+          "category": "Law and Government",
+          "searchVolume": "500+",
+          "started": "2h ago",
+          "trendBreakdown": "mcdonnell",
+          "percentageIncrease": "1000%"
         },
         {
           "name": "supreme court of the united states",
           "relevanceScore": 100,
           "category": "Law and Government",
           "searchVolume": "1K+",
-          "started": "7h ago",
+          "started": "13h ago",
           "percentageIncrease": "1000%"
         },
         {
           "name": "jade chan",
           "relevanceScore": 100,
           "category": "Law and Government",
-          "searchVolume": "100+",
-          "started": "1h ago",
-          "percentageIncrease": "1000%"
+          "searchVolume": "500+",
+          "started": "7h ago",
+          "percentageIncrease": "700%"
         }
       ]
     },
     {
       "name": "South Carolina",
       "code": "SC",
-      "topTopic": "festivus",
+      "topTopic": "irs refundable tax credit regulations",
       "category": "Law and Government",
-      "trendingScore": 100,
+      "trendingScore": 95,
       "topics": [
-        {
-          "name": "festivus",
-          "relevanceScore": 100,
-          "category": "Law and Government",
-          "searchVolume": "100+",
-          "started": "8h ago",
-          "percentageIncrease": "700%"
-        },
         {
           "name": "irs refundable tax credit regulations",
           "relevanceScore": 95,
           "category": "Law and Government",
           "searchVolume": "100+",
-          "started": "8h ago",
+          "started": "14h ago",
           "percentageIncrease": "300%"
         }
       ]
@@ -623,83 +749,100 @@
     {
       "name": "Tennessee",
       "code": "TN",
-      "topTopic": "supreme court of the united states",
+      "topTopic": "legalization",
       "category": "Law and Government",
       "trendingScore": 100,
       "topics": [
+        {
+          "name": "legalization",
+          "relevanceScore": 100,
+          "category": "Law and Government",
+          "searchVolume": "500+",
+          "started": "4h ago",
+          "percentageIncrease": "1000%"
+        },
+        {
+          "name": "irs refundable tax credit regulations",
+          "relevanceScore": 100,
+          "category": "Law and Government",
+          "searchVolume": "500+",
+          "started": "16h ago",
+          "percentageIncrease": "500%"
+        },
         {
           "name": "supreme court of the united states",
           "relevanceScore": 100,
           "category": "Law and Government",
           "searchVolume": "500+",
-          "started": "6h ago",
+          "started": "12h ago",
           "percentageIncrease": "1000%"
         },
         {
-          "name": "hamilton place mall",
-          "relevanceScore": 95,
+          "name": "fire",
+          "relevanceScore": 100,
           "category": "Law and Government",
           "searchVolume": "100+",
-          "started": "8h ago",
-          "trendBreakdown": "hamilton",
-          "percentageIncrease": "200%"
+          "started": "15h ago",
+          "percentageIncrease": "500%"
         }
       ]
     },
     {
       "name": "Texas",
       "code": "TX",
-      "topTopic": "supreme court of the united states",
+      "topTopic": "donald trump",
       "category": "Law and Government",
       "trendingScore": 100,
       "topics": [
+        {
+          "name": "donald trump",
+          "relevanceScore": 100,
+          "category": "Law and Government",
+          "searchVolume": "2K+",
+          "started": "2h ago",
+          "percentageIncrease": "700%"
+        },
+        {
+          "name": "finnish air force",
+          "relevanceScore": 100,
+          "category": "Law and Government",
+          "searchVolume": "2K+",
+          "started": "3h ago",
+          "trendBreakdown": "finnish",
+          "percentageIncrease": "500%"
+        },
         {
           "name": "supreme court of the united states",
           "relevanceScore": 100,
           "category": "Law and Government",
           "searchVolume": "2K+",
-          "started": "7h ago",
+          "started": "13h ago",
           "percentageIncrease": "1000%"
         },
         {
-          "name": "irs refundable tax credit regulations",
+          "name": "jade chan",
           "relevanceScore": 95,
           "category": "Law and Government",
-          "searchVolume": "1K+",
-          "started": "17h ago",
+          "searchVolume": "500+",
+          "started": "5h ago",
+          "trendBreakdown": "jade",
           "percentageIncrease": "300%"
         },
         {
-          "name": "festivus",
+          "name": "servicio de control de inmigración y",
           "relevanceScore": 95,
           "category": "Law and Government",
-          "searchVolume": "1K+",
-          "started": "9h ago",
-          "percentageIncrease": "400%"
-        },
-        {
-          "name": "houston",
-          "relevanceScore": 90,
-          "category": "Law and Government",
-          "searchVolume": "500+",
-          "started": "23h ago",
-          "percentageIncrease": "100%"
+          "searchVolume": "2K+",
+          "started": "6h ago",
+          "percentageIncrease": "300%"
         },
         {
           "name": "uscis visa bulletin january",
           "relevanceScore": 90,
           "category": "Law and Government",
           "searchVolume": "500+",
-          "started": "17h ago",
+          "started": "23h ago",
           "trendBreakdown": "january",
-          "percentageIncrease": "100%"
-        },
-        {
-          "name": "instacart",
-          "relevanceScore": 90,
-          "category": "Law and Government",
-          "searchVolume": "100+",
-          "started": "5h ago",
           "percentageIncrease": "100%"
         }
       ]
@@ -707,16 +850,42 @@
     {
       "name": "Virginia",
       "code": "VA",
-      "topTopic": "supreme court of the united states",
+      "topTopic": "reston hospital shooting",
       "category": "Law and Government",
       "trendingScore": 100,
       "topics": [
+        {
+          "name": "reston hospital shooting",
+          "relevanceScore": 100,
+          "category": "Law and Government",
+          "searchVolume": "2K+",
+          "started": "6h ago",
+          "trendBreakdown": "reston",
+          "percentageIncrease": "1000%"
+        },
+        {
+          "name": "donald trump",
+          "relevanceScore": 100,
+          "category": "Law and Government",
+          "searchVolume": "500+",
+          "started": "2h ago",
+          "percentageIncrease": "800%"
+        },
+        {
+          "name": "mcdonnell douglas",
+          "relevanceScore": 100,
+          "category": "Law and Government",
+          "searchVolume": "500+",
+          "started": "3h ago",
+          "trendBreakdown": "finnish",
+          "percentageIncrease": "1000%"
+        },
         {
           "name": "supreme court of the united states",
           "relevanceScore": 100,
           "category": "Law and Government",
           "searchVolume": "1K+",
-          "started": "6h ago",
+          "started": "13h ago",
           "percentageIncrease": "1000%"
         },
         {
@@ -724,15 +893,15 @@
           "relevanceScore": 100,
           "category": "Law and Government",
           "searchVolume": "1K+",
-          "started": "14h ago",
+          "started": "20h ago",
           "percentageIncrease": "700%"
         },
         {
-          "name": "festivus",
+          "name": "servicio de control de inmigración y",
           "relevanceScore": 95,
           "category": "Law and Government",
           "searchVolume": "500+",
-          "started": "11h ago",
+          "started": "6h ago",
           "percentageIncrease": "400%"
         }
       ]
@@ -740,25 +909,34 @@
     {
       "name": "District of Columbia",
       "code": "DC",
-      "topTopic": "supreme court of the united states",
+      "topTopic": "reston hospital shooting",
       "category": "Law and Government",
       "trendingScore": 100,
       "topics": [
+        {
+          "name": "reston hospital shooting",
+          "relevanceScore": 100,
+          "category": "Law and Government",
+          "searchVolume": "2K+",
+          "started": "6h ago",
+          "trendBreakdown": "reston",
+          "percentageIncrease": "1000%"
+        },
+        {
+          "name": "servicio de control de inmigración y",
+          "relevanceScore": 100,
+          "category": "Law and Government",
+          "searchVolume": "500+",
+          "started": "19h ago",
+          "percentageIncrease": "500%"
+        },
         {
           "name": "supreme court of the united states",
           "relevanceScore": 100,
           "category": "Law and Government",
           "searchVolume": "500+",
-          "started": "6h ago",
+          "started": "13h ago",
           "percentageIncrease": "1000%"
-        },
-        {
-          "name": "festivus",
-          "relevanceScore": 100,
-          "category": "Law and Government",
-          "searchVolume": "500+",
-          "started": "10h ago",
-          "percentageIncrease": "600%"
         }
       ]
     },
@@ -774,15 +952,7 @@
           "relevanceScore": 100,
           "category": "Law and Government",
           "searchVolume": "100+",
-          "started": "4h ago",
-          "percentageIncrease": "1000%"
-        },
-        {
-          "name": "news on",
-          "relevanceScore": 100,
-          "category": "Law and Government",
-          "searchVolume": "100+",
-          "started": "19h ago",
+          "started": "11h ago",
           "percentageIncrease": "1000%"
         }
       ]
@@ -807,16 +977,25 @@
     {
       "name": "Washington",
       "code": "WA",
-      "topTopic": "supreme court of the united states",
+      "topTopic": "finnish air force",
       "category": "Law and Government",
       "trendingScore": 100,
       "topics": [
+        {
+          "name": "finnish air force",
+          "relevanceScore": 100,
+          "category": "Law and Government",
+          "searchVolume": "500+",
+          "started": "2h ago",
+          "trendBreakdown": "mcdonnell",
+          "percentageIncrease": "800%"
+        },
         {
           "name": "supreme court of the united states",
           "relevanceScore": 100,
           "category": "Law and Government",
           "searchVolume": "500+",
-          "started": "6h ago",
+          "started": "12h ago",
           "percentageIncrease": "1000%"
         }
       ]
@@ -833,7 +1012,7 @@
           "relevanceScore": 100,
           "category": "Law and Government",
           "searchVolume": "100+",
-          "started": "8h ago",
+          "started": "15h ago",
           "percentageIncrease": "700%"
         }
       ]
@@ -841,17 +1020,25 @@
     {
       "name": "Kansas",
       "code": "KS",
-      "topTopic": "neha thakur overland park ks",
+      "topTopic": "legalization",
       "category": "Law and Government",
       "trendingScore": 100,
       "topics": [
         {
-          "name": "neha thakur overland park ks",
+          "name": "legalization",
           "relevanceScore": 100,
           "category": "Law and Government",
           "searchVolume": "100+",
-          "started": "21h ago",
-          "percentageIncrease": "600%"
+          "started": "1h ago",
+          "percentageIncrease": "500%"
+        },
+        {
+          "name": "wibw weather",
+          "relevanceScore": 90,
+          "category": "Law and Government",
+          "searchVolume": "100+",
+          "started": "17h ago",
+          "percentageIncrease": "100%"
         }
       ]
     },
@@ -875,6 +1062,55 @@
     {
       "name": "Colorado",
       "code": "CO",
+      "topTopic": "marilee burt",
+      "category": "Law and Government",
+      "trendingScore": 100,
+      "topics": [
+        {
+          "name": "marilee burt",
+          "relevanceScore": 100,
+          "category": "Law and Government",
+          "searchVolume": "500+",
+          "started": "4h ago",
+          "percentageIncrease": "900%"
+        },
+        {
+          "name": "servicio de control de inmigración y",
+          "relevanceScore": 100,
+          "category": "Law and Government",
+          "searchVolume": "500+",
+          "started": "6h ago",
+          "percentageIncrease": "500%"
+        },
+        {
+          "name": "supreme court of the united states",
+          "relevanceScore": 100,
+          "category": "Law and Government",
+          "searchVolume": "500+",
+          "started": "13h ago",
+          "percentageIncrease": "1000%"
+        },
+        {
+          "name": "mcdonnell douglas",
+          "relevanceScore": 100,
+          "category": "Law and Government",
+          "searchVolume": "100+",
+          "started": "3h ago",
+          "percentageIncrease": "1000%"
+        },
+        {
+          "name": "irs refundable tax credit regulations",
+          "relevanceScore": 95,
+          "category": "Law and Government",
+          "searchVolume": "100+",
+          "started": "15h ago",
+          "percentageIncrease": "400%"
+        }
+      ]
+    },
+    {
+      "name": "Minnesota",
+      "code": "MN",
       "topTopic": "supreme court of the united states",
       "category": "Law and Government",
       "trendingScore": 100,
@@ -884,41 +1120,32 @@
           "relevanceScore": 100,
           "category": "Law and Government",
           "searchVolume": "500+",
-          "started": "6h ago",
+          "started": "12h ago",
           "percentageIncrease": "1000%"
         },
         {
-          "name": "irs refundable tax credit regulations",
+          "name": "servicio de control de inmigración y",
           "relevanceScore": 95,
           "category": "Law and Government",
           "searchVolume": "100+",
-          "started": "8h ago",
-          "percentageIncrease": "400%"
-        }
-      ]
-    },
-    {
-      "name": "Minnesota",
-      "code": "MN",
-      "topTopic": "road conditions mn",
-      "category": "Law and Government",
-      "trendingScore": 100,
-      "topics": [
-        {
-          "name": "road conditions mn",
-          "relevanceScore": 100,
-          "category": "Law and Government",
-          "searchVolume": "500+",
-          "started": "10h ago",
-          "percentageIncrease": "800%"
+          "started": "5h ago",
+          "percentageIncrease": "300%"
         },
         {
-          "name": "supreme court of the united states",
-          "relevanceScore": 100,
+          "name": "kare",
+          "relevanceScore": 90,
           "category": "Law and Government",
           "searchVolume": "500+",
-          "started": "6h ago",
-          "percentageIncrease": "1000%"
+          "started": "19h ago",
+          "percentageIncrease": "100%"
+        },
+        {
+          "name": "kttc weather",
+          "relevanceScore": 90,
+          "category": "Law and Government",
+          "searchVolume": "100+",
+          "started": "16h ago",
+          "percentageIncrease": "100%"
         }
       ]
     },
@@ -934,7 +1161,7 @@
           "relevanceScore": 100,
           "category": "Law and Government",
           "searchVolume": "1K+",
-          "started": "10h ago",
+          "started": "17h ago",
           "percentageIncrease": "1000%"
         }
       ]
@@ -959,24 +1186,16 @@
     {
       "name": "Puerto Rico",
       "code": "PR",
-      "topTopic": "navidad",
+      "topTopic": "fbi",
       "category": "Law and Government",
       "trendingScore": 100,
       "topics": [
-        {
-          "name": "navidad",
-          "relevanceScore": 100,
-          "category": "Law and Government",
-          "searchVolume": "10K+",
-          "started": "18h ago",
-          "percentageIncrease": "1000%"
-        },
         {
           "name": "fbi",
           "relevanceScore": 100,
           "category": "Law and Government",
           "searchVolume": "1K+",
-          "started": "4h ago",
+          "started": "11h ago",
           "percentageIncrease": "1000%"
         },
         {
@@ -984,7 +1203,7 @@
           "relevanceScore": 100,
           "category": "Law and Government",
           "searchVolume": "500+",
-          "started": "5h ago",
+          "started": "12h ago",
           "percentageIncrease": "1000%"
         },
         {
@@ -992,7 +1211,7 @@
           "relevanceScore": 100,
           "category": "Law and Government",
           "searchVolume": "100+",
-          "started": "7h ago",
+          "started": "13h ago",
           "percentageIncrease": "1000%"
         },
         {
@@ -1000,7 +1219,7 @@
           "relevanceScore": 95,
           "category": "Law and Government",
           "searchVolume": "1K+",
-          "started": "7h ago",
+          "started": "13h ago",
           "percentageIncrease": "200%"
         }
       ]
@@ -1093,17 +1312,17 @@
     {
       "name": "Rhode Island",
       "code": "RI",
-      "topTopic": "zaire wade",
+      "topTopic": "missing cash portsmouth east main",
       "category": "Law and Government",
-      "trendingScore": 95,
+      "trendingScore": 100,
       "topics": [
         {
-          "name": "zaire wade",
-          "relevanceScore": 95,
+          "name": "missing cash portsmouth east main",
+          "relevanceScore": 100,
           "category": "Law and Government",
-          "searchVolume": "100+",
-          "started": "14h ago",
-          "percentageIncrease": "400%"
+          "searchVolume": "500+",
+          "started": "4h ago",
+          "percentageIncrease": "1000%"
         }
       ]
     },
@@ -1127,110 +1346,125 @@
     {
       "name": "Wisconsin",
       "code": "WI",
-      "topTopic": "festivus",
+      "topTopic": "legalization",
       "category": "Law and Government",
       "trendingScore": 100,
       "topics": [
         {
-          "name": "festivus",
+          "name": "legalization",
           "relevanceScore": 100,
           "category": "Law and Government",
           "searchVolume": "500+",
-          "started": "9h ago",
-          "percentageIncrease": "600%"
+          "started": "4h ago",
+          "percentageIncrease": "1000%"
+        },
+        {
+          "name": "theft",
+          "relevanceScore": 100,
+          "category": "Law and Government",
+          "searchVolume": "500+",
+          "started": "14h ago",
+          "percentageIncrease": "1000%"
         },
         {
           "name": "supreme court of the united states",
           "relevanceScore": 100,
           "category": "Law and Government",
           "searchVolume": "500+",
-          "started": "6h ago",
+          "started": "12h ago",
           "percentageIncrease": "1000%"
+        },
+        {
+          "name": "appleton north high school",
+          "relevanceScore": 95,
+          "category": "Law and Government",
+          "searchVolume": "500+",
+          "started": "9h ago",
+          "percentageIncrease": "400%"
         }
       ]
     },
     {
       "name": "Iowa",
       "code": "IA",
-      "topTopic": "flights",
+      "topTopic": "donald trump",
       "category": "Law and Government",
-      "trendingScore": 95,
+      "trendingScore": 100,
       "topics": [
         {
-          "name": "flights",
-          "relevanceScore": 95,
+          "name": "donald trump",
+          "relevanceScore": 100,
           "category": "Law and Government",
           "searchVolume": "100+",
-          "started": "22h ago",
-          "percentageIncrease": "400%"
+          "started": "50 minutes ago",
+          "percentageIncrease": "600%"
         }
       ]
     },
     {
       "name": "Nevada",
       "code": "NV",
-      "topTopic": "servicio de ciudadanía e inmigración de",
+      "topTopic": "donald trump",
       "category": "Law and Government",
-      "trendingScore": 95,
+      "trendingScore": 100,
       "topics": [
         {
-          "name": "servicio de ciudadanía e inmigración de",
-          "relevanceScore": 95,
+          "name": "donald trump",
+          "relevanceScore": 100,
           "category": "Law and Government",
           "searchVolume": "100+",
-          "started": "22h ago",
-          "percentageIncrease": "300%"
+          "started": "1h ago",
+          "percentageIncrease": "800%"
         }
       ]
     },
     {
       "name": "Utah",
       "code": "UT",
-      "topTopic": "building",
+      "topTopic": "udot",
       "category": "Law and Government",
-      "trendingScore": 100,
+      "trendingScore": 90,
       "topics": [
         {
-          "name": "building",
-          "relevanceScore": 100,
+          "name": "udot",
+          "relevanceScore": 90,
           "category": "Law and Government",
-          "searchVolume": "500+",
-          "started": "21h ago",
-          "percentageIncrease": "600%"
+          "searchVolume": "100+",
+          "started": "16h ago",
+          "percentageIncrease": "100%"
         }
       ]
     },
     {
       "name": "Connecticut",
       "code": "CT",
-      "topTopic": "ct unemployment",
+      "topTopic": "servicio de control de inmigración y",
       "category": "Law and Government",
-      "trendingScore": 90,
+      "trendingScore": 95,
       "topics": [
         {
-          "name": "ct unemployment",
-          "relevanceScore": 90,
+          "name": "servicio de control de inmigración y",
+          "relevanceScore": 95,
           "category": "Law and Government",
-          "searchVolume": "500+",
-          "started": "21h ago",
-          "trendBreakdown": "unemployment",
-          "percentageIncrease": "100%"
+          "searchVolume": "100+",
+          "started": "5h ago",
+          "percentageIncrease": "400%"
         }
       ]
     },
     {
       "name": "Kentucky",
       "code": "KY",
-      "topTopic": "supreme court of the united states",
+      "topTopic": "kentucky state police",
       "category": "Law and Government",
       "trendingScore": 100,
       "topics": [
         {
-          "name": "supreme court of the united states",
+          "name": "kentucky state police",
           "relevanceScore": 100,
           "category": "Law and Government",
-          "searchVolume": "100+",
-          "started": "10 minutes ago",
+          "searchVolume": "5K+",
+          "started": "17h ago",
           "percentageIncrease": "1000%"
         }
       ]
@@ -1247,7 +1481,7 @@
           "relevanceScore": 100,
           "category": "Law and Government",
           "searchVolume": "500+",
-          "started": "10h ago",
+          "started": "16h ago",
           "percentageIncrease": "1000%"
         },
         {
@@ -1255,7 +1489,7 @@
           "relevanceScore": 100,
           "category": "Law and Government",
           "searchVolume": "100+",
-          "started": "4h ago",
+          "started": "11h ago",
           "percentageIncrease": "1000%"
         }
       ]
@@ -1263,17 +1497,17 @@
     {
       "name": "Louisiana",
       "code": "LA",
-      "topTopic": "irs refundable tax credit regulations",
+      "topTopic": "donald trump",
       "category": "Law and Government",
       "trendingScore": 100,
       "topics": [
         {
-          "name": "irs refundable tax credit regulations",
+          "name": "donald trump",
           "relevanceScore": 100,
           "category": "Law and Government",
           "searchVolume": "100+",
-          "started": "7h ago",
-          "percentageIncrease": "700%"
+          "started": "1h ago",
+          "percentageIncrease": "900%"
         }
       ]
     },

@@ -1,28 +1,36 @@
 {
-  "timestamp": "2026-12-26T05:03:27.930Z",
+  "timestamp": "2026-12-26T12:38:56.315Z",
   "states": [
     {
       "name": "California",
       "code": "CA",
-      "topTopic": "cuba",
+      "topTopic": "미국",
       "category": "Law and Government",
-      "trendingScore": 95,
+      "trendingScore": 100,
       "topics": [
+        {
+          "name": "미국",
+          "relevanceScore": 100,
+          "category": "Law and Government",
+          "searchVolume": "2K+",
+          "started": "20h ago",
+          "percentageIncrease": "600%"
+        },
         {
           "name": "cuba",
           "relevanceScore": 95,
           "category": "Law and Government",
-          "searchVolume": "1K+",
-          "started": "2h ago",
-          "percentageIncrease": "200%"
+          "searchVolume": "5K+",
+          "started": "9h ago",
+          "percentageIncrease": "300%"
         },
         {
           "name": "finland",
           "relevanceScore": 95,
           "category": "Law and Government",
           "searchVolume": "2K+",
-          "started": "10h ago",
-          "trendBreakdown": "russia",
+          "started": "18h ago",
+          "trendBreakdown": "russian",
           "percentageIncrease": "200%"
         },
         {
@@ -30,16 +38,16 @@
           "relevanceScore": 95,
           "category": "Law and Government",
           "searchVolume": "1K+",
-          "started": "12h ago",
+          "started": "20h ago",
           "trendBreakdown": "katie",
           "percentageIncrease": "200%"
         },
         {
-          "name": "fox",
+          "name": "tax credit",
           "relevanceScore": 95,
           "category": "Law and Government",
-          "searchVolume": "1K+",
-          "started": "3h ago",
+          "searchVolume": "100+",
+          "started": "8h ago",
           "percentageIncrease": "200%"
         },
         {
@@ -47,23 +55,15 @@
           "relevanceScore": 95,
           "category": "Law and Government",
           "searchVolume": "100+",
-          "started": "7h ago",
+          "started": "15h ago",
           "percentageIncrease": "300%"
-        },
-        {
-          "name": "playstation",
-          "relevanceScore": 90,
-          "category": "Law and Government",
-          "searchVolume": "2K+",
-          "started": "21h ago",
-          "percentageIncrease": "100%"
         },
         {
           "name": "reston hospital center",
           "relevanceScore": 90,
           "category": "Law and Government",
           "searchVolume": "100+",
-          "started": "2h ago",
+          "started": "9h ago",
           "percentageIncrease": "100%"
         },
         {
@@ -71,7 +71,7 @@
           "relevanceScore": 90,
           "category": "Law and Government",
           "searchVolume": "100+",
-          "started": "2h ago",
+          "started": "10h ago",
           "percentageIncrease": "100%"
         }
       ]
@@ -87,16 +87,8 @@
           "name": "cuba",
           "relevanceScore": 95,
           "category": "Law and Government",
-          "searchVolume": "100+",
-          "started": "1h ago",
-          "percentageIncrease": "300%"
-        },
-        {
-          "name": "police officer",
-          "relevanceScore": 95,
-          "category": "Law and Government",
-          "searchVolume": "100+",
-          "started": "17h ago",
+          "searchVolume": "500+",
+          "started": "8h ago",
           "percentageIncrease": "200%"
         }
       ]
@@ -104,58 +96,64 @@
     {
       "name": "Florida",
       "code": "FL",
-      "topTopic": "trinidad",
+      "topTopic": "aeropuerto internacional de miami",
       "category": "Law and Government",
       "trendingScore": 100,
       "topics": [
         {
-          "name": "trinidad",
+          "name": "aeropuerto internacional de miami",
           "relevanceScore": 100,
           "category": "Law and Government",
-          "searchVolume": "100+",
-          "started": "40 minutes ago",
-          "percentageIncrease": "800%"
+          "searchVolume": "1K+",
+          "started": "8h ago",
+          "percentageIncrease": "900%"
         },
         {
           "name": "miguel",
           "relevanceScore": 100,
           "category": "Law and Government",
           "searchVolume": "1K+",
-          "started": "5h ago",
+          "started": "12h ago",
           "percentageIncrease": "900%"
-        },
-        {
-          "name": "fox news politics",
-          "relevanceScore": 100,
-          "category": "Law and Government",
-          "searchVolume": "1K+",
-          "started": "14h ago",
-          "trendBreakdown": "epstein",
-          "percentageIncrease": "500%"
         },
         {
           "name": "manny manuel",
           "relevanceScore": 100,
           "category": "Law and Government",
           "searchVolume": "500+",
-          "started": "15h ago",
+          "started": "23h ago",
           "percentageIncrease": "800%"
         },
         {
-          "name": "cuba news",
-          "relevanceScore": 95,
-          "category": "Law and Government",
-          "searchVolume": "1K+",
-          "started": "1h ago",
-          "percentageIncrease": "400%"
-        },
-        {
-          "name": "finland",
-          "relevanceScore": 95,
+          "name": "josh jacobs",
+          "relevanceScore": 100,
           "category": "Law and Government",
           "searchVolume": "500+",
-          "started": "1h ago",
-          "trendBreakdown": "russian",
+          "started": "17h ago",
+          "percentageIncrease": "900%"
+        },
+        {
+          "name": "trinidad",
+          "relevanceScore": 100,
+          "category": "Law and Government",
+          "searchVolume": "100+",
+          "started": "8h ago",
+          "percentageIncrease": "800%"
+        },
+        {
+          "name": "epstein files law dispute",
+          "relevanceScore": 100,
+          "category": "Law and Government",
+          "searchVolume": "100+",
+          "started": "14h ago",
+          "percentageIncrease": "600%"
+        },
+        {
+          "name": "cuba",
+          "relevanceScore": 95,
+          "category": "Law and Government",
+          "searchVolume": "5K+",
+          "started": "8h ago",
           "percentageIncrease": "200%"
         },
         {
@@ -163,89 +161,98 @@
           "relevanceScore": 95,
           "category": "Law and Government",
           "searchVolume": "100+",
-          "started": "2h ago",
+          "started": "9h ago",
           "percentageIncrease": "200%"
         },
         {
-          "name": "police officer",
+          "name": "finland",
           "relevanceScore": 95,
           "category": "Law and Government",
-          "searchVolume": "1K+",
-          "started": "18h ago",
-          "percentageIncrease": "300%"
+          "searchVolume": "500+",
+          "started": "8h ago",
+          "trendBreakdown": "russian",
+          "percentageIncrease": "200%"
         },
         {
           "name": "vladimir putin",
           "relevanceScore": 95,
           "category": "Law and Government",
           "searchVolume": "100+",
-          "started": "12h ago",
+          "started": "20h ago",
           "percentageIncrease": "400%"
         },
         {
-          "name": "christmas cards",
+          "name": "tennessee truck chase",
           "relevanceScore": 95,
           "category": "Law and Government",
           "searchVolume": "100+",
-          "started": "17h ago",
+          "started": "21h ago",
           "percentageIncrease": "200%"
-        },
-        {
-          "name": "playstation",
-          "relevanceScore": 90,
-          "category": "Law and Government",
-          "searchVolume": "2K+",
-          "started": "22h ago",
-          "percentageIncrease": "100%"
         }
       ]
     },
     {
       "name": "Georgia",
       "code": "GA",
-      "topTopic": "police officer",
+      "topTopic": "cuba",
       "category": "Law and Government",
       "trendingScore": 95,
       "topics": [
+        {
+          "name": "cuba",
+          "relevanceScore": 95,
+          "category": "Law and Government",
+          "searchVolume": "500+",
+          "started": "9h ago",
+          "percentageIncrease": "300%"
+        },
         {
           "name": "police officer",
           "relevanceScore": 95,
           "category": "Law and Government",
           "searchVolume": "500+",
-          "started": "16h ago",
-          "percentageIncrease": "400%"
+          "started": "23h ago",
+          "percentageIncrease": "300%"
         },
         {
           "name": "buc",
           "relevanceScore": 95,
           "category": "Law and Government",
           "searchVolume": "100+",
-          "started": "9h ago",
+          "started": "17h ago",
           "percentageIncrease": "300%"
-        },
-        {
-          "name": "playstation",
-          "relevanceScore": 90,
-          "category": "Law and Government",
-          "searchVolume": "500+",
-          "started": "22h ago",
-          "percentageIncrease": "100%"
         }
       ]
     },
     {
       "name": "Illinois",
       "code": "IL",
-      "topTopic": "police officer",
+      "topTopic": "josh jacobs",
       "category": "Law and Government",
-      "trendingScore": 95,
+      "trendingScore": 100,
       "topics": [
+        {
+          "name": "josh jacobs",
+          "relevanceScore": 100,
+          "category": "Law and Government",
+          "searchVolume": "500+",
+          "started": "18h ago",
+          "percentageIncrease": "1000%"
+        },
+        {
+          "name": "cuba",
+          "relevanceScore": 95,
+          "category": "Law and Government",
+          "searchVolume": "1K+",
+          "started": "9h ago",
+          "percentageIncrease": "400%"
+        },
         {
           "name": "police officer",
           "relevanceScore": 95,
           "category": "Law and Government",
           "searchVolume": "100+",
-          "started": "14h ago",
+          "started": "22h ago",
           "percentageIncrease": "300%"
         },
         {
@@ -253,56 +260,24 @@
           "relevanceScore": 95,
           "category": "Law and Government",
           "searchVolume": "100+",
-          "started": "13h ago",
-          "percentageIncrease": "300%"
-        },
-        {
-          "name": "playstation",
-          "relevanceScore": 90,
-          "category": "Law and Government",
-          "searchVolume": "500+",
           "started": "21h ago",
-          "percentageIncrease": "100%"
-        },
-        {
-          "name": "subway",
-          "relevanceScore": 85,
-          "category": "Law and Government",
-          "searchVolume": "500+",
-          "started": "20h ago",
-          "percentageIncrease": "75%"
+          "percentageIncrease": "300%"
         }
       ]
     },
     {
       "name": "Indiana",
       "code": "IN",
-      "topTopic": "merry christmas wishes",
+      "topTopic": "playstation",
       "category": "Law and Government",
-      "trendingScore": 100,
+      "trendingScore": 95,
       "topics": [
-        {
-          "name": "merry christmas wishes",
-          "relevanceScore": 100,
-          "category": "Law and Government",
-          "searchVolume": "500+",
-          "started": "18h ago",
-          "percentageIncrease": "600%"
-        },
-        {
-          "name": "cuba",
-          "relevanceScore": 95,
-          "category": "Law and Government",
-          "searchVolume": "100+",
-          "started": "2h ago",
-          "percentageIncrease": "200%"
-        },
         {
           "name": "playstation",
           "relevanceScore": 95,
           "category": "Law and Government",
           "searchVolume": "100+",
-          "started": "13h ago",
+          "started": "21h ago",
           "percentageIncrease": "200%"
         }
       ]
@@ -310,84 +285,91 @@
     {
       "name": "Maryland",
       "code": "MD",
-      "topTopic": "merry christmas wishes",
+      "topTopic": "cuba",
       "category": "Law and Government",
-      "trendingScore": 100,
+      "trendingScore": 95,
       "topics": [
         {
-          "name": "merry christmas wishes",
-          "relevanceScore": 100,
+          "name": "cuba",
+          "relevanceScore": 95,
           "category": "Law and Government",
-          "searchVolume": "1K+",
-          "started": "23h ago",
-          "percentageIncrease": "900%"
+          "searchVolume": "500+",
+          "started": "10h ago",
+          "percentageIncrease": "400%"
+        },
+        {
+          "name": "playstation",
+          "relevanceScore": 95,
+          "category": "Law and Government",
+          "searchVolume": "100+",
+          "started": "20h ago",
+          "percentageIncrease": "300%"
         }
       ]
     },
     {
       "name": "Michigan",
       "code": "MI",
-      "topTopic": "merry christmas wishes",
+      "topTopic": "fox news politics",
       "category": "Law and Government",
       "trendingScore": 100,
       "topics": [
-        {
-          "name": "merry christmas wishes",
-          "relevanceScore": 100,
-          "category": "Law and Government",
-          "searchVolume": "1K+",
-          "started": "18h ago",
-          "percentageIncrease": "600%"
-        },
         {
           "name": "fox news politics",
           "relevanceScore": 100,
           "category": "Law and Government",
           "searchVolume": "100+",
-          "started": "11h ago",
+          "started": "19h ago",
           "percentageIncrease": "600%"
         },
         {
-          "name": "fox news",
-          "relevanceScore": 85,
+          "name": "cuba",
+          "relevanceScore": 95,
           "category": "Law and Government",
           "searchVolume": "500+",
-          "started": "17h ago",
-          "percentageIncrease": "75%"
+          "started": "9h ago",
+          "percentageIncrease": "400%"
+        },
+        {
+          "name": "iran news",
+          "relevanceScore": 95,
+          "category": "Law and Government",
+          "searchVolume": "100+",
+          "started": "13h ago",
+          "percentageIncrease": "400%"
+        },
+        {
+          "name": "cnn",
+          "relevanceScore": 90,
+          "category": "Law and Government",
+          "searchVolume": "100+",
+          "started": "30 minutes ago",
+          "percentageIncrease": "100%"
         }
       ]
     },
     {
       "name": "Massachusetts",
       "code": "MA",
-      "topTopic": "merry christmas wishes",
+      "topTopic": "russian cruise missiles",
       "category": "Law and Government",
       "trendingScore": 100,
       "topics": [
         {
-          "name": "merry christmas wishes",
+          "name": "russian cruise missiles",
           "relevanceScore": 100,
-          "category": "Law and Government",
-          "searchVolume": "1K+",
-          "started": "23h ago",
-          "percentageIncrease": "600%"
-        },
-        {
-          "name": "finland",
-          "relevanceScore": 95,
-          "category": "Law and Government",
-          "searchVolume": "100+",
-          "started": "1h ago",
-          "trendBreakdown": "russian",
-          "percentageIncrease": "200%"
-        },
-        {
-          "name": "fox news",
-          "relevanceScore": 90,
           "category": "Law and Government",
           "searchVolume": "100+",
           "started": "17h ago",
-          "percentageIncrease": "100%"
+          "percentageIncrease": "800%"
+        },
+        {
+          "name": "cuba",
+          "relevanceScore": 95,
+          "category": "Law and Government",
+          "searchVolume": "500+",
+          "started": "9h ago",
+          "percentageIncrease": "300%"
         }
       ]
     },
@@ -396,22 +378,22 @@
       "code": "MO",
       "topTopic": "cuba",
       "category": "Law and Government",
-      "trendingScore": 100,
+      "trendingScore": 95,
       "topics": [
         {
           "name": "cuba",
-          "relevanceScore": 100,
+          "relevanceScore": 95,
           "category": "Law and Government",
-          "searchVolume": "100+",
-          "started": "1h ago",
-          "percentageIncrease": "500%"
+          "searchVolume": "500+",
+          "started": "8h ago",
+          "percentageIncrease": "400%"
         },
         {
           "name": "playstation",
           "relevanceScore": 95,
           "category": "Law and Government",
           "searchVolume": "100+",
-          "started": "14h ago",
+          "started": "21h ago",
           "percentageIncrease": "200%"
         }
       ]
@@ -428,15 +410,23 @@
           "relevanceScore": 100,
           "category": "Law and Government",
           "searchVolume": "100+",
-          "started": "13h ago",
+          "started": "21h ago",
           "percentageIncrease": "600%"
+        },
+        {
+          "name": "cuba",
+          "relevanceScore": 95,
+          "category": "Law and Government",
+          "searchVolume": "1K+",
+          "started": "9h ago",
+          "percentageIncrease": "400%"
         },
         {
           "name": "police officer",
           "relevanceScore": 95,
           "category": "Law and Government",
           "searchVolume": "100+",
-          "started": "15h ago",
+          "started": "23h ago",
           "percentageIncrease": "200%"
         }
       ]
@@ -453,140 +443,123 @@
           "relevanceScore": 100,
           "category": "Law and Government",
           "searchVolume": "100+",
-          "started": "10h ago",
+          "started": "18h ago",
           "percentageIncrease": "800%"
-        },
-        {
-          "name": "police officer",
-          "relevanceScore": 95,
-          "category": "Law and Government",
-          "searchVolume": "500+",
-          "started": "15h ago",
-          "percentageIncrease": "400%"
-        },
-        {
-          "name": "playstation",
-          "relevanceScore": 90,
-          "category": "Law and Government",
-          "searchVolume": "500+",
-          "started": "21h ago",
-          "percentageIncrease": "100%"
-        }
-      ]
-    },
-    {
-      "name": "New York",
-      "code": "NY",
-      "topTopic": "prince harry",
-      "category": "Law and Government",
-      "trendingScore": 100,
-      "topics": [
-        {
-          "name": "prince harry",
-          "relevanceScore": 100,
-          "category": "Law and Government",
-          "searchVolume": "100+",
-          "started": "7h ago",
-          "trendBreakdown": "william",
-          "percentageIncrease": "500%"
         },
         {
           "name": "cuba",
           "relevanceScore": 95,
           "category": "Law and Government",
           "searchVolume": "1K+",
+          "started": "9h ago",
+          "percentageIncrease": "300%"
+        },
+        {
+          "name": "police officer",
+          "relevanceScore": 95,
+          "category": "Law and Government",
+          "searchVolume": "500+",
+          "started": "22h ago",
+          "percentageIncrease": "400%"
+        }
+      ]
+    },
+    {
+      "name": "New York",
+      "code": "NY",
+      "topTopic": "tax credit",
+      "category": "Law and Government",
+      "trendingScore": 100,
+      "topics": [
+        {
+          "name": "tax credit",
+          "relevanceScore": 100,
+          "category": "Law and Government",
+          "searchVolume": "100+",
           "started": "2h ago",
-          "percentageIncrease": "200%"
+          "percentageIncrease": "500%"
+        },
+        {
+          "name": "prince harry",
+          "relevanceScore": 100,
+          "category": "Law and Government",
+          "searchVolume": "100+",
+          "started": "15h ago",
+          "trendBreakdown": "william",
+          "percentageIncrease": "500%"
+        },
+        {
+          "name": "josh jacobs",
+          "relevanceScore": 100,
+          "category": "Law and Government",
+          "searchVolume": "100+",
+          "started": "15h ago",
+          "percentageIncrease": "1000%"
+        },
+        {
+          "name": "cuba",
+          "relevanceScore": 95,
+          "category": "Law and Government",
+          "searchVolume": "2K+",
+          "started": "10h ago",
+          "percentageIncrease": "300%"
         },
         {
           "name": "finland",
           "relevanceScore": 95,
           "category": "Law and Government",
           "searchVolume": "500+",
-          "started": "11h ago",
+          "started": "19h ago",
           "trendBreakdown": "russian",
           "percentageIncrease": "300%"
-        },
-        {
-          "name": "police officer",
-          "relevanceScore": 95,
-          "category": "Law and Government",
-          "searchVolume": "1K+",
-          "started": "17h ago",
-          "trendBreakdown": "katie",
-          "percentageIncrease": "200%"
-        },
-        {
-          "name": "fox news politics",
-          "relevanceScore": 95,
-          "category": "Law and Government",
-          "searchVolume": "500+",
-          "started": "13h ago",
-          "percentageIncrease": "400%"
         },
         {
           "name": "tennessee truck chase",
           "relevanceScore": 95,
           "category": "Law and Government",
           "searchVolume": "100+",
-          "started": "14h ago",
+          "started": "22h ago",
           "percentageIncrease": "200%"
-        },
-        {
-          "name": "playstation",
-          "relevanceScore": 85,
-          "category": "Law and Government",
-          "searchVolume": "100+",
-          "started": "20h ago",
-          "percentageIncrease": "75%"
         }
       ]
     },
     {
       "name": "Ohio",
       "code": "OH",
-      "topTopic": "merry christmas wishes",
+      "topTopic": "cuba",
       "category": "Law and Government",
-      "trendingScore": 100,
+      "trendingScore": 95,
       "topics": [
         {
-          "name": "merry christmas wishes",
-          "relevanceScore": 100,
+          "name": "cuba",
+          "relevanceScore": 95,
           "category": "Law and Government",
-          "searchVolume": "1K+",
-          "started": "18h ago",
-          "percentageIncrease": "1000%"
-        },
-        {
-          "name": "russian cruise missiles",
-          "relevanceScore": 100,
-          "category": "Law and Government",
-          "searchVolume": "100+",
-          "started": "10h ago",
-          "percentageIncrease": "1000%"
+          "searchVolume": "500+",
+          "started": "9h ago",
+          "percentageIncrease": "300%"
         },
         {
           "name": "tennessee truck chase",
           "relevanceScore": 95,
           "category": "Law and Government",
           "searchVolume": "100+",
-          "started": "13h ago",
+          "started": "21h ago",
           "percentageIncrease": "300%"
-        },
-        {
-          "name": "playstation",
-          "relevanceScore": 90,
-          "category": "Law and Government",
-          "searchVolume": "500+",
-          "started": "16h ago",
-          "percentageIncrease": "100%"
         },
         {
           "name": "police officer",
           "relevanceScore": 90,
           "category": "Law and Government",
           "searchVolume": "100+",
-          "started": "6h ago",
+          "started": "14h ago",
+          "percentageIncrease": "100%"
+        },
+        {
+          "name": "playstation",
+          "relevanceScore": 90,
+          "category": "Law and Government",
+          "searchVolume": "100+",
+          "started": "19h ago",
           "percentageIncrease": "100%"
         }
       ]
@@ -603,7 +576,7 @@
           "relevanceScore": 100,
           "category": "Law and Government",
           "searchVolume": "100+",
-          "started": "12h ago",
+          "started": "20h ago",
           "percentageIncrease": "700%"
         }
       ]
@@ -611,16 +584,24 @@
     {
       "name": "Pennsylvania",
       "code": "PA",
-      "topTopic": "police officer",
+      "topTopic": "cuba",
       "category": "Law and Government",
       "trendingScore": 95,
       "topics": [
         {
-          "name": "police officer",
+          "name": "cuba",
           "relevanceScore": 95,
           "category": "Law and Government",
-          "searchVolume": "500+",
-          "started": "16h ago",
+          "searchVolume": "1K+",
+          "started": "9h ago",
+          "percentageIncrease": "400%"
+        },
+        {
+          "name": "reston hospital center",
+          "relevanceScore": 95,
+          "category": "Law and Government",
+          "searchVolume": "100+",
+          "started": "9h ago",
           "percentageIncrease": "300%"
         },
         {
@@ -628,25 +609,34 @@
           "relevanceScore": 95,
           "category": "Law and Government",
           "searchVolume": "500+",
-          "started": "15h ago",
+          "started": "22h ago",
           "trendBreakdown": "semi",
           "percentageIncrease": "400%"
+        },
+        {
+          "name": "katie timmerman",
+          "relevanceScore": 90,
+          "category": "Law and Government",
+          "searchVolume": "500+",
+          "started": "2h ago",
+          "trendBreakdown": "police",
+          "percentageIncrease": "100%"
         }
       ]
     },
     {
       "name": "South Carolina",
       "code": "SC",
-      "topTopic": "merry christmas wishes",
+      "topTopic": "eviction",
       "category": "Law and Government",
       "trendingScore": 100,
       "topics": [
         {
-          "name": "merry christmas wishes",
+          "name": "eviction",
           "relevanceScore": 100,
           "category": "Law and Government",
-          "searchVolume": "500+",
-          "started": "16h ago",
+          "searchVolume": "2K+",
+          "started": "22h ago",
           "percentageIncrease": "1000%"
         }
       ]
@@ -654,75 +644,83 @@
     {
       "name": "Tennessee",
       "code": "TN",
-      "topTopic": "merry christmas wishes",
+      "topTopic": "cuba",
       "category": "Law and Government",
-      "trendingScore": 100,
+      "trendingScore": 95,
       "topics": [
         {
-          "name": "merry christmas wishes",
-          "relevanceScore": 100,
+          "name": "cuba",
+          "relevanceScore": 95,
           "category": "Law and Government",
           "searchVolume": "500+",
-          "started": "18h ago",
-          "percentageIncrease": "800%"
+          "started": "9h ago",
+          "percentageIncrease": "300%"
+        },
+        {
+          "name": "police officer",
+          "relevanceScore": 95,
+          "category": "Law and Government",
+          "searchVolume": "500+",
+          "started": "23h ago",
+          "percentageIncrease": "300%"
         }
       ]
     },
     {
       "name": "Texas",
       "code": "TX",
-      "topTopic": "greg abbott",
+      "topTopic": "cuba",
       "category": "Law and Government",
-      "trendingScore": 100,
+      "trendingScore": 95,
       "topics": [
-        {
-          "name": "greg abbott",
-          "relevanceScore": 100,
-          "category": "Law and Government",
-          "searchVolume": "10K+",
-          "started": "17h ago",
-          "percentageIncrease": "1000%"
-        },
         {
           "name": "cuba",
           "relevanceScore": 95,
           "category": "Law and Government",
-          "searchVolume": "500+",
-          "started": "1h ago",
+          "searchVolume": "2K+",
+          "started": "9h ago",
+          "trendBreakdown": "itcuba",
           "percentageIncrease": "200%"
         },
         {
-          "name": "fox news politics",
+          "name": "lawsuit",
           "relevanceScore": 95,
           "category": "Law and Government",
           "searchVolume": "1K+",
-          "started": "13h ago",
-          "trendBreakdown": "itepstein",
-          "percentageIncrease": "400%"
+          "started": "9h ago",
+          "percentageIncrease": "200%"
         },
         {
           "name": "finland",
-          "relevanceScore": 90,
+          "relevanceScore": 95,
           "category": "Law and Government",
           "searchVolume": "500+",
-          "started": "1h ago",
+          "started": "8h ago",
           "trendBreakdown": "russian",
-          "percentageIncrease": "100%"
+          "percentageIncrease": "200%"
         },
         {
-          "name": "playstation",
-          "relevanceScore": 90,
+          "name": "미국",
+          "relevanceScore": 95,
           "category": "Law and Government",
-          "searchVolume": "2K+",
-          "started": "22h ago",
-          "percentageIncrease": "100%"
+          "searchVolume": "100+",
+          "started": "14h ago",
+          "percentageIncrease": "200%"
+        },
+        {
+          "name": "epstein files law dispute",
+          "relevanceScore": 95,
+          "category": "Law and Government",
+          "searchVolume": "100+",
+          "started": "14h ago",
+          "percentageIncrease": "200%"
         },
         {
           "name": "christmas cards",
           "relevanceScore": 90,
           "category": "Law and Government",
           "searchVolume": "100+",
-          "started": "15h ago",
+          "started": "22h ago",
           "percentageIncrease": "100%"
         }
       ]
@@ -739,56 +737,80 @@
           "relevanceScore": 100,
           "category": "Law and Government",
           "searchVolume": "500+",
-          "started": "5h ago",
-          "percentageIncrease": "800%"
+          "started": "13h ago",
+          "percentageIncrease": "700%"
         },
         {
           "name": "russian cruise missiles",
           "relevanceScore": 100,
           "category": "Law and Government",
           "searchVolume": "100+",
-          "started": "10h ago",
+          "started": "18h ago",
           "percentageIncrease": "1000%"
-        },
-        {
-          "name": "playstation",
-          "relevanceScore": 95,
-          "category": "Law and Government",
-          "searchVolume": "500+",
-          "started": "15h ago",
-          "percentageIncrease": "200%"
-        }
-      ]
-    },
-    {
-      "name": "District of Columbia",
-      "code": "DC",
-      "topTopic": "reston hospital center",
-      "category": "Law and Government",
-      "trendingScore": 100,
-      "topics": [
-        {
-          "name": "reston hospital center",
-          "relevanceScore": 100,
-          "category": "Law and Government",
-          "searchVolume": "100+",
-          "started": "1h ago",
-          "percentageIncrease": "600%"
-        },
-        {
-          "name": "fox news politics",
-          "relevanceScore": 100,
-          "category": "Law and Government",
-          "searchVolume": "100+",
-          "started": "10h ago",
-          "percentageIncrease": "500%"
         },
         {
           "name": "cuba",
           "relevanceScore": 95,
           "category": "Law and Government",
           "searchVolume": "500+",
-          "started": "2h ago",
+          "started": "9h ago",
+          "percentageIncrease": "400%"
+        },
+        {
+          "name": "playstation",
+          "relevanceScore": 95,
+          "category": "Law and Government",
+          "searchVolume": "500+",
+          "started": "23h ago",
+          "percentageIncrease": "200%"
+        },
+        {
+          "name": "supreme",
+          "relevanceScore": 95,
+          "category": "Law and Government",
+          "searchVolume": "100+",
+          "started": "18h ago",
+          "percentageIncrease": "200%"
+        },
+        {
+          "name": "iran news",
+          "relevanceScore": 95,
+          "category": "Law and Government",
+          "searchVolume": "100+",
+          "started": "13h ago",
+          "percentageIncrease": "300%"
+        }
+      ]
+    },
+    {
+      "name": "District of Columbia",
+      "code": "DC",
+      "topTopic": "fox news politics",
+      "category": "Law and Government",
+      "trendingScore": 100,
+      "topics": [
+        {
+          "name": "fox news politics",
+          "relevanceScore": 100,
+          "category": "Law and Government",
+          "searchVolume": "100+",
+          "started": "18h ago",
+          "percentageIncrease": "500%"
+        },
+        {
+          "name": "cuba",
+          "relevanceScore": 95,
+          "category": "Law and Government",
+          "searchVolume": "1K+",
+          "started": "10h ago",
+          "percentageIncrease": "400%"
+        },
+        {
+          "name": "reston hospital center",
+          "relevanceScore": 95,
+          "category": "Law and Government",
+          "searchVolume": "100+",
+          "started": "8h ago",
           "percentageIncrease": "300%"
         },
         {
@@ -796,41 +818,25 @@
           "relevanceScore": 95,
           "category": "Law and Government",
           "searchVolume": "100+",
-          "started": "14h ago",
+          "started": "21h ago",
           "percentageIncrease": "300%"
-        },
-        {
-          "name": "subway",
-          "relevanceScore": 90,
-          "category": "Law and Government",
-          "searchVolume": "100+",
-          "started": "8h ago",
-          "percentageIncrease": "100%"
-        },
-        {
-          "name": "news today",
-          "relevanceScore": 90,
-          "category": "Law and Government",
-          "searchVolume": "100+",
-          "started": "18h ago",
-          "percentageIncrease": "100%"
         }
       ]
     },
     {
       "name": "Oklahoma",
       "code": "OK",
-      "topTopic": "police officer",
+      "topTopic": "cuba",
       "category": "Law and Government",
       "trendingScore": 95,
       "topics": [
         {
-          "name": "police officer",
+          "name": "cuba",
           "relevanceScore": 95,
           "category": "Law and Government",
-          "searchVolume": "500+",
-          "started": "18h ago",
-          "percentageIncrease": "300%"
+          "searchVolume": "100+",
+          "started": "7h ago",
+          "percentageIncrease": "200%"
         }
       ]
     },
@@ -854,16 +860,16 @@
     {
       "name": "Washington",
       "code": "WA",
-      "topTopic": "merry christmas wishes",
+      "topTopic": "cuba",
       "category": "Law and Government",
       "trendingScore": 100,
       "topics": [
         {
-          "name": "merry christmas wishes",
+          "name": "cuba",
           "relevanceScore": 100,
           "category": "Law and Government",
-          "searchVolume": "500+",
-          "started": "15h ago",
+          "searchVolume": "1K+",
+          "started": "9h ago",
           "percentageIncrease": "500%"
         }
       ]
@@ -947,16 +953,16 @@
           "relevanceScore": 100,
           "category": "Law and Government",
           "searchVolume": "500+",
-          "started": "15h ago",
+          "started": "23h ago",
           "percentageIncrease": "900%"
         },
         {
           "name": "cuba",
           "relevanceScore": 95,
           "category": "Law and Government",
-          "searchVolume": "100+",
-          "started": "1h ago",
-          "percentageIncrease": "400%"
+          "searchVolume": "500+",
+          "started": "8h ago",
+          "percentageIncrease": "300%"
         }
       ]
     },
@@ -965,15 +971,15 @@
       "code": "MN",
       "topTopic": "cuba",
       "category": "Law and Government",
-      "trendingScore": 100,
+      "trendingScore": 95,
       "topics": [
         {
           "name": "cuba",
-          "relevanceScore": 100,
+          "relevanceScore": 95,
           "category": "Law and Government",
-          "searchVolume": "100+",
-          "started": "1h ago",
-          "percentageIncrease": "500%"
+          "searchVolume": "500+",
+          "started": "8h ago",
+          "percentageIncrease": "400%"
         }
       ]
     },
@@ -1023,15 +1029,31 @@
           "relevanceScore": 100,
           "category": "Law and Government",
           "searchVolume": "500+",
-          "started": "8h ago",
-          "percentageIncrease": "700%"
+          "started": "16h ago",
+          "percentageIncrease": "600%"
+        },
+        {
+          "name": "cuba",
+          "relevanceScore": 95,
+          "category": "Law and Government",
+          "searchVolume": "500+",
+          "started": "2h ago",
+          "percentageIncrease": "400%"
+        },
+        {
+          "name": "playa",
+          "relevanceScore": 95,
+          "category": "Law and Government",
+          "searchVolume": "500+",
+          "started": "10h ago",
+          "percentageIncrease": "400%"
         },
         {
           "name": "refugiado",
           "relevanceScore": 95,
           "category": "Law and Government",
           "searchVolume": "100+",
-          "started": "14h ago",
+          "started": "21h ago",
           "percentageIncrease": "400%"
         }
       ]
@@ -1158,17 +1180,17 @@
     {
       "name": "Wisconsin",
       "code": "WI",
-      "topTopic": "subway",
+      "topTopic": "cuba",
       "category": "Law and Government",
-      "trendingScore": 90,
+      "trendingScore": 95,
       "topics": [
         {
-          "name": "subway",
-          "relevanceScore": 90,
+          "name": "cuba",
+          "relevanceScore": 95,
           "category": "Law and Government",
-          "searchVolume": "100+",
-          "started": "22h ago",
-          "percentageIncrease": "100%"
+          "searchVolume": "500+",
+          "started": "8h ago",
+          "percentageIncrease": "200%"
         }
       ]
     },
@@ -1252,7 +1274,7 @@
           "relevanceScore": 100,
           "category": "Law and Government",
           "searchVolume": "100+",
-          "started": "15h ago",
+          "started": "22h ago",
           "percentageIncrease": "1000%"
         },
         {
@@ -1260,7 +1282,7 @@
           "relevanceScore": 95,
           "category": "Law and Government",
           "searchVolume": "100+",
-          "started": "13h ago",
+          "started": "21h ago",
           "percentageIncrease": "200%"
         }
       ]
@@ -1294,7 +1316,7 @@
           "relevanceScore": 100,
           "category": "Law and Government",
           "searchVolume": "500+",
-          "started": "15h ago",
+          "started": "23h ago",
           "percentageIncrease": "1000%"
         }
       ]

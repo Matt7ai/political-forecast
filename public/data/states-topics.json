@@ -1,67 +1,43 @@
 {
-  "timestamp": "2026-12-26T18:43:12.026Z",
+  "timestamp": "2026-12-26T23:29:34.668Z",
   "states": [
     {
       "name": "California",
       "code": "CA",
-      "topTopic": "mexico",
+      "topTopic": "cuba",
       "category": "Law and Government",
       "trendingScore": 100,
       "topics": [
         {
-          "name": "mexico",
+          "name": "cuba",
           "relevanceScore": 100,
           "category": "Law and Government",
-          "searchVolume": "2K+",
-          "started": "22h ago",
-          "percentageIncrease": "600%"
+          "searchVolume": "10K+",
+          "started": "20h ago",
+          "percentageIncrease": "500%"
         },
         {
-          "name": "cuba",
-          "relevanceScore": 95,
+          "name": "impuesto",
+          "relevanceScore": 100,
           "category": "Law and Government",
-          "searchVolume": "10K+",
-          "started": "15h ago",
-          "percentageIncrease": "400%"
+          "searchVolume": "500+",
+          "started": "4h ago",
+          "percentageIncrease": "1000%"
         },
         {
           "name": "meghan markle christmas photo",
           "relevanceScore": 95,
           "category": "Law and Government",
           "searchVolume": "500+",
-          "started": "3h ago",
-          "percentageIncrease": "400%"
-        },
-        {
-          "name": "prince harry",
-          "relevanceScore": 95,
-          "category": "Law and Government",
-          "searchVolume": "100+",
-          "started": "21h ago",
+          "started": "7h ago",
           "percentageIncrease": "300%"
-        },
-        {
-          "name": "andrew tate",
-          "relevanceScore": 90,
-          "category": "Law and Government",
-          "searchVolume": "500+",
-          "started": "23h ago",
-          "percentageIncrease": "100%"
-        },
-        {
-          "name": "katie timmerman",
-          "relevanceScore": 90,
-          "category": "Law and Government",
-          "searchVolume": "100+",
-          "started": "1h ago",
-          "percentageIncrease": "100%"
         },
         {
           "name": "tax credit",
           "relevanceScore": 90,
           "category": "Law and Government",
           "searchVolume": "100+",
-          "started": "14h ago",
+          "started": "19h ago",
           "percentageIncrease": "100%"
         },
         {
@@ -69,7 +45,7 @@
           "relevanceScore": 90,
           "category": "Law and Government",
           "searchVolume": "100+",
-          "started": "15h ago",
+          "started": "20h ago",
           "percentageIncrease": "100%"
         }
       ]
@@ -77,25 +53,18 @@
     {
       "name": "Arizona",
       "code": "AZ",
-      "topTopic": "mexico",
+      "topTopic": "cuba",
       "category": "Law and Government",
-      "trendingScore": 100,
+      "trendingScore": 95,
       "topics": [
-        {
-          "name": "mexico",
-          "relevanceScore": 100,
-          "category": "Law and Government",
-          "searchVolume": "500+",
-          "started": "20h ago",
-          "percentageIncrease": "500%"
-        },
         {
           "name": "cuba",
           "relevanceScore": 95,
           "category": "Law and Government",
-          "searchVolume": "1K+",
-          "started": "14h ago",
-          "percentageIncrease": "300%"
+          "searchVolume": "2K+",
+          "started": "19h ago",
+          "trendBreakdown": "cuban",
+          "percentageIncrease": "400%"
         }
       ]
     },
@@ -110,25 +79,33 @@
           "name": "marisol vista apartments",
           "relevanceScore": 100,
           "category": "Law and Government",
-          "searchVolume": "1K+",
-          "started": "5h ago",
-          "trendBreakdown": "marisol",
+          "searchVolume": "2K+",
+          "started": "10h ago",
+          "trendBreakdown": "pete",
+          "percentageIncrease": "900%"
+        },
+        {
+          "name": "fianza",
+          "relevanceScore": 100,
+          "category": "Law and Government",
+          "searchVolume": "500+",
+          "started": "3h ago",
+          "percentageIncrease": "600%"
+        },
+        {
+          "name": "miami",
+          "relevanceScore": 100,
+          "category": "Law and Government",
+          "searchVolume": "2K+",
+          "started": "13h ago",
           "percentageIncrease": "1000%"
         },
         {
           "name": "meghan markle christmas photo",
           "relevanceScore": 100,
           "category": "Law and Government",
-          "searchVolume": "500+",
-          "started": "4h ago",
-          "percentageIncrease": "900%"
-        },
-        {
-          "name": "aeropuerto internacional de miami",
-          "relevanceScore": 100,
-          "category": "Law and Government",
           "searchVolume": "1K+",
-          "started": "14h ago",
+          "started": "9h ago",
           "percentageIncrease": "800%"
         },
         {
@@ -136,14 +113,6 @@
           "relevanceScore": 100,
           "category": "Law and Government",
           "searchVolume": "1K+",
-          "started": "18h ago",
-          "percentageIncrease": "900%"
-        },
-        {
-          "name": "josh jacobs",
-          "relevanceScore": 100,
-          "category": "Law and Government",
-          "searchVolume": "500+",
           "started": "23h ago",
           "percentageIncrease": "900%"
         },
@@ -152,39 +121,24 @@
           "relevanceScore": 100,
           "category": "Law and Government",
           "searchVolume": "100+",
-          "started": "14h ago",
+          "started": "19h ago",
           "percentageIncrease": "800%"
         },
         {
-          "name": "epstein files law dispute",
-          "relevanceScore": 100,
-          "category": "Law and Government",
-          "searchVolume": "100+",
-          "started": "20h ago",
-          "percentageIncrease": "600%"
-        },
-        {
-          "name": "cuba",
+          "name": "avión",
           "relevanceScore": 95,
           "category": "Law and Government",
-          "searchVolume": "10K+",
-          "started": "14h ago",
+          "searchVolume": "1K+",
+          "started": "10 minutes ago",
+          "trendBreakdown": "aeropuerto",
           "percentageIncrease": "300%"
-        },
-        {
-          "name": "meg ryan",
-          "relevanceScore": 95,
-          "category": "Law and Government",
-          "searchVolume": "100+",
-          "started": "19h ago",
-          "percentageIncrease": "200%"
         },
         {
           "name": "movie times",
           "relevanceScore": 90,
           "category": "Law and Government",
           "searchVolume": "100+",
-          "started": "9h ago",
+          "started": "14h ago",
           "percentageIncrease": "100%"
         }
       ]
@@ -201,7 +155,7 @@
           "relevanceScore": 100,
           "category": "Law and Government",
           "searchVolume": "2K+",
-          "started": "15h ago",
+          "started": "20h ago",
           "percentageIncrease": "500%"
         },
         {
@@ -209,23 +163,15 @@
           "relevanceScore": 95,
           "category": "Law and Government",
           "searchVolume": "100+",
-          "started": "5h ago",
+          "started": "10h ago",
           "percentageIncrease": "400%"
-        },
-        {
-          "name": "buc",
-          "relevanceScore": 95,
-          "category": "Law and Government",
-          "searchVolume": "100+",
-          "started": "23h ago",
-          "percentageIncrease": "300%"
         },
         {
           "name": "movie times",
           "relevanceScore": 85,
           "category": "Law and Government",
           "searchVolume": "100+",
-          "started": "9h ago",
+          "started": "14h ago",
           "percentageIncrease": "75%"
         }
       ]
@@ -241,9 +187,8 @@
           "name": "cuba",
           "relevanceScore": 100,
           "category": "Law and Government",
-          "searchVolume": "2K+",
-          "started": "15h ago",
-          "trendBreakdown": "news",
+          "searchVolume": "5K+",
+          "started": "20h ago",
           "percentageIncrease": "600%"
         },
         {
@@ -251,7 +196,7 @@
           "relevanceScore": 100,
           "category": "Law and Government",
           "searchVolume": "100+",
-          "started": "2h ago",
+          "started": "7h ago",
           "percentageIncrease": "600%"
         }
       ]
@@ -261,15 +206,15 @@
       "code": "IN",
       "topTopic": "cuba",
       "category": "Law and Government",
-      "trendingScore": 95,
+      "trendingScore": 100,
       "topics": [
         {
           "name": "cuba",
-          "relevanceScore": 95,
+          "relevanceScore": 100,
           "category": "Law and Government",
           "searchVolume": "1K+",
-          "started": "15h ago",
-          "percentageIncrease": "400%"
+          "started": "20h ago",
+          "percentageIncrease": "500%"
         }
       ]
     },
@@ -278,15 +223,15 @@
       "code": "MD",
       "topTopic": "cuba",
       "category": "Law and Government",
-      "trendingScore": 95,
+      "trendingScore": 100,
       "topics": [
         {
           "name": "cuba",
-          "relevanceScore": 95,
+          "relevanceScore": 100,
           "category": "Law and Government",
-          "searchVolume": "1K+",
-          "started": "16h ago",
-          "percentageIncrease": "400%"
+          "searchVolume": "2K+",
+          "started": "20h ago",
+          "percentageIncrease": "500%"
         }
       ]
     },
@@ -302,16 +247,9 @@
           "relevanceScore": 100,
           "category": "Law and Government",
           "searchVolume": "2K+",
-          "started": "15h ago",
-          "percentageIncrease": "600%"
-        },
-        {
-          "name": "iran news",
-          "relevanceScore": 95,
-          "category": "Law and Government",
-          "searchVolume": "100+",
-          "started": "19h ago",
-          "percentageIncrease": "400%"
+          "started": "20h ago",
+          "trendBreakdown": "cuban",
+          "percentageIncrease": "700%"
         }
       ]
     },
@@ -327,16 +265,8 @@
           "relevanceScore": 100,
           "category": "Law and Government",
           "searchVolume": "2K+",
-          "started": "16h ago",
-          "percentageIncrease": "500%"
-        },
-        {
-          "name": "russian cruise missiles",
-          "relevanceScore": 100,
-          "category": "Law and Government",
-          "searchVolume": "100+",
-          "started": "24h ago",
-          "percentageIncrease": "800%"
+          "started": "20h ago",
+          "percentageIncrease": "600%"
         }
       ]
     },
@@ -352,8 +282,8 @@
           "relevanceScore": 100,
           "category": "Law and Government",
           "searchVolume": "1K+",
-          "started": "14h ago",
-          "percentageIncrease": "500%"
+          "started": "19h ago",
+          "percentageIncrease": "600%"
         }
       ]
     },
@@ -362,15 +292,16 @@
       "code": "NJ",
       "topTopic": "cuba",
       "category": "Law and Government",
-      "trendingScore": 95,
+      "trendingScore": 100,
       "topics": [
         {
           "name": "cuba",
-          "relevanceScore": 95,
+          "relevanceScore": 100,
           "category": "Law and Government",
-          "searchVolume": "2K+",
-          "started": "15h ago",
-          "percentageIncrease": "400%"
+          "searchVolume": "5K+",
+          "started": "20h ago",
+          "trendBreakdown": "cuban",
+          "percentageIncrease": "500%"
         }
       ]
     },
@@ -379,79 +310,79 @@
       "code": "NC",
       "topTopic": "cuba",
       "category": "Law and Government",
-      "trendingScore": 95,
+      "trendingScore": 100,
       "topics": [
         {
           "name": "cuba",
-          "relevanceScore": 95,
+          "relevanceScore": 100,
           "category": "Law and Government",
           "searchVolume": "2K+",
-          "started": "15h ago",
-          "percentageIncrease": "400%"
+          "started": "20h ago",
+          "percentageIncrease": "500%"
         },
         {
           "name": "meghan markle christmas photo",
-          "relevanceScore": 95,
+          "relevanceScore": 100,
           "category": "Law and Government",
           "searchVolume": "100+",
-          "started": "3h ago",
-          "percentageIncrease": "400%"
+          "started": "8h ago",
+          "percentageIncrease": "500%"
         }
       ]
     },
     {
       "name": "New York",
       "code": "NY",
-      "topTopic": "meghan markle christmas photo",
+      "topTopic": "deportation",
       "category": "Law and Government",
       "trendingScore": 100,
       "topics": [
+        {
+          "name": "deportation",
+          "relevanceScore": 100,
+          "category": "Law and Government",
+          "searchVolume": "100+",
+          "started": "20 minutes ago",
+          "percentageIncrease": "500%"
+        },
+        {
+          "name": "impuesto",
+          "relevanceScore": 100,
+          "category": "Law and Government",
+          "searchVolume": "500+",
+          "started": "5h ago",
+          "percentageIncrease": "1000%"
+        },
         {
           "name": "meghan markle christmas photo",
           "relevanceScore": 100,
           "category": "Law and Government",
           "searchVolume": "500+",
-          "started": "4h ago",
+          "started": "9h ago",
           "percentageIncrease": "500%"
-        },
-        {
-          "name": "prince harry",
-          "relevanceScore": 100,
-          "category": "Law and Government",
-          "searchVolume": "100+",
-          "started": "21h ago",
-          "percentageIncrease": "500%"
-        },
-        {
-          "name": "josh jacobs",
-          "relevanceScore": 100,
-          "category": "Law and Government",
-          "searchVolume": "100+",
-          "started": "21h ago",
-          "percentageIncrease": "1000%"
         },
         {
           "name": "cuba",
           "relevanceScore": 95,
           "category": "Law and Government",
-          "searchVolume": "5K+",
-          "started": "16h ago",
+          "searchVolume": "10K+",
+          "started": "21h ago",
           "percentageIncrease": "400%"
         },
         {
-          "name": "미국",
+          "name": "artificial intelligence",
           "relevanceScore": 95,
           "category": "Law and Government",
-          "searchVolume": "500+",
-          "started": "21h ago",
-          "percentageIncrease": "300%"
+          "searchVolume": "100+",
+          "started": "5h ago",
+          "percentageIncrease": "200%"
         },
         {
           "name": "meg ryan",
           "relevanceScore": 95,
           "category": "Law and Government",
           "searchVolume": "100+",
-          "started": "18h ago",
+          "started": "23h ago",
           "percentageIncrease": "200%"
         }
       ]
@@ -468,32 +399,24 @@
           "relevanceScore": 100,
           "category": "Law and Government",
           "searchVolume": "2K+",
-          "started": "15h ago",
-          "trendBreakdown": "itnews",
-          "percentageIncrease": "500%"
+          "started": "20h ago",
+          "trendBreakdown": "cuban",
+          "percentageIncrease": "600%"
         },
         {
           "name": "meghan markle christmas photo",
           "relevanceScore": 100,
           "category": "Law and Government",
           "searchVolume": "100+",
-          "started": "3h ago",
+          "started": "7h ago",
           "percentageIncrease": "600%"
-        },
-        {
-          "name": "police officer",
-          "relevanceScore": 90,
-          "category": "Law and Government",
-          "searchVolume": "500+",
-          "started": "20h ago",
-          "percentageIncrease": "100%"
         },
         {
           "name": "movie times",
           "relevanceScore": 90,
           "category": "Law and Government",
           "searchVolume": "100+",
-          "started": "8h ago",
+          "started": "13h ago",
           "percentageIncrease": "100%"
         }
       ]
@@ -503,16 +426,16 @@
       "code": "OR",
       "topTopic": "cuba",
       "category": "Law and Government",
-      "trendingScore": 95,
+      "trendingScore": 100,
       "topics": [
         {
           "name": "cuba",
-          "relevanceScore": 95,
+          "relevanceScore": 100,
           "category": "Law and Government",
-          "searchVolume": "500+",
-          "started": "14h ago",
-          "trendBreakdown": "news",
-          "percentageIncrease": "400%"
+          "searchVolume": "1K+",
+          "started": "18h ago",
+          "trendBreakdown": "itnews",
+          "percentageIncrease": "500%"
         }
       ]
     },
@@ -527,17 +450,16 @@
           "name": "cuba",
           "relevanceScore": 100,
           "category": "Law and Government",
-          "searchVolume": "2K+",
-          "started": "15h ago",
-          "trendBreakdown": "cuban",
-          "percentageIncrease": "500%"
+          "searchVolume": "5K+",
+          "started": "20h ago",
+          "percentageIncrease": "600%"
         },
         {
           "name": "meghan markle christmas photo",
           "relevanceScore": 100,
           "category": "Law and Government",
           "searchVolume": "100+",
-          "started": "3h ago",
+          "started": "8h ago",
           "percentageIncrease": "600%"
         },
         {
@@ -545,7 +467,7 @@
           "relevanceScore": 95,
           "category": "Law and Government",
           "searchVolume": "100+",
-          "started": "6h ago",
+          "started": "11h ago",
           "percentageIncrease": "400%"
         },
         {
@@ -553,7 +475,7 @@
           "relevanceScore": 95,
           "category": "Law and Government",
           "searchVolume": "100+",
-          "started": "15h ago",
+          "started": "19h ago",
           "percentageIncrease": "200%"
         },
         {
@@ -561,7 +483,7 @@
           "relevanceScore": 95,
           "category": "Law and Government",
           "searchVolume": "100+",
-          "started": "15h ago",
+          "started": "20h ago",
           "percentageIncrease": "300%"
         },
         {
@@ -569,7 +491,7 @@
           "relevanceScore": 90,
           "category": "Law and Government",
           "searchVolume": "100+",
-          "started": "9h ago",
+          "started": "13h ago",
           "percentageIncrease": "100%"
         }
       ]
@@ -586,9 +508,9 @@
           "relevanceScore": 100,
           "category": "Law and Government",
           "searchVolume": "1K+",
-          "started": "15h ago",
+          "started": "20h ago",
           "trendBreakdown": "news",
-          "percentageIncrease": "500%"
+          "percentageIncrease": "600%"
         }
       ]
     },
@@ -597,80 +519,63 @@
       "code": "TN",
       "topTopic": "cuba",
       "category": "Law and Government",
-      "trendingScore": 95,
+      "trendingScore": 100,
       "topics": [
         {
           "name": "cuba",
-          "relevanceScore": 95,
+          "relevanceScore": 100,
           "category": "Law and Government",
-          "searchVolume": "1K+",
-          "started": "15h ago",
-          "percentageIncrease": "400%"
+          "searchVolume": "2K+",
+          "started": "19h ago",
+          "percentageIncrease": "500%"
         }
       ]
     },
     {
       "name": "Texas",
       "code": "TX",
-      "topTopic": "mexico",
+      "topTopic": "impuesto",
       "category": "Law and Government",
       "trendingScore": 100,
       "topics": [
         {
-          "name": "mexico",
+          "name": "impuesto",
           "relevanceScore": 100,
           "category": "Law and Government",
-          "searchVolume": "2K+",
-          "started": "22h ago",
-          "percentageIncrease": "600%"
+          "searchVolume": "1K+",
+          "started": "5h ago",
+          "percentageIncrease": "1000%"
         },
         {
           "name": "cuba",
           "relevanceScore": 95,
           "category": "Law and Government",
-          "searchVolume": "5K+",
-          "started": "15h ago",
-          "trendBreakdown": "navy",
-          "percentageIncrease": "300%"
+          "searchVolume": "10K+",
+          "started": "20h ago",
+          "percentageIncrease": "400%"
         },
         {
-          "name": "lawsuit",
+          "name": "deportation",
           "relevanceScore": 95,
           "category": "Law and Government",
-          "searchVolume": "2K+",
-          "started": "15h ago",
-          "percentageIncrease": "400%"
+          "searchVolume": "100+",
+          "started": "20 minutes ago",
+          "percentageIncrease": "300%"
         },
         {
           "name": "meghan markle christmas photo",
           "relevanceScore": 95,
           "category": "Law and Government",
           "searchVolume": "500+",
-          "started": "4h ago",
+          "started": "8h ago",
           "percentageIncrease": "400%"
-        },
-        {
-          "name": "미국",
-          "relevanceScore": 95,
-          "category": "Law and Government",
-          "searchVolume": "100+",
-          "started": "20h ago",
-          "percentageIncrease": "200%"
-        },
-        {
-          "name": "epstein files law dispute",
-          "relevanceScore": 95,
-          "category": "Law and Government",
-          "searchVolume": "100+",
-          "started": "20h ago",
-          "percentageIncrease": "200%"
         },
         {
           "name": "artificial intelligence",
           "relevanceScore": 90,
           "category": "Law and Government",
           "searchVolume": "100+",
-          "started": "1h ago",
+          "started": "5h ago",
           "percentageIncrease": "100%"
         }
       ]
@@ -687,16 +592,16 @@
           "relevanceScore": 100,
           "category": "Law and Government",
           "searchVolume": "2K+",
-          "started": "16h ago",
+          "started": "20h ago",
           "percentageIncrease": "600%"
         },
         {
-          "name": "virginia state police",
-          "relevanceScore": 100,
+          "name": "state police",
+          "relevanceScore": 95,
           "category": "Law and Government",
-          "searchVolume": "500+",
-          "started": "19h ago",
-          "percentageIncrease": "600%"
+          "searchVolume": "100+",
+          "started": "12h ago",
+          "percentageIncrease": "200%"
         }
       ]
     },
@@ -712,7 +617,8 @@
           "relevanceScore": 100,
           "category": "Law and Government",
           "searchVolume": "2K+",
-          "started": "16h ago",
+          "started": "21h ago",
+          "trendBreakdown": "cuban",
           "percentageIncrease": "500%"
         },
         {
@@ -720,8 +626,16 @@
           "relevanceScore": 100,
           "category": "Law and Government",
           "searchVolume": "100+",
-          "started": "3h ago",
+          "started": "8h ago",
           "percentageIncrease": "500%"
+        },
+        {
+          "name": "impuesto",
+          "relevanceScore": 100,
+          "category": "Law and Government",
+          "searchVolume": "100+",
+          "started": "4h ago",
+          "percentageIncrease": "600%"
         }
       ]
     },
@@ -736,9 +650,9 @@
           "name": "cuba",
           "relevanceScore": 95,
           "category": "Law and Government",
-          "searchVolume": "100+",
-          "started": "7h ago",
-          "percentageIncrease": "200%"
+          "searchVolume": "500+",
+          "started": "18h ago",
+          "percentageIncrease": "300%"
         }
       ]
     },
@@ -770,9 +684,10 @@
           "name": "cuba",
           "relevanceScore": 100,
           "category": "Law and Government",
-          "searchVolume": "1K+",
-          "started": "15h ago",
-          "percentageIncrease": "500%"
+          "searchVolume": "2K+",
+          "started": "20h ago",
+          "trendBreakdown": "breaking",
+          "percentageIncrease": "600%"
         }
       ]
     },
@@ -787,9 +702,8 @@
           "name": "cuba",
           "relevanceScore": 95,
           "category": "Law and Government",
-          "searchVolume": "500+",
-          "started": "13h ago",
-          "trendBreakdown": "news",
+          "searchVolume": "1K+",
+          "started": "18h ago",
           "percentageIncrease": "300%"
         }
       ]
@@ -823,7 +737,7 @@
           "relevanceScore": 100,
           "category": "Law and Government",
           "searchVolume": "500+",
-          "started": "4h ago",
+          "started": "8h ago",
           "percentageIncrease": "900%"
         }
       ]
@@ -833,15 +747,15 @@
       "code": "CO",
       "topTopic": "cuba",
       "category": "Law and Government",
-      "trendingScore": 95,
+      "trendingScore": 100,
       "topics": [
         {
           "name": "cuba",
-          "relevanceScore": 95,
+          "relevanceScore": 100,
           "category": "Law and Government",
-          "searchVolume": "1K+",
-          "started": "14h ago",
-          "percentageIncrease": "400%"
+          "searchVolume": "2K+",
+          "started": "19h ago",
+          "percentageIncrease": "500%"
         }
       ]
     },
@@ -856,9 +770,9 @@
           "name": "cuba",
           "relevanceScore": 100,
           "category": "Law and Government",
-          "searchVolume": "1K+",
-          "started": "14h ago",
-          "percentageIncrease": "500%"
+          "searchVolume": "2K+",
+          "started": "19h ago",
+          "percentageIncrease": "600%"
         }
       ]
     },
@@ -899,40 +813,56 @@
     {
       "name": "Puerto Rico",
       "code": "PR",
-      "topTopic": "impuesto",
+      "topTopic": "manny manuel",
       "category": "Law and Government",
       "trendingScore": 100,
       "topics": [
         {
-          "name": "impuesto",
+          "name": "manny manuel",
           "relevanceScore": 100,
           "category": "Law and Government",
-          "searchVolume": "500+",
-          "started": "1h ago",
+          "searchVolume": "2K+",
+          "started": "4h ago",
           "percentageIncrease": "1000%"
+        },
+        {
+          "name": "noticentro",
+          "relevanceScore": 100,
+          "category": "Law and Government",
+          "searchVolume": "100+",
+          "started": "10 minutes ago",
+          "percentageIncrease": "500%"
         },
         {
           "name": "buque de guerra",
           "relevanceScore": 100,
           "category": "Law and Government",
           "searchVolume": "500+",
-          "started": "3h ago",
+          "started": "8h ago",
+          "percentageIncrease": "800%"
+        },
+        {
+          "name": "impuesto",
+          "relevanceScore": 100,
+          "category": "Law and Government",
+          "searchVolume": "500+",
+          "started": "5h ago",
           "percentageIncrease": "1000%"
         },
         {
-          "name": "fianza",
+          "name": "miami",
           "relevanceScore": 100,
           "category": "Law and Government",
-          "searchVolume": "1K+",
-          "started": "22h ago",
-          "percentageIncrease": "500%"
+          "searchVolume": "500+",
+          "started": "10h ago",
+          "percentageIncrease": "1000%"
         },
         {
           "name": "cuba",
           "relevanceScore": 95,
           "category": "Law and Government",
           "searchVolume": "2K+",
-          "started": "8h ago",
+          "started": "13h ago",
           "percentageIncrease": "400%"
         }
       ]
@@ -1000,7 +930,7 @@
           "relevanceScore": 95,
           "category": "Law and Government",
           "searchVolume": "100+",
-          "started": "6h ago",
+          "started": "11h ago",
           "percentageIncrease": "200%"
         }
       ]
@@ -1068,8 +998,8 @@
           "relevanceScore": 95,
           "category": "Law and Government",
           "searchVolume": "1K+",
-          "started": "15h ago",
-          "percentageIncrease": "300%"
+          "started": "19h ago",
+          "percentageIncrease": "400%"
         }
       ]
     },
@@ -1101,8 +1031,8 @@
           "name": "cuba",
           "relevanceScore": 95,
           "category": "Law and Government",
-          "searchVolume": "500+",
-          "started": "13h ago",
+          "searchVolume": "1K+",
+          "started": "18h ago",
           "percentageIncrease": "400%"
         }
       ]
@@ -1110,17 +1040,17 @@
     {
       "name": "Utah",
       "code": "UT",
-      "topTopic": "merry christmas",
+      "topTopic": "cuba",
       "category": "Law and Government",
       "trendingScore": 95,
       "topics": [
         {
-          "name": "merry christmas",
+          "name": "cuba",
           "relevanceScore": 95,
           "category": "Law and Government",
-          "searchVolume": "100+",
-          "started": "9h ago",
-          "percentageIncrease": "300%"
+          "searchVolume": "500+",
+          "started": "17h ago",
+          "percentageIncrease": "400%"
         }
       ]
     },
@@ -1135,8 +1065,8 @@
           "name": "cuba",
           "relevanceScore": 100,
           "category": "Law and Government",
-          "searchVolume": "500+",
-          "started": "14h ago",
+          "searchVolume": "1K+",
+          "started": "19h ago",
           "percentageIncrease": "500%"
         }
       ]
@@ -1152,17 +1082,16 @@
           "name": "cuba",
           "relevanceScore": 95,
           "category": "Law and Government",
-          "searchVolume": "500+",
-          "started": "14h ago",
-          "trendBreakdown": "news",
-          "percentageIncrease": "300%"
+          "searchVolume": "1K+",
+          "started": "18h ago",
+          "percentageIncrease": "400%"
         },
         {
           "name": "movie times",
           "relevanceScore": 90,
           "category": "Law and Government",
           "searchVolume": "100+",
-          "started": "9h ago",
+          "started": "14h ago",
           "percentageIncrease": "100%"
         }
       ]
@@ -1196,7 +1125,7 @@
           "relevanceScore": 95,
           "category": "Law and Government",
           "searchVolume": "500+",
-          "started": "13h ago",
+          "started": "18h ago",
           "percentageIncrease": "300%"
         }
       ]
@@ -1272,17 +1201,17 @@
     {
       "name": "Wyoming",
       "code": "WY",
-      "topTopic": "cowboy state daily",
+      "topTopic": "shooting",
       "category": "Law and Government",
       "trendingScore": 100,
       "topics": [
         {
-          "name": "cowboy state daily",
+          "name": "shooting",
           "relevanceScore": 100,
           "category": "Law and Government",
           "searchVolume": "500+",
-          "started": "18h ago",
-          "percentageIncrease": "700%"
+          "started": "6h ago",
+          "percentageIncrease": "1000%"
         }
       ]
     }

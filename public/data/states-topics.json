@@ -1,44 +1,28 @@
 {
-  "timestamp": "2026-12-27T04:47:38.158Z",
+  "timestamp": "2026-12-27T12:51:00.684Z",
   "states": [
     {
       "name": "California",
       "code": "CA",
-      "topTopic": "cuba news",
+      "topTopic": "impuesto",
       "category": "Law and Government",
       "trendingScore": 100,
       "topics": [
-        {
-          "name": "cuba news",
-          "relevanceScore": 100,
-          "category": "Law and Government",
-          "searchVolume": "5K+",
-          "started": "23h ago",
-          "trendBreakdown": "cuba",
-          "percentageIncrease": "500%"
-        },
         {
           "name": "impuesto",
           "relevanceScore": 100,
           "category": "Law and Government",
           "searchVolume": "500+",
-          "started": "10h ago",
+          "started": "18h ago",
           "percentageIncrease": "1000%"
-        },
-        {
-          "name": "deportation",
-          "relevanceScore": 95,
-          "category": "Law and Government",
-          "searchVolume": "1K+",
-          "started": "6h ago",
-          "percentageIncrease": "300%"
         },
         {
           "name": "american dream mall",
           "relevanceScore": 95,
           "category": "Law and Government",
-          "searchVolume": "500+",
-          "started": "2h ago",
+          "searchVolume": "2K+",
+          "started": "10h ago",
+          "trendBreakdown": "american",
           "percentageIncrease": "400%"
         },
         {
@@ -46,8 +30,17 @@
           "relevanceScore": 95,
           "category": "Law and Government",
           "searchVolume": "500+",
-          "started": "13h ago",
+          "started": "21h ago",
           "percentageIncrease": "300%"
+        },
+        {
+          "name": "cuba invasion",
+          "relevanceScore": 90,
+          "category": "Law and Government",
+          "searchVolume": "2K+",
+          "started": "19h ago",
+          "trendBreakdown": "cuba",
+          "percentageIncrease": "100%"
         }
       ]
     },
@@ -72,25 +65,16 @@
     {
       "name": "Florida",
       "code": "FL",
-      "topTopic": "cuba invasion",
+      "topTopic": "american dream mall",
       "category": "Law and Government",
       "trendingScore": 100,
       "topics": [
         {
-          "name": "cuba invasion",
-          "relevanceScore": 100,
-          "category": "Law and Government",
-          "searchVolume": "5K+",
-          "started": "22h ago",
-          "trendBreakdown": "itmichael",
-          "percentageIncrease": "500%"
-        },
-        {
           "name": "american dream mall",
           "relevanceScore": 100,
           "category": "Law and Government",
-          "searchVolume": "1K+",
-          "started": "3h ago",
+          "searchVolume": "2K+",
+          "started": "11h ago",
           "trendBreakdown": "american",
           "percentageIncrease": "1000%"
         },
@@ -99,24 +83,16 @@
           "relevanceScore": 100,
           "category": "Law and Government",
           "searchVolume": "2K+",
-          "started": "15h ago",
+          "started": "23h ago",
           "trendBreakdown": "pete",
-          "percentageIncrease": "700%"
-        },
-        {
-          "name": "miami",
-          "relevanceScore": 100,
-          "category": "Law and Government",
-          "searchVolume": "2K+",
-          "started": "18h ago",
-          "percentageIncrease": "1000%"
+          "percentageIncrease": "600%"
         },
         {
           "name": "fianza",
           "relevanceScore": 100,
           "category": "Law and Government",
           "searchVolume": "500+",
-          "started": "8h ago",
+          "started": "16h ago",
           "percentageIncrease": "500%"
         },
         {
@@ -124,65 +100,49 @@
           "relevanceScore": 100,
           "category": "Law and Government",
           "searchVolume": "1K+",
-          "started": "14h ago",
+          "started": "22h ago",
           "percentageIncrease": "800%"
+        },
+        {
+          "name": "trump cuba",
+          "relevanceScore": 95,
+          "category": "Law and Government",
+          "searchVolume": "2K+",
+          "started": "12h ago",
+          "trendBreakdown": "itflight",
+          "percentageIncrease": "200%"
         },
         {
           "name": "avión",
           "relevanceScore": 95,
           "category": "Law and Government",
           "searchVolume": "500+",
-          "started": "5h ago",
+          "started": "13h ago",
           "percentageIncrease": "400%"
-        },
-        {
-          "name": "cordova mall",
-          "relevanceScore": 95,
-          "category": "Law and Government",
-          "searchVolume": "100+",
-          "started": "1h ago",
-          "percentageIncrease": "300%"
-        },
-        {
-          "name": "deportation",
-          "relevanceScore": 95,
-          "category": "Law and Government",
-          "searchVolume": "500+",
-          "started": "6h ago",
-          "percentageIncrease": "400%"
-        },
-        {
-          "name": "movie times",
-          "relevanceScore": 90,
-          "category": "Law and Government",
-          "searchVolume": "100+",
-          "started": "19h ago",
-          "percentageIncrease": "100%"
         }
       ]
     },
     {
       "name": "Georgia",
       "code": "GA",
-      "topTopic": "daycare",
+      "topTopic": "cuban military",
       "category": "Law and Government",
       "trendingScore": 100,
       "topics": [
         {
-          "name": "daycare",
+          "name": "cuban military",
           "relevanceScore": 100,
           "category": "Law and Government",
-          "searchVolume": "500+",
-          "started": "3h ago",
-          "percentageIncrease": "1000%"
+          "searchVolume": "100+",
+          "started": "16h ago",
+          "percentageIncrease": "900%"
         },
         {
-          "name": "cuba news",
+          "name": "american dream mall",
           "relevanceScore": 95,
           "category": "Law and Government",
-          "searchVolume": "1K+",
-          "started": "16h ago",
-          "trendBreakdown": "cuban",
+          "searchVolume": "100+",
+          "started": "5h ago",
           "percentageIncrease": "300%"
         },
         {
@@ -190,7 +150,8 @@
           "relevanceScore": 95,
           "category": "Law and Government",
           "searchVolume": "500+",
-          "started": "5h ago",
+          "started": "13h ago",
+          "trendBreakdown": "augusta",
           "percentageIncrease": "400%"
         },
         {
@@ -198,7 +159,7 @@
           "relevanceScore": 95,
           "category": "Law and Government",
           "searchVolume": "100+",
-          "started": "15h ago",
+          "started": "23h ago",
           "percentageIncrease": "400%"
         }
       ]
@@ -215,15 +176,15 @@
           "relevanceScore": 100,
           "category": "Law and Government",
           "searchVolume": "100+",
-          "started": "12h ago",
+          "started": "20h ago",
           "percentageIncrease": "600%"
         },
         {
           "name": "cuba news",
           "relevanceScore": 95,
           "category": "Law and Government",
-          "searchVolume": "500+",
-          "started": "9h ago",
+          "searchVolume": "1K+",
+          "started": "17h ago",
           "trendBreakdown": "cuba",
           "percentageIncrease": "300%"
         }
@@ -232,68 +193,69 @@
     {
       "name": "Indiana",
       "code": "IN",
-      "topTopic": "cuba",
+      "topTopic": "fox news",
       "category": "Law and Government",
-      "trendingScore": 100,
+      "trendingScore": 85,
       "topics": [
         {
-          "name": "cuba",
-          "relevanceScore": 100,
+          "name": "fox news",
+          "relevanceScore": 85,
           "category": "Law and Government",
-          "searchVolume": "1K+",
-          "started": "20h ago",
-          "percentageIncrease": "500%"
+          "searchVolume": "100+",
+          "started": "1h ago",
+          "percentageIncrease": "75%"
         }
       ]
     },
     {
       "name": "Maryland",
       "code": "MD",
-      "topTopic": "cuba",
+      "topTopic": "american dream mall",
       "category": "Law and Government",
-      "trendingScore": 100,
+      "trendingScore": 95,
       "topics": [
         {
-          "name": "cuba",
-          "relevanceScore": 100,
+          "name": "american dream mall",
+          "relevanceScore": 95,
           "category": "Law and Government",
-          "searchVolume": "2K+",
-          "started": "20h ago",
-          "percentageIncrease": "500%"
+          "searchVolume": "500+",
+          "started": "10h ago",
+          "trendBreakdown": "american",
+          "percentageIncrease": "300%"
         }
       ]
     },
     {
       "name": "Michigan",
       "code": "MI",
-      "topTopic": "cuba",
+      "topTopic": "stabbing",
       "category": "Law and Government",
       "trendingScore": 100,
       "topics": [
         {
-          "name": "cuba",
+          "name": "stabbing",
           "relevanceScore": 100,
           "category": "Law and Government",
-          "searchVolume": "2K+",
-          "started": "20h ago",
-          "trendBreakdown": "cuban",
-          "percentageIncrease": "700%"
+          "searchVolume": "100+",
+          "started": "30 minutes ago",
+          "percentageIncrease": "1000%"
         }
       ]
     },
     {
       "name": "Massachusetts",
       "code": "MA",
-      "topTopic": "cuba",
+      "topTopic": "american dream mall",
       "category": "Law and Government",
       "trendingScore": 100,
       "topics": [
         {
-          "name": "cuba",
+          "name": "american dream mall",
           "relevanceScore": 100,
           "category": "Law and Government",
-          "searchVolume": "2K+",
-          "started": "20h ago",
+          "searchVolume": "1K+",
+          "started": "10h ago",
+          "trendBreakdown": "american",
           "percentageIncrease": "600%"
         }
       ]
@@ -318,35 +280,27 @@
     {
       "name": "New Jersey",
       "code": "NJ",
-      "topTopic": "american dream mall",
+      "topTopic": "american dream mall shooting",
       "category": "Law and Government",
       "trendingScore": 100,
       "topics": [
         {
-          "name": "american dream mall",
+          "name": "american dream mall shooting",
           "relevanceScore": 100,
           "category": "Law and Government",
           "searchVolume": "50K+",
-          "started": "4h ago",
+          "started": "12h ago",
           "trendBreakdown": "american",
           "percentageIncrease": "1000%"
         },
         {
-          "name": "cuba news",
-          "relevanceScore": 95,
-          "category": "Law and Government",
-          "searchVolume": "500+",
-          "started": "16h ago",
-          "trendBreakdown": "cuban",
-          "percentageIncrease": "400%"
-        },
-        {
-          "name": "deportation",
-          "relevanceScore": 95,
+          "name": "news",
+          "relevanceScore": 90,
           "category": "Law and Government",
           "searchVolume": "100+",
-          "started": "5h ago",
-          "percentageIncrease": "400%"
+          "started": "1h ago",
+          "trendBreakdown": "cuban",
+          "percentageIncrease": "100%"
         }
       ]
     },
@@ -362,17 +316,8 @@
           "relevanceScore": 100,
           "category": "Law and Government",
           "searchVolume": "100+",
-          "started": "13h ago",
+          "started": "21h ago",
           "percentageIncrease": "500%"
-        },
-        {
-          "name": "cuba news",
-          "relevanceScore": 95,
-          "category": "Law and Government",
-          "searchVolume": "1K+",
-          "started": "17h ago",
-          "trendBreakdown": "cuba",
-          "percentageIncrease": "400%"
         }
       ]
     },
@@ -387,8 +332,8 @@
           "name": "american dream mall shooting",
           "relevanceScore": 100,
           "category": "Law and Government",
-          "searchVolume": "5K+",
-          "started": "3h ago",
+          "searchVolume": "10K+",
+          "started": "11h ago",
           "trendBreakdown": "american",
           "percentageIncrease": "1000%"
         },
@@ -397,7 +342,7 @@
           "relevanceScore": 100,
           "category": "Law and Government",
           "searchVolume": "1K+",
-          "started": "10h ago",
+          "started": "18h ago",
           "percentageIncrease": "600%"
         },
         {
@@ -405,24 +350,24 @@
           "relevanceScore": 100,
           "category": "Law and Government",
           "searchVolume": "500+",
-          "started": "14h ago",
+          "started": "22h ago",
           "percentageIncrease": "500%"
         },
         {
-          "name": "cuba news",
+          "name": "trump cuba",
           "relevanceScore": 95,
           "category": "Law and Government",
-          "searchVolume": "2K+",
-          "started": "23h ago",
+          "searchVolume": "1K+",
+          "started": "8h ago",
           "trendBreakdown": "cuba",
-          "percentageIncrease": "400%"
+          "percentageIncrease": "200%"
         },
         {
           "name": "artificial intelligence",
           "relevanceScore": 95,
           "category": "Law and Government",
           "searchVolume": "100+",
-          "started": "11h ago",
+          "started": "19h ago",
           "percentageIncrease": "200%"
         }
       ]
@@ -430,42 +375,33 @@
     {
       "name": "Ohio",
       "code": "OH",
-      "topTopic": "polaris mall",
+      "topTopic": "polaris mall shooting",
       "category": "Law and Government",
       "trendingScore": 100,
       "topics": [
         {
-          "name": "polaris mall",
+          "name": "polaris mall shooting",
           "relevanceScore": 100,
           "category": "Law and Government",
           "searchVolume": "5K+",
-          "started": "4h ago",
+          "started": "12h ago",
           "trendBreakdown": "polaris",
-          "percentageIncrease": "900%"
+          "percentageIncrease": "1000%"
         },
         {
           "name": "meghan markle christmas photo",
           "relevanceScore": 100,
           "category": "Law and Government",
           "searchVolume": "100+",
-          "started": "13h ago",
+          "started": "21h ago",
           "percentageIncrease": "600%"
         },
         {
-          "name": "cuba news",
-          "relevanceScore": 90,
-          "category": "Law and Government",
-          "searchVolume": "500+",
-          "started": "30 minutes ago",
-          "trendBreakdown": "cuban",
-          "percentageIncrease": "100%"
-        },
-        {
-          "name": "movie times",
+          "name": "american dream mall",
           "relevanceScore": 90,
           "category": "Law and Government",
           "searchVolume": "100+",
-          "started": "18h ago",
+          "started": "6h ago",
           "percentageIncrease": "100%"
         }
       ]
@@ -473,18 +409,17 @@
     {
       "name": "Oregon",
       "code": "OR",
-      "topTopic": "cuba",
+      "topTopic": "cnn",
       "category": "Law and Government",
-      "trendingScore": 100,
+      "trendingScore": 85,
       "topics": [
         {
-          "name": "cuba",
-          "relevanceScore": 100,
+          "name": "cnn",
+          "relevanceScore": 85,
           "category": "Law and Government",
-          "searchVolume": "1K+",
-          "started": "18h ago",
-          "trendBreakdown": "itnews",
-          "percentageIncrease": "500%"
+          "searchVolume": "100+",
+          "started": "21h ago",
+          "percentageIncrease": "75%"
         }
       ]
     },
@@ -499,8 +434,8 @@
           "name": "american dream mall",
           "relevanceScore": 100,
           "category": "Law and Government",
-          "searchVolume": "2K+",
-          "started": "3h ago",
+          "searchVolume": "5K+",
+          "started": "11h ago",
           "trendBreakdown": "american",
           "percentageIncrease": "1000%"
         },
@@ -509,7 +444,7 @@
           "relevanceScore": 100,
           "category": "Law and Government",
           "searchVolume": "100+",
-          "started": "13h ago",
+          "started": "21h ago",
           "percentageIncrease": "600%"
         },
         {
@@ -517,25 +452,9 @@
           "relevanceScore": 95,
           "category": "Law and Government",
           "searchVolume": "1K+",
-          "started": "9h ago",
-          "trendBreakdown": "cuban",
+          "started": "17h ago",
+          "trendBreakdown": "trump",
           "percentageIncrease": "300%"
-        },
-        {
-          "name": "tax credit",
-          "relevanceScore": 95,
-          "category": "Law and Government",
-          "searchVolume": "100+",
-          "started": "16h ago",
-          "percentageIncrease": "400%"
-        },
-        {
-          "name": "movie times",
-          "relevanceScore": 90,
-          "category": "Law and Government",
-          "searchVolume": "100+",
-          "started": "19h ago",
-          "percentageIncrease": "100%"
         }
       ]
     },
@@ -569,7 +488,7 @@
           "relevanceScore": 95,
           "category": "Law and Government",
           "searchVolume": "500+",
-          "started": "4h ago",
+          "started": "13h ago",
           "percentageIncrease": "300%"
         }
       ]
@@ -586,48 +505,41 @@
           "relevanceScore": 100,
           "category": "Law and Government",
           "searchVolume": "1K+",
-          "started": "10h ago",
+          "started": "19h ago",
           "percentageIncrease": "900%"
         },
         {
-          "name": "cuba news",
-          "relevanceScore": 95,
+          "name": "cuban military",
+          "relevanceScore": 100,
           "category": "Law and Government",
-          "searchVolume": "2K+",
+          "searchVolume": "1K+",
           "started": "22h ago",
-          "trendBreakdown": "cuban",
-          "percentageIncrease": "400%"
-        },
-        {
-          "name": "deportation",
-          "relevanceScore": 95,
-          "category": "Law and Government",
-          "searchVolume": "500+",
-          "started": "5h ago",
-          "percentageIncrease": "300%"
+          "trendBreakdown": "cuba",
+          "percentageIncrease": "800%"
         },
         {
           "name": "meghan markle christmas photo",
           "relevanceScore": 95,
           "category": "Law and Government",
           "searchVolume": "500+",
-          "started": "14h ago",
+          "started": "22h ago",
           "percentageIncrease": "400%"
+        },
+        {
+          "name": "american dream mall",
+          "relevanceScore": 90,
+          "category": "Law and Government",
+          "searchVolume": "500+",
+          "started": "8h ago",
+          "trendBreakdown": "american",
+          "percentageIncrease": "100%"
         },
         {
           "name": "artificial intelligence",
           "relevanceScore": 90,
           "category": "Law and Government",
           "searchVolume": "100+",
-          "started": "11h ago",
-          "percentageIncrease": "100%"
-        },
-        {
-          "name": "russia attacks finland",
-          "relevanceScore": 90,
-          "category": "Law and Government",
-          "searchVolume": "100+",
-          "started": "23h ago",
+          "started": "19h ago",
           "percentageIncrease": "100%"
         }
       ]
@@ -637,56 +549,59 @@
       "code": "VA",
       "topTopic": "american dream mall",
       "category": "Law and Government",
-      "trendingScore": 100,
+      "trendingScore": 95,
       "topics": [
         {
           "name": "american dream mall",
-          "relevanceScore": 100,
-          "category": "Law and Government",
-          "searchVolume": "100+",
-          "started": "1h ago",
-          "percentageIncrease": "600%"
-        },
-        {
-          "name": "cuba invasion",
           "relevanceScore": 95,
           "category": "Law and Government",
-          "searchVolume": "1K+",
-          "started": "4h ago",
-          "trendBreakdown": "cuba",
+          "searchVolume": "500+",
+          "started": "10h ago",
+          "trendBreakdown": "american",
           "percentageIncrease": "300%"
         },
         {
-          "name": "state police",
+          "name": "cuba news",
           "relevanceScore": 95,
           "category": "Law and Government",
-          "searchVolume": "100+",
-          "started": "17h ago",
-          "percentageIncrease": "200%"
+          "searchVolume": "1K+",
+          "started": "23h ago",
+          "trendBreakdown": "cuba",
+          "percentageIncrease": "400%"
         }
       ]
     },
     {
       "name": "District of Columbia",
       "code": "DC",
-      "topTopic": "impuesto",
+      "topTopic": "american dream mall",
       "category": "Law and Government",
       "trendingScore": 100,
       "topics": [
+        {
+          "name": "american dream mall",
+          "relevanceScore": 100,
+          "category": "Law and Government",
+          "searchVolume": "1K+",
+          "started": "10h ago",
+          "trendBreakdown": "american",
+          "percentageIncrease": "500%"
+        },
         {
           "name": "impuesto",
           "relevanceScore": 100,
           "category": "Law and Government",
           "searchVolume": "100+",
-          "started": "9h ago",
-          "percentageIncrease": "600%"
+          "started": "17h ago",
+          "percentageIncrease": "700%"
         },
         {
-          "name": "fox",
+          "name": "cuba invasion",
           "relevanceScore": 95,
           "category": "Law and Government",
-          "searchVolume": "100+",
-          "started": "1h ago",
+          "searchVolume": "500+",
+          "started": "10h ago",
+          "trendBreakdown": "cuban",
           "percentageIncrease": "300%"
         }
       ]
@@ -773,7 +688,7 @@
           "relevanceScore": 95,
           "category": "Law and Government",
           "searchVolume": "500+",
-          "started": "14h ago",
+          "started": "22h ago",
           "percentageIncrease": "300%"
         }
       ]
@@ -790,34 +705,33 @@
           "relevanceScore": 100,
           "category": "Law and Government",
           "searchVolume": "500+",
-          "started": "14h ago",
+          "started": "22h ago",
           "percentageIncrease": "900%"
         },
         {
-          "name": "cuba",
-          "relevanceScore": 95,
+          "name": "news",
+          "relevanceScore": 90,
           "category": "Law and Government",
           "searchVolume": "100+",
-          "started": "14h ago",
-          "percentageIncrease": "200%"
+          "started": "20 minutes ago",
+          "percentageIncrease": "100%"
         }
       ]
     },
     {
       "name": "Colorado",
       "code": "CO",
-      "topTopic": "news",
+      "topTopic": "cuba news",
       "category": "Law and Government",
-      "trendingScore": 85,
+      "trendingScore": 95,
       "topics": [
         {
-          "name": "news",
-          "relevanceScore": 85,
+          "name": "cuba news",
+          "relevanceScore": 95,
           "category": "Law and Government",
           "searchVolume": "100+",
-          "started": "16h ago",
-          "trendBreakdown": "cuba",
-          "percentageIncrease": "50%"
+          "started": "18h ago",
+          "percentageIncrease": "300%"
         }
       ]
     },
@@ -832,10 +746,10 @@
           "name": "eagan outlet mall",
           "relevanceScore": 100,
           "category": "Law and Government",
-          "searchVolume": "500+",
-          "started": "2h ago",
+          "searchVolume": "1K+",
+          "started": "10h ago",
           "trendBreakdown": "eagan",
-          "percentageIncrease": "800%"
+          "percentageIncrease": "500%"
         }
       ]
     },
@@ -885,48 +799,39 @@
           "relevanceScore": 100,
           "category": "Law and Government",
           "searchVolume": "2K+",
-          "started": "9h ago",
+          "started": "18h ago",
           "percentageIncrease": "1000%"
         },
         {
           "name": "secretario de seguridad nacional de los estados unidos",
           "relevanceScore": 100,
           "category": "Law and Government",
-          "searchVolume": "100+",
-          "started": "1h ago",
-          "percentageIncrease": "700%"
+          "searchVolume": "500+",
+          "started": "9h ago",
+          "percentageIncrease": "600%"
         },
         {
           "name": "impuesto",
           "relevanceScore": 100,
           "category": "Law and Government",
           "searchVolume": "1K+",
-          "started": "11h ago",
+          "started": "19h ago",
           "percentageIncrease": "1000%"
         },
         {
           "name": "buque de guerra",
           "relevanceScore": 100,
           "category": "Law and Government",
-          "searchVolume": "500+",
-          "started": "13h ago",
-          "percentageIncrease": "800%"
-        },
-        {
-          "name": "vuelo",
-          "relevanceScore": 100,
-          "category": "Law and Government",
-          "searchVolume": "100+",
-          "started": "1h ago",
-          "trendBreakdown": "administracin",
-          "percentageIncrease": "500%"
+          "searchVolume": "1K+",
+          "started": "21h ago",
+          "percentageIncrease": "700%"
         },
         {
           "name": "miami",
           "relevanceScore": 100,
           "category": "Law and Government",
           "searchVolume": "500+",
-          "started": "15h ago",
+          "started": "23h ago",
           "percentageIncrease": "1000%"
         },
         {
@@ -934,16 +839,8 @@
           "relevanceScore": 100,
           "category": "Law and Government",
           "searchVolume": "100+",
-          "started": "5h ago",
+          "started": "13h ago",
           "percentageIncrease": "500%"
-        },
-        {
-          "name": "cuba",
-          "relevanceScore": 95,
-          "category": "Law and Government",
-          "searchVolume": "2K+",
-          "started": "18h ago",
-          "percentageIncrease": "400%"
         }
       ]
     },
@@ -1027,7 +924,7 @@
           "relevanceScore": 95,
           "category": "Law and Government",
           "searchVolume": "100+",
-          "started": "2h ago",
+          "started": "10h ago",
           "percentageIncrease": "200%"
         }
       ]
@@ -1095,7 +992,7 @@
           "relevanceScore": 95,
           "category": "Law and Government",
           "searchVolume": "500+",
-          "started": "14h ago",
+          "started": "22h ago",
           "percentageIncrease": "200%"
         }
       ]
@@ -1153,34 +1050,26 @@
           "name": "american dream mall",
           "relevanceScore": 100,
           "category": "Law and Government",
-          "searchVolume": "500+",
-          "started": "3h ago",
+          "searchVolume": "2K+",
+          "started": "11h ago",
           "trendBreakdown": "american",
-          "percentageIncrease": "1000%"
+          "percentageIncrease": "900%"
         }
       ]
     },
     {
       "name": "Kentucky",
       "code": "KY",
-      "topTopic": "cuba",
+      "topTopic": "news",
       "category": "Law and Government",
-      "trendingScore": 95,
+      "trendingScore": 90,
       "topics": [
         {
-          "name": "cuba",
-          "relevanceScore": 95,
-          "category": "Law and Government",
-          "searchVolume": "1K+",
-          "started": "18h ago",
-          "percentageIncrease": "400%"
-        },
-        {
-          "name": "movie times",
+          "name": "news",
           "relevanceScore": 90,
           "category": "Law and Government",
           "searchVolume": "100+",
-          "started": "14h ago",
+          "started": "10 minutes ago",
           "percentageIncrease": "100%"
         }
       ]
@@ -1197,7 +1086,7 @@
           "relevanceScore": 95,
           "category": "Law and Government",
           "searchVolume": "500+",
-          "started": "15h ago",
+          "started": "23h ago",
           "percentageIncrease": "300%"
         }
       ]
@@ -1299,7 +1188,7 @@
           "relevanceScore": 100,
           "category": "Law and Government",
           "searchVolume": "500+",
-          "started": "11h ago",
+          "started": "20h ago",
           "percentageIncrease": "1000%"
         }
       ]

@@ -1,72 +1,39 @@
 {
-  "timestamp": "2027-01-01T23:30:53.928Z",
+  "timestamp": "2027-01-02T05:15:28.626Z",
   "states": [
     {
       "name": "California",
       "code": "CA",
-      "topTopic": "immigration",
+      "topTopic": "arresto",
       "category": "Law and Government",
       "trendingScore": 100,
       "topics": [
         {
-          "name": "immigration",
-          "relevanceScore": 100,
-          "category": "Law and Government",
-          "searchVolume": "5K+",
-          "started": "21h ago",
-          "percentageIncrease": "600%"
-        },
-        {
-          "name": "john roberts year-end",
-          "relevanceScore": 100,
-          "category": "Law and Government",
-          "searchVolume": "10K+",
-          "started": "20h ago",
-          "trendBreakdown": "john",
-          "percentageIncrease": "800%"
-        },
-        {
-          "name": "raúl",
-          "relevanceScore": 100,
-          "category": "Law and Government",
-          "searchVolume": "2K+",
-          "started": "18h ago",
-          "percentageIncrease": "500%"
-        },
-        {
-          "name": "brendan dassey",
+          "name": "arresto",
           "relevanceScore": 100,
           "category": "Law and Government",
           "searchVolume": "500+",
-          "started": "2h ago",
-          "percentageIncrease": "500%"
+          "started": "3h ago",
+          "percentageIncrease": "700%"
         },
         {
           "name": "supermarket",
           "relevanceScore": 100,
           "category": "Law and Government",
           "searchVolume": "500+",
-          "started": "15h ago",
+          "started": "21h ago",
           "percentageIncrease": "1000%"
         },
         {
-          "name": "nyc time",
-          "relevanceScore": 100,
+          "name": "brendan dassey",
+          "relevanceScore": 95,
           "category": "Law and Government",
-          "searchVolume": "500+",
-          "started": "19h ago",
-          "percentageIncrease": "500%"
+          "searchVolume": "1K+",
+          "started": "8h ago",
+          "percentageIncrease": "400%"
         },
         {
-          "name": "generational tobacco ban",
-          "relevanceScore": 100,
-          "category": "Law and Government",
-          "searchVolume": "100+",
-          "started": "3h ago",
-          "percentageIncrease": "500%"
-        },
-        {
-          "name": "pechanga band land bill vetoed",
+          "name": "al jazeera",
           "relevanceScore": 95,
           "category": "Law and Government",
           "searchVolume": "500+",
@@ -74,7 +41,15 @@
           "percentageIncrease": "300%"
         },
         {
-          "name": "la river",
+          "name": "aerosolized fentanyl",
+          "relevanceScore": 95,
+          "category": "Law and Government",
+          "searchVolume": "500+",
+          "started": "3h ago",
+          "percentageIncrease": "200%"
+        },
+        {
+          "name": "aljazeera",
           "relevanceScore": 95,
           "category": "Law and Government",
           "searchVolume": "500+",
@@ -85,9 +60,16 @@
           "name": "gavin newsom",
           "relevanceScore": 95,
           "category": "Law and Government",
-          "searchVolume": "2K+",
-          "started": "17h ago",
-          "trendBreakdown": "california",
+          "searchVolume": "1K+",
+          "started": "23h ago",
+          "percentageIncrease": "300%"
+        },
+        {
+          "name": "pechanga band land bill vetoed",
+          "relevanceScore": 95,
+          "category": "Law and Government",
+          "searchVolume": "500+",
+          "started": "11h ago",
           "percentageIncrease": "300%"
         },
         {
@@ -95,7 +77,7 @@
           "relevanceScore": 95,
           "category": "Law and Government",
           "searchVolume": "1K+",
-          "started": "7h ago",
+          "started": "12h ago",
           "trendBreakdown": "new",
           "percentageIncrease": "200%"
         },
@@ -104,23 +86,24 @@
           "relevanceScore": 95,
           "category": "Law and Government",
           "searchVolume": "500+",
-          "started": "7h ago",
+          "started": "13h ago",
           "percentageIncrease": "300%"
         },
         {
-          "name": "abc",
+          "name": "tobacco ban",
           "relevanceScore": 95,
           "category": "Law and Government",
           "searchVolume": "500+",
-          "started": "19h ago",
-          "percentageIncrease": "200%"
+          "started": "5h ago",
+          "trendBreakdown": "generational",
+          "percentageIncrease": "300%"
         },
         {
-          "name": "kate prince william parenting walks",
+          "name": "united states customs and border protection",
           "relevanceScore": 95,
           "category": "Law and Government",
-          "searchVolume": "500+",
-          "started": "21h ago",
+          "searchVolume": "100+",
+          "started": "4h ago",
           "percentageIncrease": "300%"
         },
         {
@@ -128,49 +111,32 @@
           "relevanceScore": 95,
           "category": "Law and Government",
           "searchVolume": "100+",
-          "started": "6h ago",
+          "started": "12h ago",
           "percentageIncrease": "400%"
         },
         {
-          "name": "news today",
-          "relevanceScore": 85,
+          "name": "caltrans road closures",
+          "relevanceScore": 90,
           "category": "Law and Government",
-          "searchVolume": "1K+",
-          "started": "9h ago",
-          "percentageIncrease": "50%"
+          "searchVolume": "100+",
+          "started": "4h ago",
+          "percentageIncrease": "100%"
         }
       ]
     },
     {
       "name": "Arizona",
       "code": "AZ",
-      "topTopic": "john roberts year-end",
+      "topTopic": "movie times",
       "category": "Law and Government",
-      "trendingScore": 100,
+      "trendingScore": 90,
       "topics": [
-        {
-          "name": "john roberts year-end",
-          "relevanceScore": 100,
-          "category": "Law and Government",
-          "searchVolume": "2K+",
-          "started": "18h ago",
-          "trendBreakdown": "john",
-          "percentageIncrease": "800%"
-        },
-        {
-          "name": "nyc time",
-          "relevanceScore": 100,
-          "category": "Law and Government",
-          "searchVolume": "100+",
-          "started": "18h ago",
-          "percentageIncrease": "600%"
-        },
         {
           "name": "movie times",
           "relevanceScore": 90,
           "category": "Law and Government",
           "searchVolume": "100+",
-          "started": "13h ago",
+          "started": "19h ago",
           "percentageIncrease": "100%"
         }
       ]
@@ -178,17 +144,24 @@
     {
       "name": "Florida",
       "code": "FL",
-      "topTopic": "john roberts year-end",
+      "topTopic": "aerosolized fentanyl",
       "category": "Law and Government",
       "trendingScore": 100,
       "topics": [
         {
-          "name": "john roberts year-end",
+          "name": "aerosolized fentanyl",
           "relevanceScore": 100,
           "category": "Law and Government",
-          "searchVolume": "5K+",
-          "started": "20h ago",
-          "trendBreakdown": "john",
+          "searchVolume": "500+",
+          "started": "3h ago",
+          "percentageIncrease": "600%"
+        },
+        {
+          "name": "cuba strikes",
+          "relevanceScore": 100,
+          "category": "Law and Government",
+          "searchVolume": "500+",
+          "started": "5h ago",
           "percentageIncrease": "1000%"
         },
         {
@@ -196,7 +169,7 @@
           "relevanceScore": 100,
           "category": "Law and Government",
           "searchVolume": "1K+",
-          "started": "10h ago",
+          "started": "16h ago",
           "percentageIncrease": "800%"
         },
         {
@@ -204,32 +177,15 @@
           "relevanceScore": 100,
           "category": "Law and Government",
           "searchVolume": "500+",
-          "started": "8h ago",
+          "started": "14h ago",
           "percentageIncrease": "500%"
-        },
-        {
-          "name": "kate prince william parenting walks",
-          "relevanceScore": 100,
-          "category": "Law and Government",
-          "searchVolume": "500+",
-          "started": "21h ago",
-          "percentageIncrease": "500%"
-        },
-        {
-          "name": "u.s. cuba",
-          "relevanceScore": 100,
-          "category": "Law and Government",
-          "searchVolume": "500+",
-          "started": "8h ago",
-          "trendBreakdown": "donald",
-          "percentageIncrease": "600%"
         },
         {
           "name": "prince harry",
           "relevanceScore": 100,
           "category": "Law and Government",
           "searchVolume": "100+",
-          "started": "8h ago",
+          "started": "14h ago",
           "percentageIncrease": "700%"
         },
         {
@@ -237,47 +193,39 @@
           "relevanceScore": 100,
           "category": "Law and Government",
           "searchVolume": "100+",
-          "started": "7h ago",
+          "started": "13h ago",
           "percentageIncrease": "700%"
+        },
+        {
+          "name": "brendan dassey",
+          "relevanceScore": 95,
+          "category": "Law and Government",
+          "searchVolume": "500+",
+          "started": "7h ago",
+          "percentageIncrease": "400%"
         },
         {
           "name": "waffle house",
           "relevanceScore": 95,
           "category": "Law and Government",
           "searchVolume": "1K+",
-          "started": "15h ago",
-          "percentageIncrease": "200%"
-        },
-        {
-          "name": "states declaring emergencies ai threats",
-          "relevanceScore": 95,
-          "category": "Law and Government",
-          "searchVolume": "100+",
           "started": "21h ago",
           "percentageIncrease": "200%"
         },
         {
-          "name": "soulja boy",
-          "relevanceScore": 90,
+          "name": "haiti",
+          "relevanceScore": 95,
           "category": "Law and Government",
           "searchVolume": "100+",
-          "started": "20h ago",
-          "percentageIncrease": "100%"
+          "started": "5h ago",
+          "percentageIncrease": "200%"
         },
         {
           "name": "uber ride",
           "relevanceScore": 90,
           "category": "Law and Government",
           "searchVolume": "100+",
-          "started": "17h ago",
-          "percentageIncrease": "100%"
-        },
-        {
-          "name": "when is new years",
-          "relevanceScore": 90,
-          "category": "Law and Government",
-          "searchVolume": "100+",
-          "started": "18h ago",
+          "started": "23h ago",
           "percentageIncrease": "100%"
         }
       ]
@@ -293,9 +241,8 @@
           "name": "john roberts year-end",
           "relevanceScore": 100,
           "category": "Law and Government",
-          "searchVolume": "2K+",
-          "started": "12h ago",
-          "trendBreakdown": "john",
+          "searchVolume": "1K+",
+          "started": "18h ago",
           "percentageIncrease": "900%"
         },
         {
@@ -303,15 +250,7 @@
           "relevanceScore": 95,
           "category": "Law and Government",
           "searchVolume": "1K+",
-          "started": "15h ago",
-          "percentageIncrease": "300%"
-        },
-        {
-          "name": "new york times",
-          "relevanceScore": 95,
-          "category": "Law and Government",
-          "searchVolume": "100+",
-          "started": "18h ago",
+          "started": "21h ago",
           "percentageIncrease": "300%"
         },
         {
@@ -319,7 +258,7 @@
           "relevanceScore": 85,
           "category": "Law and Government",
           "searchVolume": "100+",
-          "started": "13h ago",
+          "started": "19h ago",
           "percentageIncrease": "50%"
         }
       ]
@@ -327,34 +266,18 @@
     {
       "name": "Illinois",
       "code": "IL",
-      "topTopic": "john roberts year-end",
+      "topTopic": "brendan dassey",
       "category": "Law and Government",
       "trendingScore": 100,
       "topics": [
         {
-          "name": "john roberts year-end",
-          "relevanceScore": 100,
-          "category": "Law and Government",
-          "searchVolume": "2K+",
-          "started": "19h ago",
-          "trendBreakdown": "john",
-          "percentageIncrease": "1000%"
-        },
-        {
           "name": "brendan dassey",
           "relevanceScore": 100,
           "category": "Law and Government",
-          "searchVolume": "500+",
-          "started": "2h ago",
-          "percentageIncrease": "1000%"
-        },
-        {
-          "name": "kate prince william parenting walks",
-          "relevanceScore": 95,
-          "category": "Law and Government",
-          "searchVolume": "100+",
-          "started": "19h ago",
-          "percentageIncrease": "300%"
+          "searchVolume": "1K+",
+          "started": "8h ago",
+          "trendBreakdown": "making",
+          "percentageIncrease": "900%"
         }
       ]
     },
@@ -370,16 +293,16 @@
           "relevanceScore": 100,
           "category": "Law and Government",
           "searchVolume": "1K+",
-          "started": "11h ago",
-          "trendBreakdown": "john",
+          "started": "16h ago",
           "percentageIncrease": "500%"
         },
         {
           "name": "lafayette missing woman",
           "relevanceScore": 100,
           "category": "Law and Government",
-          "searchVolume": "500+",
-          "started": "3h ago",
+          "searchVolume": "1K+",
+          "started": "9h ago",
+          "trendBreakdown": "missing",
           "percentageIncrease": "1000%"
         },
         {
@@ -387,7 +310,7 @@
           "relevanceScore": 95,
           "category": "Law and Government",
           "searchVolume": "100+",
-          "started": "15h ago",
+          "started": "21h ago",
           "percentageIncrease": "200%"
         }
       ]
@@ -395,27 +318,26 @@
     {
       "name": "Maryland",
       "code": "MD",
-      "topTopic": "john roberts year-end",
+      "topTopic": "aberdeen shooting",
       "category": "Law and Government",
       "trendingScore": 100,
       "topics": [
-        {
-          "name": "john roberts year-end",
-          "relevanceScore": 100,
-          "category": "Law and Government",
-          "searchVolume": "2K+",
-          "started": "12h ago",
-          "trendBreakdown": "john",
-          "percentageIncrease": "900%"
-        },
         {
           "name": "aberdeen shooting",
           "relevanceScore": 100,
           "category": "Law and Government",
           "searchVolume": "2K+",
-          "started": "14h ago",
+          "started": "20h ago",
           "trendBreakdown": "pool",
           "percentageIncrease": "1000%"
+        },
+        {
+          "name": "john roberts year-end",
+          "relevanceScore": 100,
+          "category": "Law and Government",
+          "searchVolume": "1K+",
+          "started": "18h ago",
+          "percentageIncrease": "900%"
         }
       ]
     },
@@ -431,36 +353,49 @@
           "relevanceScore": 100,
           "category": "Law and Government",
           "searchVolume": "2K+",
-          "started": "12h ago",
-          "trendBreakdown": "john",
-          "percentageIncrease": "1000%"
+          "started": "18h ago",
+          "percentageIncrease": "900%"
+        },
+        {
+          "name": "brendan dassey",
+          "relevanceScore": 100,
+          "category": "Law and Government",
+          "searchVolume": "500+",
+          "started": "7h ago",
+          "percentageIncrease": "600%"
         }
       ]
     },
     {
       "name": "Massachusetts",
       "code": "MA",
-      "topTopic": "swansea ma",
+      "topTopic": "john roberts year-end",
       "category": "Law and Government",
       "trendingScore": 100,
       "topics": [
         {
-          "name": "swansea ma",
-          "relevanceScore": 100,
-          "category": "Law and Government",
-          "searchVolume": "5K+",
-          "started": "13h ago",
-          "trendBreakdown": "kyle",
-          "percentageIncrease": "700%"
-        },
-        {
           "name": "john roberts year-end",
           "relevanceScore": 100,
           "category": "Law and Government",
-          "searchVolume": "2K+",
-          "started": "10h ago",
-          "trendBreakdown": "john",
+          "searchVolume": "1K+",
+          "started": "16h ago",
           "percentageIncrease": "1000%"
+        },
+        {
+          "name": "bbc news",
+          "relevanceScore": 100,
+          "category": "Law and Government",
+          "searchVolume": "100+",
+          "started": "1h ago",
+          "percentageIncrease": "500%"
+        },
+        {
+          "name": "aerosolized fentanyl",
+          "relevanceScore": 100,
+          "category": "Law and Government",
+          "searchVolume": "100+",
+          "started": "2h ago",
+          "percentageIncrease": "600%"
         }
       ]
     },
@@ -476,8 +411,7 @@
           "relevanceScore": 100,
           "category": "Law and Government",
           "searchVolume": "1K+",
-          "started": "11h ago",
-          "trendBreakdown": "john",
+          "started": "17h ago",
           "percentageIncrease": "800%"
         }
       ]
@@ -493,25 +427,40 @@
           "name": "john roberts year-end",
           "relevanceScore": 100,
           "category": "Law and Government",
-          "searchVolume": "2K+",
-          "started": "12h ago",
-          "trendBreakdown": "john",
-          "percentageIncrease": "900%"
+          "searchVolume": "1K+",
+          "started": "18h ago",
+          "percentageIncrease": "800%"
+        },
+        {
+          "name": "aerosolized fentanyl",
+          "relevanceScore": 100,
+          "category": "Law and Government",
+          "searchVolume": "100+",
+          "started": "2h ago",
+          "percentageIncrease": "700%"
         },
         {
           "name": "raúl",
           "relevanceScore": 100,
           "category": "Law and Government",
           "searchVolume": "500+",
-          "started": "11h ago",
+          "started": "17h ago",
           "percentageIncrease": "700%"
+        },
+        {
+          "name": "rls media",
+          "relevanceScore": 95,
+          "category": "Law and Government",
+          "searchVolume": "100+",
+          "started": "19h ago",
+          "percentageIncrease": "300%"
         },
         {
           "name": "nj minimum wage",
           "relevanceScore": 95,
           "category": "Law and Government",
           "searchVolume": "100+",
-          "started": "8h ago",
+          "started": "14h ago",
           "percentageIncrease": "200%"
         },
         {
@@ -519,7 +468,7 @@
           "relevanceScore": 90,
           "category": "Law and Government",
           "searchVolume": "100+",
-          "started": "13h ago",
+          "started": "19h ago",
           "percentageIncrease": "100%"
         }
       ]
@@ -527,33 +476,24 @@
     {
       "name": "North Carolina",
       "code": "NC",
-      "topTopic": "john roberts year-end",
+      "topTopic": "aerosolized fentanyl",
       "category": "Law and Government",
       "trendingScore": 100,
       "topics": [
         {
-          "name": "john roberts year-end",
-          "relevanceScore": 100,
-          "category": "Law and Government",
-          "searchVolume": "2K+",
-          "started": "18h ago",
-          "trendBreakdown": "john",
-          "percentageIncrease": "900%"
-        },
-        {
-          "name": "arrest",
+          "name": "aerosolized fentanyl",
           "relevanceScore": 100,
           "category": "Law and Government",
           "searchVolume": "100+",
-          "started": "20 minutes ago",
-          "percentageIncrease": "600%"
+          "started": "2h ago",
+          "percentageIncrease": "500%"
         },
         {
           "name": "waffle house",
           "relevanceScore": 95,
           "category": "Law and Government",
           "searchVolume": "1K+",
-          "started": "16h ago",
+          "started": "22h ago",
           "percentageIncrease": "400%"
         }
       ]
@@ -561,25 +501,32 @@
     {
       "name": "New York",
       "code": "NY",
-      "topTopic": "john roberts year-end",
+      "topTopic": "brendan dassey",
       "category": "Law and Government",
       "trendingScore": 100,
       "topics": [
         {
-          "name": "john roberts year-end",
+          "name": "brendan dassey",
           "relevanceScore": 100,
           "category": "Law and Government",
-          "searchVolume": "5K+",
-          "started": "19h ago",
-          "trendBreakdown": "john",
-          "percentageIncrease": "1000%"
+          "searchVolume": "1K+",
+          "started": "7h ago",
+          "percentageIncrease": "600%"
+        },
+        {
+          "name": "aerosolized fentanyl",
+          "relevanceScore": 100,
+          "category": "Law and Government",
+          "searchVolume": "500+",
+          "started": "4h ago",
+          "percentageIncrease": "600%"
         },
         {
           "name": "raúl",
           "relevanceScore": 100,
           "category": "Law and Government",
           "searchVolume": "1K+",
-          "started": "15h ago",
+          "started": "21h ago",
           "percentageIncrease": "800%"
         },
         {
@@ -587,24 +534,48 @@
           "relevanceScore": 100,
           "category": "Law and Government",
           "searchVolume": "500+",
-          "started": "8h ago",
+          "started": "14h ago",
           "percentageIncrease": "500%"
+        },
+        {
+          "name": "chief justice john roberts",
+          "relevanceScore": 100,
+          "category": "Law and Government",
+          "searchVolume": "100+",
+          "started": "16h ago",
+          "percentageIncrease": "800%"
+        },
+        {
+          "name": "al jazeera",
+          "relevanceScore": 95,
+          "category": "Law and Government",
+          "searchVolume": "500+",
+          "started": "5h ago",
+          "percentageIncrease": "400%"
+        },
+        {
+          "name": "aljazeera",
+          "relevanceScore": 95,
+          "category": "Law and Government",
+          "searchVolume": "100+",
+          "started": "3h ago",
+          "percentageIncrease": "200%"
+        },
+        {
+          "name": "times square",
+          "relevanceScore": 95,
+          "category": "Law and Government",
+          "searchVolume": "500+",
+          "started": "4h ago",
+          "percentageIncrease": "200%"
         },
         {
           "name": "british royal family",
           "relevanceScore": 95,
           "category": "Law and Government",
           "searchVolume": "100+",
-          "started": "7h ago",
+          "started": "12h ago",
           "percentageIncrease": "400%"
-        },
-        {
-          "name": "communist control act",
-          "relevanceScore": 95,
-          "category": "Law and Government",
-          "searchVolume": "100+",
-          "started": "22h ago",
-          "percentageIncrease": "300%"
         }
       ]
     },
@@ -620,7 +591,7 @@
           "relevanceScore": 100,
           "category": "Law and Government",
           "searchVolume": "5K+",
-          "started": "14h ago",
+          "started": "20h ago",
           "percentageIncrease": "1000%"
         },
         {
@@ -628,16 +599,31 @@
           "relevanceScore": 100,
           "category": "Law and Government",
           "searchVolume": "2K+",
-          "started": "13h ago",
-          "trendBreakdown": "john",
-          "percentageIncrease": "1000%"
+          "started": "19h ago",
+          "percentageIncrease": "800%"
+        },
+        {
+          "name": "brendan dassey",
+          "relevanceScore": 100,
+          "category": "Law and Government",
+          "searchVolume": "500+",
+          "started": "6h ago",
+          "percentageIncrease": "700%"
+        },
+        {
+          "name": "aerosolized fentanyl",
+          "relevanceScore": 100,
+          "category": "Law and Government",
+          "searchVolume": "100+",
+          "started": "2h ago",
+          "percentageIncrease": "600%"
         },
         {
           "name": "emergency department",
           "relevanceScore": 100,
           "category": "Law and Government",
           "searchVolume": "500+",
-          "started": "15h ago",
+          "started": "21h ago",
           "percentageIncrease": "1000%"
         },
         {
@@ -645,7 +631,7 @@
           "relevanceScore": 95,
           "category": "Law and Government",
           "searchVolume": "500+",
-          "started": "16h ago",
+          "started": "22h ago",
           "percentageIncrease": "400%"
         }
       ]
@@ -661,9 +647,8 @@
           "name": "john roberts year-end",
           "relevanceScore": 95,
           "category": "Law and Government",
-          "searchVolume": "1K+",
-          "started": "8h ago",
-          "trendBreakdown": "john",
+          "searchVolume": "500+",
+          "started": "14h ago",
           "percentageIncrease": "400%"
         }
       ]
@@ -671,6 +656,48 @@
     {
       "name": "Pennsylvania",
       "code": "PA",
+      "topTopic": "brendan dassey",
+      "category": "Law and Government",
+      "trendingScore": 100,
+      "topics": [
+        {
+          "name": "brendan dassey",
+          "relevanceScore": 100,
+          "category": "Law and Government",
+          "searchVolume": "500+",
+          "started": "7h ago",
+          "percentageIncrease": "700%"
+        },
+        {
+          "name": "john roberts year-end",
+          "relevanceScore": 100,
+          "category": "Law and Government",
+          "searchVolume": "2K+",
+          "started": "23h ago",
+          "trendBreakdown": "chief",
+          "percentageIncrease": "1000%"
+        },
+        {
+          "name": "pittsburgh",
+          "relevanceScore": 100,
+          "category": "Law and Government",
+          "searchVolume": "1K+",
+          "started": "18h ago",
+          "percentageIncrease": "1000%"
+        },
+        {
+          "name": "cuba strikes",
+          "relevanceScore": 100,
+          "category": "Law and Government",
+          "searchVolume": "100+",
+          "started": "3h ago",
+          "percentageIncrease": "800%"
+        }
+      ]
+    },
+    {
+      "name": "South Carolina",
+      "code": "SC",
       "topTopic": "john roberts year-end",
       "category": "Law and Government",
       "trendingScore": 100,
@@ -679,43 +706,8 @@
           "name": "john roberts year-end",
           "relevanceScore": 100,
           "category": "Law and Government",
-          "searchVolume": "2K+",
-          "started": "17h ago",
-          "trendBreakdown": "john",
-          "percentageIncrease": "1000%"
-        },
-        {
-          "name": "pittsburgh shooting",
-          "relevanceScore": 100,
-          "category": "Law and Government",
-          "searchVolume": "1K+",
-          "started": "7h ago",
-          "percentageIncrease": "500%"
-        }
-      ]
-    },
-    {
-      "name": "South Carolina",
-      "code": "SC",
-      "topTopic": "supermarket",
-      "category": "Law and Government",
-      "trendingScore": 100,
-      "topics": [
-        {
-          "name": "supermarket",
-          "relevanceScore": 100,
-          "category": "Law and Government",
-          "searchVolume": "100+",
-          "started": "50 minutes ago",
-          "percentageIncrease": "1000%"
-        },
-        {
-          "name": "john roberts year-end",
-          "relevanceScore": 100,
-          "category": "Law and Government",
-          "searchVolume": "1K+",
-          "started": "11h ago",
-          "trendBreakdown": "john",
+          "searchVolume": "500+",
+          "started": "16h ago",
           "percentageIncrease": "700%"
         },
         {
@@ -723,16 +715,8 @@
           "relevanceScore": 95,
           "category": "Law and Government",
           "searchVolume": "100+",
-          "started": "14h ago",
+          "started": "20h ago",
           "percentageIncrease": "200%"
-        },
-        {
-          "name": "news today",
-          "relevanceScore": 90,
-          "category": "Law and Government",
-          "searchVolume": "100+",
-          "started": "13h ago",
-          "percentageIncrease": "100%"
         }
       ]
     },
@@ -747,25 +731,16 @@
           "name": "john roberts year-end",
           "relevanceScore": 100,
           "category": "Law and Government",
-          "searchVolume": "1K+",
-          "started": "10h ago",
-          "trendBreakdown": "john",
-          "percentageIncrease": "800%"
-        },
-        {
-          "name": "nashville new years",
-          "relevanceScore": 100,
-          "category": "Law and Government",
           "searchVolume": "500+",
-          "started": "21h ago",
-          "percentageIncrease": "600%"
+          "started": "16h ago",
+          "percentageIncrease": "800%"
         },
         {
           "name": "ohio",
           "relevanceScore": 100,
           "category": "Law and Government",
           "searchVolume": "100+",
-          "started": "6h ago",
+          "started": "12h ago",
           "percentageIncrease": "600%"
         },
         {
@@ -773,41 +748,24 @@
           "relevanceScore": 95,
           "category": "Law and Government",
           "searchVolume": "500+",
-          "started": "15h ago",
+          "started": "21h ago",
           "percentageIncrease": "400%"
-        },
-        {
-          "name": "drunk driving",
-          "relevanceScore": 95,
-          "category": "Law and Government",
-          "searchVolume": "100+",
-          "started": "20h ago",
-          "percentageIncrease": "300%"
         }
       ]
     },
     {
       "name": "Texas",
       "code": "TX",
-      "topTopic": "john roberts year-end",
+      "topTopic": "raúl",
       "category": "Law and Government",
       "trendingScore": 100,
       "topics": [
-        {
-          "name": "john roberts year-end",
-          "relevanceScore": 100,
-          "category": "Law and Government",
-          "searchVolume": "5K+",
-          "started": "20h ago",
-          "trendBreakdown": "john",
-          "percentageIncrease": "700%"
-        },
         {
           "name": "raúl",
           "relevanceScore": 100,
           "category": "Law and Government",
           "searchVolume": "2K+",
-          "started": "18h ago",
+          "started": "23h ago",
           "percentageIncrease": "500%"
         },
         {
@@ -815,23 +773,15 @@
           "relevanceScore": 100,
           "category": "Law and Government",
           "searchVolume": "1K+",
-          "started": "9h ago",
+          "started": "15h ago",
           "percentageIncrease": "600%"
         },
         {
-          "name": "kate prince william parenting walks",
+          "name": "brendan dassey",
           "relevanceScore": 95,
           "category": "Law and Government",
-          "searchVolume": "500+",
-          "started": "21h ago",
-          "percentageIncrease": "300%"
-        },
-        {
-          "name": "ice",
-          "relevanceScore": 95,
-          "category": "Law and Government",
-          "searchVolume": "500+",
-          "started": "22h ago",
+          "searchVolume": "1K+",
+          "started": "7h ago",
           "percentageIncrease": "300%"
         },
         {
@@ -839,23 +789,15 @@
           "relevanceScore": 95,
           "category": "Law and Government",
           "searchVolume": "100+",
-          "started": "17h ago",
+          "started": "23h ago",
           "percentageIncrease": "200%"
-        },
-        {
-          "name": "cuban donald trump",
-          "relevanceScore": 95,
-          "category": "Law and Government",
-          "searchVolume": "100+",
-          "started": "6h ago",
-          "percentageIncrease": "400%"
         },
         {
           "name": "gavin newsom",
           "relevanceScore": 95,
           "category": "Law and Government",
           "searchVolume": "100+",
-          "started": "8h ago",
+          "started": "14h ago",
           "percentageIncrease": "400%"
         },
         {
@@ -863,7 +805,7 @@
           "relevanceScore": 90,
           "category": "Law and Government",
           "searchVolume": "100+",
-          "started": "10h ago",
+          "started": "15h ago",
           "percentageIncrease": "100%"
         }
       ]
@@ -879,43 +821,33 @@
           "name": "john roberts year-end",
           "relevanceScore": 100,
           "category": "Law and Government",
-          "searchVolume": "2K+",
-          "started": "14h ago",
-          "trendBreakdown": "john",
-          "percentageIncrease": "900%"
-        },
-        {
-          "name": "cyberattack",
-          "relevanceScore": 100,
-          "category": "Law and Government",
-          "searchVolume": "2K+",
-          "started": "24h ago",
-          "trendBreakdown": "cyber",
-          "percentageIncrease": "1000%"
+          "searchVolume": "1K+",
+          "started": "20h ago",
+          "percentageIncrease": "800%"
         },
         {
           "name": "ohio",
           "relevanceScore": 100,
           "category": "Law and Government",
           "searchVolume": "100+",
-          "started": "7h ago",
+          "started": "13h ago",
           "percentageIncrease": "600%"
+        },
+        {
+          "name": "al jazeera",
+          "relevanceScore": 95,
+          "category": "Law and Government",
+          "searchVolume": "100+",
+          "started": "4h ago",
+          "percentageIncrease": "400%"
         },
         {
           "name": "waffle house",
           "relevanceScore": 95,
           "category": "Law and Government",
           "searchVolume": "500+",
-          "started": "17h ago",
+          "started": "23h ago",
           "percentageIncrease": "400%"
-        },
-        {
-          "name": "news today",
-          "relevanceScore": 85,
-          "category": "Law and Government",
-          "searchVolume": "100+",
-          "started": "12h ago",
-          "percentageIncrease": "75%"
         }
       ]
     },
@@ -930,52 +862,24 @@
           "name": "john roberts year-end",
           "relevanceScore": 100,
           "category": "Law and Government",
-          "searchVolume": "2K+",
-          "started": "12h ago",
-          "trendBreakdown": "john",
+          "searchVolume": "1K+",
+          "started": "18h ago",
           "percentageIncrease": "900%"
         },
         {
-          "name": "cyberattack",
-          "relevanceScore": 100,
-          "category": "Law and Government",
-          "searchVolume": "500+",
-          "started": "23h ago",
-          "trendBreakdown": "cyber",
-          "percentageIncrease": "1000%"
-        },
-        {
-          "name": "pentagon civilian commissary access",
+          "name": "aerosolized fentanyl",
           "relevanceScore": 100,
           "category": "Law and Government",
           "searchVolume": "100+",
-          "started": "21h ago",
-          "percentageIncrease": "800%"
+          "started": "2h ago",
+          "percentageIncrease": "500%"
         },
         {
-          "name": "waffle house",
+          "name": "brendan dassey",
           "relevanceScore": 95,
           "category": "Law and Government",
           "searchVolume": "100+",
-          "started": "16h ago",
-          "percentageIncrease": "200%"
-        }
-      ]
-    },
-    {
-      "name": "Oklahoma",
-      "code": "OK",
-      "topTopic": "john roberts year-end",
-      "category": "Law and Government",
-      "trendingScore": 95,
-      "topics": [
-        {
-          "name": "john roberts year-end",
-          "relevanceScore": 95,
-          "category": "Law and Government",
-          "searchVolume": "500+",
-          "started": "7h ago",
-          "trendBreakdown": "john",
+          "started": "6h ago",
           "percentageIncrease": "400%"
         },
         {
@@ -983,7 +887,24 @@
           "relevanceScore": 95,
           "category": "Law and Government",
           "searchVolume": "100+",
-          "started": "15h ago",
+          "started": "22h ago",
+          "percentageIncrease": "200%"
+        }
+      ]
+    },
+    {
+      "name": "Oklahoma",
+      "code": "OK",
+      "topTopic": "waffle house",
+      "category": "Law and Government",
+      "trendingScore": 95,
+      "topics": [
+        {
+          "name": "waffle house",
+          "relevanceScore": 95,
+          "category": "Law and Government",
+          "searchVolume": "100+",
+          "started": "21h ago",
           "percentageIncrease": "200%"
         }
       ]
@@ -1009,25 +930,16 @@
     {
       "name": "Washington",
       "code": "WA",
-      "topTopic": "john roberts year-end",
+      "topTopic": "southcenter mall",
       "category": "Law and Government",
-      "trendingScore": 100,
+      "trendingScore": 95,
       "topics": [
-        {
-          "name": "john roberts year-end",
-          "relevanceScore": 100,
-          "category": "Law and Government",
-          "searchVolume": "2K+",
-          "started": "19h ago",
-          "trendBreakdown": "john",
-          "percentageIncrease": "1000%"
-        },
         {
           "name": "southcenter mall",
           "relevanceScore": 95,
           "category": "Law and Government",
           "searchVolume": "100+",
-          "started": "4h ago",
+          "started": "10h ago",
           "percentageIncrease": "200%"
         }
       ]
@@ -1035,25 +947,16 @@
     {
       "name": "Alabama",
       "code": "AL",
-      "topTopic": "john roberts year-end",
+      "topTopic": "waffle house",
       "category": "Law and Government",
       "trendingScore": 95,
       "topics": [
-        {
-          "name": "john roberts year-end",
-          "relevanceScore": 95,
-          "category": "Law and Government",
-          "searchVolume": "500+",
-          "started": "8h ago",
-          "trendBreakdown": "john",
-          "percentageIncrease": "400%"
-        },
         {
           "name": "waffle house",
           "relevanceScore": 95,
           "category": "Law and Government",
           "searchVolume": "500+",
-          "started": "15h ago",
+          "started": "21h ago",
           "percentageIncrease": "300%"
         }
       ]
@@ -1061,17 +964,17 @@
     {
       "name": "Kansas",
       "code": "KS",
-      "topTopic": "judge",
+      "topTopic": "john roberts year-end",
       "category": "Law and Government",
       "trendingScore": 100,
       "topics": [
         {
-          "name": "judge",
+          "name": "john roberts year-end",
           "relevanceScore": 100,
           "category": "Law and Government",
-          "searchVolume": "500+",
-          "started": "19h ago",
-          "percentageIncrease": "800%"
+          "searchVolume": "100+",
+          "started": "13h ago",
+          "percentageIncrease": "900%"
         }
       ]
     },
@@ -1104,16 +1007,15 @@
           "relevanceScore": 100,
           "category": "Law and Government",
           "searchVolume": "1K+",
-          "started": "10h ago",
-          "trendBreakdown": "john",
-          "percentageIncrease": "800%"
+          "started": "16h ago",
+          "percentageIncrease": "700%"
         },
         {
           "name": "apartments",
           "relevanceScore": 100,
           "category": "Law and Government",
           "searchVolume": "100+",
-          "started": "6h ago",
+          "started": "12h ago",
           "percentageIncrease": "900%"
         }
       ]
@@ -1121,17 +1023,24 @@
     {
       "name": "Minnesota",
       "code": "MN",
-      "topTopic": "john roberts year-end",
+      "topTopic": "brendan dassey",
       "category": "Law and Government",
       "trendingScore": 100,
       "topics": [
+        {
+          "name": "brendan dassey",
+          "relevanceScore": 100,
+          "category": "Law and Government",
+          "searchVolume": "500+",
+          "started": "7h ago",
+          "percentageIncrease": "800%"
+        },
         {
           "name": "john roberts year-end",
           "relevanceScore": 100,
           "category": "Law and Government",
           "searchVolume": "1K+",
-          "started": "13h ago",
-          "trendBreakdown": "john",
+          "started": "19h ago",
           "percentageIncrease": "600%"
         }
       ]
@@ -1182,7 +1091,7 @@
           "relevanceScore": 100,
           "category": "Law and Government",
           "searchVolume": "2K+",
-          "started": "18h ago",
+          "started": "23h ago",
           "percentageIncrease": "1000%"
         },
         {
@@ -1190,24 +1099,8 @@
           "relevanceScore": 100,
           "category": "Law and Government",
           "searchVolume": "500+",
-          "started": "6h ago",
+          "started": "12h ago",
           "percentageIncrease": "500%"
-        },
-        {
-          "name": "telemundo en vivo",
-          "relevanceScore": 100,
-          "category": "Law and Government",
-          "searchVolume": "1K+",
-          "started": "21h ago",
-          "percentageIncrease": "1000%"
-        },
-        {
-          "name": "miguel",
-          "relevanceScore": 95,
-          "category": "Law and Government",
-          "searchVolume": "100+",
-          "started": "22h ago",
-          "percentageIncrease": "400%"
         }
       ]
     },
@@ -1353,8 +1246,8 @@
           "name": "sentence",
           "relevanceScore": 100,
           "category": "Law and Government",
-          "searchVolume": "1K+",
-          "started": "2h ago",
+          "searchVolume": "2K+",
+          "started": "8h ago",
           "trendBreakdown": "brendan",
           "percentageIncrease": "1000%"
         },
@@ -1362,9 +1255,8 @@
           "name": "john roberts year-end",
           "relevanceScore": 100,
           "category": "Law and Government",
-          "searchVolume": "1K+",
-          "started": "11h ago",
-          "trendBreakdown": "john",
+          "searchVolume": "500+",
+          "started": "16h ago",
           "percentageIncrease": "1000%"
         }
       ]
@@ -1372,120 +1264,102 @@
     {
       "name": "Iowa",
       "code": "IA",
-      "topTopic": "elizabeth holmes",
+      "topTopic": "john roberts year-end",
       "category": "Law and Government",
       "trendingScore": 100,
       "topics": [
         {
-          "name": "elizabeth holmes",
+          "name": "john roberts year-end",
           "relevanceScore": 100,
           "category": "Law and Government",
           "searchVolume": "100+",
-          "started": "20h ago",
-          "percentageIncrease": "900%"
+          "started": "13h ago",
+          "percentageIncrease": "700%"
         }
       ]
     },
     {
       "name": "Nevada",
       "code": "NV",
-      "topTopic": "uber",
+      "topTopic": "john roberts year-end",
       "category": "Law and Government",
       "trendingScore": 95,
       "topics": [
         {
-          "name": "uber",
+          "name": "john roberts year-end",
           "relevanceScore": 95,
           "category": "Law and Government",
           "searchVolume": "100+",
-          "started": "3h ago",
-          "percentageIncrease": "400%"
+          "started": "13h ago",
+          "percentageIncrease": "300%"
         }
       ]
     },
     {
       "name": "Utah",
       "code": "UT",
-      "topTopic": "john roberts",
+      "topTopic": "john roberts year-end",
       "category": "Law and Government",
       "trendingScore": 100,
       "topics": [
         {
-          "name": "john roberts",
+          "name": "john roberts year-end",
           "relevanceScore": 100,
           "category": "Law and Government",
           "searchVolume": "100+",
-          "started": "6h ago",
-          "percentageIncrease": "1000%"
+          "started": "12h ago",
+          "percentageIncrease": "800%"
         }
       ]
     },
     {
       "name": "Connecticut",
       "code": "CT",
-      "topTopic": "john roberts year-end",
+      "topTopic": "corner deli hamden",
       "category": "Law and Government",
       "trendingScore": 100,
       "topics": [
         {
-          "name": "john roberts year-end",
+          "name": "corner deli hamden",
           "relevanceScore": 100,
           "category": "Law and Government",
-          "searchVolume": "500+",
-          "started": "8h ago",
-          "trendBreakdown": "john",
-          "percentageIncrease": "600%"
-        },
-        {
-          "name": "news today",
-          "relevanceScore": 90,
-          "category": "Law and Government",
           "searchVolume": "100+",
-          "started": "13h ago",
-          "percentageIncrease": "100%"
+          "started": "4h ago",
+          "percentageIncrease": "700%"
         }
       ]
     },
     {
       "name": "Kentucky",
       "code": "KY",
-      "topTopic": "john roberts year-end",
+      "topTopic": "amber alert kentucky",
       "category": "Law and Government",
       "trendingScore": 100,
       "topics": [
         {
-          "name": "john roberts year-end",
+          "name": "amber alert kentucky",
           "relevanceScore": 100,
           "category": "Law and Government",
-          "searchVolume": "500+",
-          "started": "8h ago",
-          "trendBreakdown": "john",
-          "percentageIncrease": "600%"
+          "searchVolume": "1K+",
+          "started": "4h ago",
+          "trendBreakdown": "amber",
+          "percentageIncrease": "1000%"
         }
       ]
     },
     {
       "name": "Arkansas",
       "code": "AR",
-      "topTopic": "john roberts year-end",
+      "topTopic": "waffle house",
       "category": "Law and Government",
-      "trendingScore": 100,
+      "trendingScore": 95,
       "topics": [
-        {
-          "name": "john roberts year-end",
-          "relevanceScore": 100,
-          "category": "Law and Government",
-          "searchVolume": "100+",
-          "started": "6h ago",
-          "trendBreakdown": "john",
-          "percentageIncrease": "800%"
-        },
         {
           "name": "waffle house",
           "relevanceScore": 95,
           "category": "Law and Government",
           "searchVolume": "100+",
-          "started": "15h ago",
+          "started": "21h ago",
           "percentageIncrease": "200%"
         }
       ]
@@ -1493,25 +1367,24 @@
     {
       "name": "Louisiana",
       "code": "LA",
-      "topTopic": "john roberts year-end",
+      "topTopic": "waffle house",
       "category": "Law and Government",
-      "trendingScore": 100,
+      "trendingScore": 95,
       "topics": [
-        {
-          "name": "john roberts year-end",
-          "relevanceScore": 100,
-          "category": "Law and Government",
-          "searchVolume": "500+",
-          "started": "8h ago",
-          "trendBreakdown": "john",
-          "percentageIncrease": "600%"
-        },
         {
           "name": "waffle house",
           "relevanceScore": 95,
           "category": "Law and Government",
           "searchVolume": "500+",
-          "started": "15h ago",
+          "started": "21h ago",
+          "percentageIncrease": "400%"
+        },
+        {
+          "name": "wafb",
+          "relevanceScore": 95,
+          "category": "Law and Government",
+          "searchVolume": "100+",
+          "started": "23h ago",
           "percentageIncrease": "400%"
         }
       ]
